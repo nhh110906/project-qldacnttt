@@ -15,7 +15,7 @@
 - **Phiên bản tài liệu:** `v1.1 – Dự thảo (Draft)` *(Đã đối chiếu, đồng bộ với `02_tuyen_bo_pham_vi.md` bản `v1.1`)*
 - **Ngày lập:** 07/12/2026
 
-> **Lưu ý đồng bộ với tệp số 03 (`03_wbs_phan_ra_cong_viec.md`):** Tại thời điểm lập phiên bản `v1.1`, tệp `03_wbs_phan_ra_cong_viec.md` đang được thành viên khác trong nhóm hoàn thiện song song. Do đó, danh mục gói công việc (Work Packages) trong Ma trận RACI dưới đây được xây dựng chuẩn theo cấu trúc WBS 3 cấp bám sát **5 giai đoạn (Tuần 1–12)**, **9 phân hệ chức năng cốt lõi (`F1`–`F9`)** và **7 nhóm sản phẩm bàn giao** đã thống nhất trong tệp `01_tong_quan_va_muc_tieu.md` và `02_tuyen_bo_pham_vi.md`. Ngay sau khi tệp `03_wbs_phan_ra_cong_viec.md` được đẩy lên nhánh nhóm, PM và người phụ trách tệp 04 sẽ đối chiếu, hiệu chỉnh mã WBS khớp 1–1 trước khi chốt Đường cơ sở phạm vi (Scope Baseline).
+
 
 ---
 
