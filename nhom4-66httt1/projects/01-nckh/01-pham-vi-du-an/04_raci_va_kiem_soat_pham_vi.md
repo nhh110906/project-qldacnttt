@@ -63,7 +63,7 @@ Tài liệu này phục vụ hai mục tiêu cốt lõi trong quản lý phạm 
 | **QA** | Nguyễn Thùy Dương | `2451160764` | Thành viên (QA) | Lập kế hoạch kiểm thử, viết kịch bản kiểm thử (Test Cases), chuẩn bị dữ liệu test, thực thi kiểm thử và đánh giá độ chính xác | 20% |
 | **GVHD** *(Tham chiếu ngoài nhóm)* | Đỗ Oanh Cường | — | Giảng viên hướng dẫn | Hướng dẫn học thuật, góp ý định hướng, phê duyệt các mốc lớn/thay đổi phạm vi trọng yếu và nghiệm thu đồ án | — |
 
-> **Lưu ý về cột GVHD:** Cột `GVHD` được đưa thêm để phản ánh vai trò giám sát và phê duyệt học phần ở các mốc quan trọng (Scope Baseline, CR mức lớn, Nghiệm thu cuối kỳ). Nguyên tắc **duy nhất 01 `A`** luôn được đảm bảo trong phạm vi 05 thành viên nhóm thực hiện (các mốc cần GVHD duyệt được ghi rõ là `C (Duyệt mốc)` hoặc `I` tùy mức độ tham gia).
+
 
 ---
 
