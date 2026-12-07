@@ -12,10 +12,10 @@
   - `nhom4-66httt1/projects/01-nckh/01-pham-vi-du-an/01_tong_quan_va_muc_tieu.md`
   - `nhom4-66httt1/projects/01-nckh/01-pham-vi-du-an/02_tuyen_bo_pham_vi.md`
   - `nhom4-66httt1/projects/01-nckh/01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md`
-- **Phiên bản tài liệu:** `v1.0 – Dự thảo (Draft)`
+- **Phiên bản tài liệu:** `v1.1 – Dự thảo (Draft)` *(Đã đối chiếu, đồng bộ với `02_tuyen_bo_pham_vi.md` bản `v1.1`)*
 - **Ngày lập:** 07/12/2026
 
-> **Lưu ý đồng bộ với tệp số 03 (`03_wbs_phan_ra_cong_viec.md`):** Tại thời điểm lập phiên bản `v1.0`, tệp `03_wbs_phan_ra_cong_viec.md` đang được thành viên khác trong nhóm hoàn thiện song song. Do đó, danh mục gói công việc (Work Packages) trong Ma trận RACI dưới đây được xây dựng chuẩn theo cấu trúc WBS 3 cấp bám sát **5 giai đoạn (Tuần 1–12)**, **9 phân hệ sản phẩm (P1–P9)** và **7 nhóm sản phẩm bàn giao** đã thống nhất trong tệp `01_tong_quan_va_muc_tieu.md` và `02_tuyen_bo_pham_vi.md`. Ngay sau khi tệp `03_wbs_phan_ra_cong_viec.md` được đẩy lên nhánh nhóm, PM và người phụ trách tệp 04 sẽ đối chiếu, hiệu chỉnh mã WBS khớp 1–1 trước khi chốt Đường cơ sở phạm vi (Scope Baseline).
+> **Lưu ý đồng bộ với tệp số 03 (`03_wbs_phan_ra_cong_viec.md`):** Tại thời điểm lập phiên bản `v1.1`, tệp `03_wbs_phan_ra_cong_viec.md` đang được thành viên khác trong nhóm hoàn thiện song song. Do đó, danh mục gói công việc (Work Packages) trong Ma trận RACI dưới đây được xây dựng chuẩn theo cấu trúc WBS 3 cấp bám sát **5 giai đoạn (Tuần 1–12)**, **9 phân hệ chức năng cốt lõi (`F1`–`F9`)** và **7 nhóm sản phẩm bàn giao** đã thống nhất trong tệp `01_tong_quan_va_muc_tieu.md` và `02_tuyen_bo_pham_vi.md`. Ngay sau khi tệp `03_wbs_phan_ra_cong_viec.md` được đẩy lên nhánh nhóm, PM và người phụ trách tệp 04 sẽ đối chiếu, hiệu chỉnh mã WBS khớp 1–1 trước khi chốt Đường cơ sở phạm vi (Scope Baseline).
 
 ---
 
@@ -89,12 +89,12 @@ Cấu trúc phân rã công việc (WBS) được tổ chức thành **3 cấp**
 
 | Mã WBS | Gói công việc (Work Package) | Đầu ra chính (Deliverable) | PM *(Hoàng)* | BA *(Khánh)* | DEV1 *(Quyền)* | DEV2 *(Kiên)* | QA *(Dương)* | GVHD *(Cường)* |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: |
-| **1.2.1** | Khảo sát quy trình điểm danh thực tế & xác nhận các giả định (`GĐ-01`–`GĐ-08`) | Biên bản chốt yêu cầu & giả định | **A** | **R** | C | C | C | C |
-| **1.2.2** | Soạn thảo Đặc tả yêu cầu phần mềm (SRS), Use Case & luồng nghiệp vụ (P1–P9) | Tài liệu SRS, sơ đồ Use Case/Activity | I | **A/R** | C | C | C | I |
+| **1.2.1** | Khảo sát quy trình điểm danh thực tế & xác nhận các giả định (`GĐ-01`–`GĐ-07`) | Biên bản chốt yêu cầu & giả định | **A** | **R** | C | C | C | C |
+| **1.2.2** | Soạn thảo Đặc tả yêu cầu phần mềm (SRS), Use Case & luồng nghiệp vụ (`F1`–`F9`) | Tài liệu SRS, sơ đồ Use Case/Activity | I | **A/R** | C | C | C | I |
 | **1.2.3** | Đánh giá & chốt công nghệ (AI/CV, Backend, Frontend, CSDL) và thiết bị/SDK vân tay | Báo cáo lựa chọn công nghệ & thiết bị | **A** | I | **R** | R | C | C |
 | **1.2.4** | Thiết kế kiến trúc tổng thể & giải pháp bảo mật dữ liệu sinh trắc học | Tài liệu kiến trúc hệ thống (SAD) | I | C | **A/R** | R | C | I |
 | **1.2.5** | Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | Tài liệu thiết kế CSDL (ERD) | I | C | C | **A/R** | I | I |
-| **1.2.6** | Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | Bộ Wireframe màn hình P1–P9 | I | **A/R** | I | R | C | I |
+| **1.2.6** | Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | Bộ Wireframe màn hình `F1`–`F9` | I | **A/R** | I | R | C | I |
 
 ### 3.3. Giai đoạn 3 (`1.3`): Chuẩn bị dữ liệu, Xây dựng & Tích hợp hệ thống *(Tuần 5–8)*
 
@@ -102,10 +102,10 @@ Cấu trúc phân rã công việc (WBS) được tổ chức thành **3 cấp**
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: |
 | **1.3.1** | Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm (có đồng thuận, lưu nội bộ) | Bộ dữ liệu mẫu (Dataset) & bản đồng thuận | **A** | R | C | I | **R** | I |
 | **1.3.2** | Thiết lập môi trường phát triển, khởi tạo lược đồ CSDL & dữ liệu danh mục mẫu | Script DDL, Seed Data trong `src/database/` | I | C | C | **A/R** | I | I |
-| **1.3.3** | Phát triển Module nhận diện khuôn mặt (P5: đăng ký mẫu, trích xuất đặc trưng, check-in) | Mã nguồn Module khuôn mặt | I | C | **A/R** | C | I | I |
-| **1.3.4** | Phát triển Module xác thực vân tay & chế độ mô phỏng dự phòng (P6: tích hợp SDK) | Mã nguồn Module vân tay / Simulator | I | C | **A/R** | C | I | I |
-| **1.3.5** | Phát triển Backend/API nghiệp vụ (P1–P4, P7–P9: sinh viên, lớp, RBAC, buổi học, báo cáo) | Mã nguồn Backend/API trong `src/backend/` | I | C | C | **A/R** | I | I |
-| **1.3.6** | Phát triển Giao diện người dùng cho Giảng viên & Quản trị viên | Mã nguồn Giao diện trong `src/frontend/` | I | C | I | **A/R** | C | I |
+| **1.3.3** | Phát triển Module nhận diện khuôn mặt (`F5`: đăng ký mẫu, trích xuất đặc trưng, check-in) | Mã nguồn Module khuôn mặt | I | C | **A/R** | C | I | I |
+| **1.3.4** | Phát triển Module xác thực vân tay & chế độ mô phỏng dự phòng (`F6`: tích hợp SDK) | Mã nguồn Module vân tay / Simulator | I | C | **A/R** | C | I | I |
+| **1.3.5** | Phát triển Backend/API nghiệp vụ (`F1`–`F4`, `F7`–`F9`: sinh viên, lớp, RBAC, buổi học, báo cáo) | Mã nguồn Backend/API trong `src/backend/` | I | C | C | **A/R** | I | I |
+| **1.3.6** | Phát triển Giao diện người dùng cho Giảng viên & Quản trị viên (`F1`–`F9`) | Mã nguồn Giao diện trong `src/frontend/` *(hoặc module UI nếu dùng Desktop App)* | I | C | I | **A/R** | C | I |
 | **1.3.7** | Tích hợp toàn hệ thống (Camera + Vân tay + Backend + Frontend + CSDL), Code Review & tối ưu | Bản dựng tích hợp (Integrated Build) | I | I | **A/R** | R | I | I |
 
 ### 3.4. Giai đoạn 4 (`1.4`): Kiểm thử & Chạy thử nghiệm *(Tuần 9–10)*
@@ -113,8 +113,8 @@ Cấu trúc phân rã công việc (WBS) được tổ chức thành **3 cấp**
 | Mã WBS | Gói công việc (Work Package) | Đầu ra chính (Deliverable) | PM *(Hoàng)* | BA *(Khánh)* | DEV1 *(Quyền)* | DEV2 *(Kiên)* | QA *(Dương)* | GVHD *(Cường)* |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: |
 | **1.4.1** | Lập Kế hoạch kiểm thử (Test Plan), kịch bản kiểm thử (Test Cases) & dữ liệu test | Tài liệu Test Plan & Bộ Test Cases | I | C | C | C | **A/R** | I |
-| **1.4.2** | Kiểm thử chức năng các phân hệ nghiệp vụ (P1–P4, P7–P9) & phân quyền RBAC | Nhật ký chạy Test chức năng & Bug Log | I | C | I | I | **A/R** | I |
-| **1.4.3** | Kiểm thử đo độ chính xác khuôn mặt (MT1 ≥ 90%) & tỷ lệ xác thực vân tay (MT2 ≥ 95%) | Báo cáo đo độ chính xác (Accuracy Report) | I | I | C | C | **A/R** | I |
+| **1.4.2** | Kiểm thử chức năng các phân hệ nghiệp vụ (`F1`–`F4`, `F7`–`F9`) & phân quyền RBAC | Nhật ký chạy Test chức năng & Bug Log | I | C | I | I | **A/R** | I |
+| **1.4.3** | Kiểm thử đo độ chính xác khuôn mặt (`F5`, `MT1` ≥ 90%) & tỷ lệ xác thực vân tay (`F6`, `MT2` ≥ 95%) | Báo cáo đo độ chính xác (Accuracy Report) | I | I | C | C | **A/R** | I |
 | **1.4.4** | Sửa lỗi (Bug Fixing), tối ưu hiệu năng và kiểm thử hồi quy (Regression Testing) | Mã nguồn đã sửa lỗi & Kết quả Regression | **A** | I | **R** | **R** | R | I |
 | **1.4.5** | Chạy thử nghiệm thực tế (Pilot Test) với tối thiểu 01 lớp/nhóm SV mẫu & lập biên bản | Biên bản chạy thử nghiệm (Pilot Report) | **A** | R | R | R | **R** | I |
 
@@ -182,14 +182,14 @@ Hội đồng kiểm soát thay đổi của dự án (**CCB nội bộ**) gồm
 | Cấp độ thay đổi | Tiêu chí nhận diện | Ví dụ minh họa trong dự án | Thẩm quyền phê duyệt | Thời hạn xử lý (SLA) |
 | :--- | :--- | :--- | :--- | :-: |
 | **Mức 1 – Nhỏ (Minor)** | Điều chỉnh nhỏ về giao diện, câu chữ, định dạng báo cáo; **không** thay đổi mục tiêu MT1–MT5, **không** trễ mốc giai đoạn (> 1 ngày) và **không** thêm phần cứng/công nghệ mới. | Bổ sung cột lọc theo trạng thái "Đi muộn" trên bảng điểm danh; đổi định dạng xuất báo cáo từ `.csv` sang `.xlsx`. | **PM phê duyệt** sau khi tham vấn nhanh `BA`, `DEV`/`QA` liên quan. | ≤ 24 giờ |
-| **Mức 2 – Trung bình (Moderate)** | Thay đổi thiết kế kỹ thuật nội bộ, điều chỉnh luồng nghiệp vụ trong 9 phân hệ P1–P9, làm thay đổi nỗ lực từ **2–5 ngày công** hoặc ảnh hưởng lịch nội bộ giữa các tuần nhưng **giữ nguyên hạn nộp học phần và MT1–MT5**. | Chuyển cơ chế xác thực vân tay từ 1–N sang 1–1 (nhập MSV trước khi quét) do giới hạn SDK thiết bị; kích hoạt chế độ mô phỏng vân tay ở Giai đoạn 3. | **Hội đồng CCB nhóm họp biểu quyết** (tối thiểu 4/5 thành viên đồng thuận, có `PM` phê duyệt); **thông báo** cho GVHD. | ≤ 48 giờ |
+| **Mức 2 – Trung bình (Moderate)** | Thay đổi thiết kế kỹ thuật nội bộ, điều chỉnh luồng nghiệp vụ trong 9 phân hệ `F1`–`F9`, làm thay đổi nỗ lực từ **2–5 ngày công** hoặc ảnh hưởng lịch nội bộ giữa các tuần nhưng **giữ nguyên hạn nộp học phần và MT1–MT5**. | Chuyển cơ chế xác thực vân tay từ 1–N sang 1–1 (nhập MSV trước khi quét) do giới hạn SDK thiết bị; kích hoạt chế độ mô phỏng vân tay ở Giai đoạn 3. | **Hội đồng CCB nhóm họp biểu quyết** (tối thiểu 4/5 thành viên đồng thuận, có `PM` phê duyệt); **thông báo** cho GVHD. | ≤ 48 giờ |
 | **Mức 3 – Lớn (Major)** | Thêm/bớt phân hệ cốt lõi, đưa hạng mục từ **Out-of-Scope** vào **In-Scope**, thay đổi ngưỡng độ chính xác MT1/MT2, không có thiết bị vân tay thật đến tận lúc nghiệm thu, hoặc làm trễ hạn bàn giao cuối kỳ. | Yêu cầu bổ sung cổng đăng nhập riêng cho sinh viên (`GĐ-03`); yêu cầu điểm danh 2 lượt đầu–cuối giờ (`GĐ-05`); rút gọn hoàn toàn phần cứng vân tay sang mô phỏng khi bảo vệ. | **Hội đồng CCB đề xuất** + **Giảng viên hướng dẫn (Đỗ Oanh Cường) phê duyệt chính thức**. | ≤ 3–5 ngày làm việc |
 
 ---
 
 ## 6. Quy trình quản lý yêu cầu thay đổi phạm vi (Change Request – CR)
 
-Quy trình dưới đây mở rộng và chi tiết hóa 05 bước khung đã nêu tại **Mục 11.2** của `02_tuyen_bo_pham_vi.md` thành **06 bước tác nghiệp khép kín** từ lúc đề xuất đến khi kiểm chứng đóng thay đổi.
+Quy trình dưới đây mở rộng và chi tiết hóa **04 bước khung** đã nêu tại **Mục 10.2** của `02_tuyen_bo_pham_vi.md` thành **06 bước tác nghiệp khép kín** từ lúc đề xuất đến khi kiểm chứng đóng thay đổi.
 
 ### 6.1. Sơ đồ luồng quy trình xử lý Change Request
 
@@ -217,9 +217,9 @@ flowchart TD
 | :-: | :--- | :--- | :--- | :--- |
 | **1** | **Đề xuất & Ghi nhận (Submit & Log)** | Người đề xuất (thành viên nhóm hoặc GVHD) điền **Phiếu Yêu cầu Thay đổi (Mẫu CR tại Mục 7.1)** nêu rõ: hạng mục WBS/phân hệ bị ảnh hưởng, mô tả hiện trạng vs đề xuất mới, lý do và mức độ ưu tiên. `PM` cấp mã `CR-xxx` và ghi nhận vào **Change Log** ở trạng thái `Mới tạo (Open)`. | **R:** Người đề xuất<br>**A:** PM<br>**I:** Toàn nhóm | Phiếu `CR-xxx`, dòng ghi nhận trong Change Log |
 | **2** | **Sàng lọc sơ bộ (Initial Screening)** | `PM` và `BA` rà soát tính rõ ràng, đối chiếu với mục **Out-of-Scope** (Mục 5 tệp 02) và kiểm tra xem CR có trùng lặp với yêu cầu trước đó hay không. Nếu thiếu thông tin thì trả lại yêu cầu bổ sung; nếu hợp lệ thì chuyển sang trạng thái `Đang phân tích (Analyzing)`. | **A:** PM<br>**R:** BA<br>**I:** Người đề xuất | Xác nhận hợp lệ hoặc phản hồi trả lại |
-| **3** | **Đánh giá tác động (Impact Analysis)** | Nhóm chuyên môn phân tích định lượng tác động của `CR-xxx` trên 05 khía cạnh (xem Mục 6.3):<br>- **BA:** Đánh giá tác động đến phạm vi nghiệp vụ (P1–P9), SRS và HDSD.<br>- **DEV1 & DEV2:** Đánh giá độ khả thi kỹ thuật, tác động kiến trúc, CSDL, thiết bị phần cứng và ước lượng số giờ/ngày công phát sinh.<br>- **QA:** Đánh giá tác động đến bộ Test Cases, dữ liệu test, ngưỡng MT1/MT2 và nguy cơ phát sinh lỗi hồi quy.<br>- **PM:** Tổng hợp tác động lên lịch trình Tuần 1–12 và rủi ro dự án, đề xuất mức độ (Mức 1/2/3). | **A:** PM<br>**R:** BA, DEV1, DEV2, QA | Phần *Báo cáo đánh giá tác động* trong phiếu `CR-xxx` |
+| **3** | **Đánh giá tác động (Impact Analysis)** | Nhóm chuyên môn phân tích định lượng tác động của `CR-xxx` trên 05 khía cạnh (xem Mục 6.3):<br>- **BA:** Đánh giá tác động đến phạm vi nghiệp vụ (`F1`–`F9`), SRS và HDSD.<br>- **DEV1 & DEV2:** Đánh giá độ khả thi kỹ thuật, tác động kiến trúc, CSDL, thiết bị phần cứng và ước lượng số giờ/ngày công phát sinh.<br>- **QA:** Đánh giá tác động đến bộ Test Cases, dữ liệu test, ngưỡng MT1/MT2 và nguy cơ phát sinh lỗi hồi quy.<br>- **PM:** Tổng hợp tác động lên lịch trình Tuần 1–12 và rủi ro dự án, đề xuất mức độ (Mức 1/2/3). | **A:** PM<br>**R:** BA, DEV1, DEV2, QA | Phần *Báo cáo đánh giá tác động* trong phiếu `CR-xxx` |
 | **4** | **Thẩm định & Phê duyệt (Review & Decision)** | Căn cứ phân loại Mức 1/2/3 ở Mục 5.3, cấp có thẩm quyền ra một trong 04 quyết định:<br>1. **Chấp thuận (Approved):** Cho phép cập nhật Baseline và thực hiện.<br>2. **Chấp thuận có điều kiện (Approved with Conditions):** Chỉ làm sau khi thỏa điều kiện cắt giảm/đánh đổi phạm vi tương đương.<br>3. **Hoãn lại (Deferred):** Đưa vào danh sách nâng cấp cho phiên bản sau học phần.<br>4. **Từ chối (Rejected):** Không thực hiện và ghi rõ lý do. | **Mức 1:** PM (`A/R`)<br>**Mức 2:** PM (`A`), CCB (`R`), GVHD (`I`)<br>**Mức 3:** PM (`A`), CCB (`R`), GVHD (`C – Phê duyệt`) | Biên bản/quyết định phê duyệt ghi trên phiếu `CR-xxx` |
-| **5** | **Cập nhật Baseline & Triển khai (Update & Execute)** | Nếu CR được chấp thuận:<br>- `BA` cập nhật `02_tuyen_bo_pham_vi.md` (tăng phiên bản tài liệu, ví dụ `v1.0` → `v1.1`).<br>- Người phụ trách cập nhật `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md` (nếu thêm/bớt gói công việc), Kế hoạch tiến độ và Sổ đăng ký rủi ro.<br>- `PM` thông báo toàn nhóm đồng bộ bản mới; `DEV`/`BA`/`QA` triển khai phần việc theo phân công RACI cập nhật. | **A:** PM<br>**R:** BA, DEV1/DEV2 *(tùy gói việc)*<br>**C/I:** Toàn nhóm | Tài liệu Baseline phiên bản mới, commit Git gắn mã `CR-xxx` |
+| **5** | **Cập nhật Baseline & Triển khai (Update & Execute)** | Nếu CR được chấp thuận:<br>- `BA` cập nhật `02_tuyen_bo_pham_vi.md` (tăng phiên bản tài liệu, ví dụ `v1.1` → `v1.2`).<br>- Người phụ trách cập nhật `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md` (nếu thêm/bớt gói công việc), Kế hoạch tiến độ và Sổ đăng ký rủi ro.<br>- `PM` thông báo toàn nhóm đồng bộ bản mới; `DEV`/`BA`/`QA` triển khai phần việc theo phân công RACI cập nhật. | **A:** PM<br>**R:** BA, DEV1/DEV2 *(tùy gói việc)*<br>**C/I:** Toàn nhóm | Tài liệu Baseline phiên bản mới, commit Git gắn mã `CR-xxx` |
 | **6** | **Kiểm chứng & Đóng CR (Verify & Close)** | `QA` và `BA` kiểm tra đầu ra thực tế so với nội dung đã duyệt trong `CR-xxx` (chạy kiểm thử chức năng/hồi quy nếu có thay đổi mã nguồn). Khi đạt tiêu chí nghiệm thu, `PM` chuyển trạng thái trong **Change Log** thành `Đã hoàn thành (Closed)` và lưu trữ hồ sơ phục vụ báo cáo tổng kết đồ án. | **A:** PM<br>**R:** QA, BA<br>**I:** DEV1, DEV2, GVHD | Kết quả kiểm chứng & Change Log cập nhật `Closed` |
 
 ### 6.3. Bộ tiêu chí đánh giá tác động thay đổi (Impact Assessment Matrix)
@@ -255,7 +255,7 @@ Nhóm sao chép biểu mẫu dưới đây mỗi khi phát sinh yêu cầu thay 
 - **Người đề xuất:** [Họ và tên – Vai trò]
 - **Tên thay đổi:** [Tiêu đề ngắn gọn của yêu cầu]
 - **Mức độ khẩn cấp:** [ ] Thấp   [ ] Trung bình   [ ] Cao
-- **Mã WBS / Phân hệ bị ảnh hưởng:** [Ví dụ: 1.3.4 / P6 – Xác thực vân tay]
+- **Mã WBS / Phân hệ bị ảnh hưởng:** [Ví dụ: 1.3.4 / F6 – Xác thực bằng vân tay]
 
 #### 1. Mô tả yêu cầu thay đổi
 - **Hiện trạng theo Baseline:** [Mô tả những gì đang được quy định trong tệp 02/03]
@@ -287,11 +287,11 @@ Nhóm sao chép biểu mẫu dưới đây mỗi khi phát sinh yêu cầu thay 
 
 - **Mã CR:** `CR-000 (Minh họa)`
 - **Người đề xuất:** Nguyễn Đăng Quyền (DEV1)
-- **Tên thay đổi:** Bổ sung chế độ mô phỏng đầu đọc vân tay (Fingerprint Simulator) trong Giai đoạn 3 và chuyển phương thức so khớp sang 1–1 theo MSV
-- **Mã WBS / Phân hệ bị ảnh hưởng:** `1.2.3`, `1.3.4`, `1.4.3` / Phân hệ `P6 – Xác thực bằng vân tay`
-- **Lý do:** Thiết bị đọc vân tay vật lý đặt mua bị giao trễ 02 tuần so với kế hoạch Tuần 5; cần giao diện phần cứng trừu tượng và chế độ mô phỏng để `DEV2` và `QA` không bị tắc nghẽn tiến độ tích hợp và viết Test Cases.
+- **Tên thay đổi:** Kích hoạt chế độ mô phỏng đầu đọc vân tay (Fingerprint Simulator) trong Giai đoạn 3 và chốt phương thức so khớp sang 1–1 theo MSV
+- **Mã WBS / Phân hệ bị ảnh hưởng:** `1.2.3`, `1.3.4`, `1.4.3` / Phân hệ `F6 – Xác thực bằng vân tay`
+- **Lý do:** Thiết bị đọc vân tay vật lý đặt mua bị giao trễ 02 tuần so với kế hoạch Tuần 5; cần kích hoạt chế độ mô phỏng dự phòng đã tách lớp phần cứng để `DEV2` và `QA` không bị tắc nghẽn tiến độ tích hợp và viết Test Cases.
 - **Đánh giá tác động:**
-  - *Phạm vi (1 điểm):* Không làm thay đổi chức năng cốt lõi của P6, giữ nguyên khả năng gắn thiết bị thật ngay khi có hàng.
+  - *Phạm vi (1 điểm):* Không làm thay đổi chức năng cốt lõi của `F6`, giữ nguyên khả năng gắn thiết bị thật ngay khi có hàng.
   - *Tiến độ (2 điểm):* Tốn thêm ~2 ngày công của `DEV1` để viết lớp Adapter/Simulator, nhưng giúp bảo vệ mốc Tuần 8 của toàn nhóm.
   - *Kỹ thuật (2 điểm):* Cần định nghĩa interface chuẩn `FingerprintProvider` cho cả thiết bị thật và Simulator.
   - *Kiểm thử (2 điểm):* `QA` tách riêng kịch bản kiểm thử logic (trên Simulator) và kịch bản đo tỷ lệ MT2 ≥ 95% (khi có thiết bị thật).
@@ -315,7 +315,8 @@ Mọi yêu cầu thay đổi chính thức của dự án sau khi chốt Scope B
 
 | Phiên bản | Ngày | Người thực hiện | Nội dung thay đổi | Trạng thái |
 | :-: | :-: | :--- | :--- | :--- |
-| `v1.0` | 07/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Khởi tạo tài liệu Ma trận trách nhiệm RACI (28 gói công việc WBS theo 5 giai đoạn) và Quy trình kiểm soát thay đổi phạm vi (Change Request 06 bước, phân tầng CCB, biểu mẫu CR và Change Log). | **Dự thảo (Draft)** – *Chờ đồng bộ mã WBS với tệp 03 và cả nhóm xác nhận* |
+| `v1.0` | 07/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Khởi tạo tài liệu Ma trận trách nhiệm RACI (28 gói công việc WBS theo 5 giai đoạn) và Quy trình kiểm soát thay đổi phạm vi (Change Request 06 bước, phân tầng CCB, biểu mẫu CR và Change Log). | **Dự thảo (Draft)** |
+| `v1.1` | 07/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Đối chiếu và đồng bộ với `02_tuyen_bo_pham_vi.md` (`v1.1`): thống nhất ký hiệu phân hệ `F1`–`F9`, danh mục giả định `GĐ-01`–`GĐ-07`, tham chiếu quy trình CR 04 bước tại Mục 10.2 và tình huống minh họa chế độ mô phỏng `F6`. | **Dự thảo (Draft)** – *Chờ đồng bộ mã WBS với tệp 03 và cả nhóm xác nhận* |
 
 ### 8.2. Bảng xác nhận rà soát nội bộ nhóm `nhom4-66httt1`
 
