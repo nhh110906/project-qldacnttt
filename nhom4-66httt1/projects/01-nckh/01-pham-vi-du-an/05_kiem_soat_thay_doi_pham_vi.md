@@ -5,7 +5,7 @@
 - **Nhóm thực hiện:** `nhom4-66httt1`
 - **Dự án:** `01-nckh` – *Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay*
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
-- **Nhiệm vụ:** Task 01 – Xác định phạm vi dự án
+- **Nhiệm vụ:** Task 01 – Kiểm soát thay đổi phạm vi 
 - **Người phụ trách tệp:** Nguyễn Thùy Dương (Thành viên, QA / Tester) – MSV `2451160764`
 - **Tài liệu tham chiếu & kế thừa:**
   - `nhom4-66httt1/danhsachnhom.md`
