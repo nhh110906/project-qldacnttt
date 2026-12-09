@@ -58,8 +58,7 @@ Tài liệu **Cấu trúc phân rã công việc (Work Breakdown Structure – W
 
 ```mermaid
 flowchart TD
-    W10["Cấp 1 - 1.0 Dự án: Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay"] 
-    22
+    W10["Cấp 1 - 1.0 Dự án: Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay"]
 
     W10 --> W11["Cấp 2 - 1.1 Khởi tạo & Xác định phạm vi (Tuần 1-2)"]
     W10 --> W12["Cấp 2 - 1.2 Khảo sát, Phân tích & Thiết kế (Tuần 3-4)"]
