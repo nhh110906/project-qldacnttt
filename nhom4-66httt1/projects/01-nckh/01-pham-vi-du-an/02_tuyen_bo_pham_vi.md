@@ -4,7 +4,7 @@
 - **Nhóm:** `nhom4-66httt1` (Lớp học phần: `66HTTT1`)
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 - **Dự án:** `01-nckh` – Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay *(Xây dựng hệ thống quản lý điểm danh sinh viên sử dụng công nghệ nhận dạng khuôn mặt và xác thực vân tay)*
-- **Nhiệm vụ:** Task 01 – Tuyên bố phạm vi dự án
+- **Nhiệm vụ:** Task 02 – Tuyên bố phạm vi dự án
 - **Người phụ trách tệp:** Nguyễn Thị Ngọc Khánh (BA) – MSV `2451160797`
 - **Tài liệu liên quan & kế thừa:**
   - `01_tong_quan_va_muc_tieu.md` (Bối cảnh bài toán, mục tiêu SMART `MT1`–`MT5`, mốc tiến độ dự kiến, bên liên quan và rủi ro ban đầu)
