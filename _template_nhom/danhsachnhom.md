@@ -2,7 +2,7 @@
 
 ## 1. Thông Tin Chung
 
-- **Tên nhóm:** [`nhom04-66httt1`]
+- **Tên nhóm:** [Điền tên nhóm theo định dạng: `<ten-nhom>-<ten-lop>`, ví dụ: `nhom01-65cntt1`]
 - **Tên lớp học phần:** [Điền mã hoặc tên lớp học phần Quản Lý Dự Án CNTT]
 - **Tên đề tài / dự án:** [Điền tên đề tài đồ án / dự án CNTT]
 - **Giảng viên hướng dẫn:** [Điền tên giảng viên]
