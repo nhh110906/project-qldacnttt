@@ -1,6 +1,6 @@
 # 02. TUYÊN BỐ PHẠM VI DỰ ÁN (PROJECT SCOPE STATEMENT)
 
-- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT)
+- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT)- 66HTTT1
 - **Nhóm:** `nhom4-66httt1` (Lớp học phần: `66HTTT1`)
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 - **Dự án:** `01-nckh` – Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay *(Xây dựng hệ thống quản lý điểm danh sinh viên sử dụng công nghệ nhận dạng khuôn mặt và xác thực vân tay)*
