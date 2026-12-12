@@ -6,7 +6,7 @@
 - **Dự án:** `01-nckh` – *Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay*
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 - **Nhiệm vụ:** Task 03 – Ước lượng nguồn lực và Đánh giá nguồn lực dự án NCKH
-- **Người phụ trách tệp:** Nguyễn Đăng Quyền (Thành viên, DEV1) – MSV `2451160818`
+- **Người phụ trách tệp:** Nguyễn Đăng Quyền (DEV1 – MSV `2451160818`, Đợt 1) & Nguyễn Duy Kiên (DEV2 – MSV `2451160799`, Đợt 2)
 - **Tài liệu đầu vào & tham chiếu:**
   - `nhom4-66httt1/danhsachnhom.md` (05 thành viên, vai trò và tỷ lệ đóng góp 20%/người)
   - `01-pham-vi-du-an/01_tong_quan_va_muc_tieu.md` (bối cảnh, 05 mục tiêu SMART `MT1`–`MT5`, lộ trình 12 tuần, 04 rủi ro ban đầu)
@@ -14,8 +14,9 @@
   - `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (28 gói công việc `1.1.1`–`1.5.4`, Từ điển WBS)
   - `01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md` (Ma trận RACI và quy trình CR)
   - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` (RBS, Skill Matrix, quỹ giờ khả dụng `130.95 h`, `Focus Factor 0.75`, `RBS-4.3` – quỹ dự phòng rủi ro `10%–20%`)
-- **Phiên bản tài liệu:** `v1.0 – Dự thảo (Draft)`
-- **Ngày lập:** 11/12/2026
+  - `03-uoc-luong-nguon-luc/05_du_toan_chi_phi_va_ha_tang.md` (Hạ tầng, đơn giá giờ công quy đổi theo vai trò, chi phí trực tiếp KB1/KB2)
+- **Phiên bản tài liệu:** `v1.1 – Hoàn thiện Đợt 2 (Chờ Đợt 3 cân bằng tải & chốt Baseline)`
+- **Ngày lập:** 11/12/2026 *(Cập nhật Đợt 2: 12/12/2026)*
 
 > **Nguyên tắc trung thực số liệu:** Toàn bộ 28 gói WBS Cấp 3 đều được ước lượng ba điểm `O`, `M`, `P` dựa trên khối lượng deliverables thực tế trong Từ điển WBS, năng lực trong Skill Matrix và ràng buộc quỹ giờ tại tệp `01`. Tài liệu **không bịa số liệu thực tế**, không dùng số liệu của dự án khác; các giả định và mức độ bất định được ghi rõ để nhóm rà soát và cập nhật sau khi chốt công nghệ, thiết bị và dữ liệu mẫu.
 
@@ -37,6 +38,7 @@
    - [2.3. Bảng PERT chi tiết 28 gói](#23-bảng-pert-chi-tiết-28-gói)
    - [2.4. Basis of Estimates 28 gói](#24-basis-of-estimates-28-gói)
    - [2.5. Kiểm tra ràng buộc O ≤ M ≤ P và độ phủ 100%](#25-kiểm-tra-ràng-buộc-o--m--p-và-độ-phủ-100)
+   - [2.6. Phân bổ nỗ lực PERT chi tiết theo 05 vai trò (RACI)](#26-phân-bổ-nỗ-lực-pert-chi-tiết-theo-05-vai-trò-raci)
 3. [Cộng dồn từ dưới lên: WP → Milestone → Dự án](#3-cộng-dồn-từ-dưới-lên-wp--milestone--dự-án)
    - [3.1. Cộng dồn theo Milestone](#31-cộng-dồn-theo-milestone)
    - [3.2. Cộng dồn toàn dự án](#32-cộng-dồn-toàn-dự-án)
@@ -50,16 +52,20 @@
    - [4.4. Cơ chế tránh cộng trùng](#44-cơ-chế-tránh-cộng-trùng)
 5. [Kiểm tra chéo năng lực và độ bất định](#5-kiểm-tra-chéo-năng-lực-và-độ-bất-định)
    - [5.1. Kiểm tra theo giai đoạn](#51-kiểm-tra-theo-giai-đoạn)
-   - [5.2. Kiểm tra theo vai trò](#52-kiểm-tra-theo-vai-trò)
+   - [5.2. Kiểm tra theo vai trò và Ma trận 05 Giai đoạn × 05 Vai trò](#52-kiểm-tra-theo-vai-trò-và-ma-trận-05-giai-đoạn--05-vai-trò)
    - [5.3. Phân tích độ bất định và top gói rủi ro](#53-phân-tích-độ-bất-định-và-top-gói-rủi-ro)
    - [5.4. Khuyến nghị điều chỉnh](#54-khuyến-nghị-điều-chỉnh)
-6. [Kết luận và khuyến nghị](#6-kết-luận-và-khuyến-nghị)
-7. [Phụ lục](#7-phụ-lục)
-   - [7.1. Mẫu GitHub Issue](#71-mẫu-github-issue)
-   - [7.2. Ví dụ tính PERT](#72-ví-dụ-tính-pert)
-   - [7.3. Nhật ký phiên bản](#73-nhật-ký-phiên-bản)
-   - [7.4. Xác nhận rà soát](#74-xác-nhận-rà-soát)
-   - [7.5. Bảng đối chiếu yêu cầu nhiệm vụ](#75-bảng-đối-chiếu-yêu-cầu-nhiệm-vụ)
+6. [Tài nguyên phi nhân sự và Dự toán quy đổi từ PERT (Liên kết tệp 05)](#6-tài-nguyên-phi-nhân-sự-và-dự-toán-quy-đổi-từ-pert-liên-kết-tệp-05)
+   - [6.1. Tổng hợp tài nguyên phi nhân sự theo RBS-2 và RBS-3](#61-tổng-hợp-tài-nguyên-phi-nhân-sự-theo-rbs-2-và-rbs-3)
+   - [6.2. Quy đổi chi phí nhân công PERT theo 05 giai đoạn × 05 vai trò](#62-quy-đổi-chi-phí-nhân-công-pert-theo-05-giai-đoạn--05-vai-trò)
+   - [6.3. Tổng hợp dự toán ngân sách dự án (BAC)](#63-tổng-hợp-dự-toán-ngân-sách-dự-án-bac)
+7. [Kết luận và khuyến nghị](#7-kết-luận-và-khuyến-nghị)
+8. [Phụ lục](#8-phụ-lục)
+   - [8.1. Mẫu GitHub Issue](#81-mẫu-github-issue)
+   - [8.2. Ví dụ tính PERT](#82-ví-dụ-tính-pert)
+   - [8.3. Nhật ký phiên bản](#83-nhật-ký-phiên-bản)
+   - [8.4. Xác nhận rà soát](#84-xác-nhận-rà-soát)
+   - [8.5. Bảng đối chiếu yêu cầu nhiệm vụ](#85-bảng-đối-chiếu-yêu-cầu-nhiệm-vụ)
 
 ---
 
@@ -192,14 +198,14 @@ P90_milestone = E_milestone + 1.2816 × σ_milestone
 | ISSUE-WP-1.1.2 | 1.1.2 | [WP-1.1.2] Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | 1.1 | PM | work-package, phase:1, owner:PM | #TBD | Backlog |
 | ISSUE-WP-1.1.3 | 1.1.3 | [WP-1.1.3] Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Tiêu chí nghiệm thu) | 1.1 | BA | work-package, phase:1, owner:BA | #TBD | Backlog |
 | ISSUE-WP-1.1.4 | 1.1.4 | [WP-1.1.4] Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | 1.1 | DEV1 | work-package, phase:1, owner:DEV1 | #TBD | Backlog |
-| ISSUE-WP-1.1.5 | 1.1.5 | [WP-1.1.5] Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | 1.1 | DEV2 | work-package, phase:1, owner:DEV2 | #TBD | Backlog |
-| ISSUE-WP-1.1.6 | 1.1.6 | [WP-1.1.6] Lập kế hoạch tiến độ (Gantt), Sổ đăng ký rủi ro & Chốt Scope Baseline | 1.1 | PM | work-package, phase:1, owner:PM | #TBD | Backlog |
+| ISSUE-WP-1.1.5 | 1.1.5 | [WP-1.1.5] Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | 1.1 | DEV2/QA | work-package, phase:1, owner:DEV2/QA | #TBD | Backlog |
+| ISSUE-WP-1.1.6 | 1.1.6 | [WP-1.1.6] Lập kế hoạch tiến độ (Gantt), Sổ đăng ký rủi ro & Chốt Scope Baseline | 1.1 | PM/BA | work-package, phase:1, owner:PM/BA | #TBD | Backlog |
 | ISSUE-WP-1.2.1 | 1.2.1 | [WP-1.2.1] Khảo sát quy trình điểm danh thực tế & xác nhận giả định GĐ-01–GĐ-07 | 1.2 | BA | work-package, phase:2, owner:BA | #TBD | Backlog |
 | ISSUE-WP-1.2.2 | 1.2.2 | [WP-1.2.2] Soạn thảo SRS, Use Case & luồng nghiệp vụ F1–F9 | 1.2 | BA | work-package, phase:2, owner:BA | #TBD | Backlog |
-| ISSUE-WP-1.2.3 | 1.2.3 | [WP-1.2.3] Đánh giá & chốt công nghệ (AI/CV, Backend, Frontend, CSDL) và thiết bị/SDK vân tay | 1.2 | DEV1 | work-package, phase:2, owner:DEV1 | #TBD | Backlog |
-| ISSUE-WP-1.2.4 | 1.2.4 | [WP-1.2.4] Thiết kế kiến trúc tổng thể & giải pháp bảo mật dữ liệu sinh trắc học | 1.2 | DEV1 | work-package, phase:2, owner:DEV1 | #TBD | Backlog |
+| ISSUE-WP-1.2.3 | 1.2.3 | [WP-1.2.3] Đánh giá & chốt công nghệ (AI/CV, Backend, Frontend, CSDL) và thiết bị/SDK vân tay | 1.2 | DEV1/DEV2 | work-package, phase:2, owner:DEV1/DEV2 | #TBD | Backlog |
+| ISSUE-WP-1.2.4 | 1.2.4 | [WP-1.2.4] Thiết kế kiến trúc tổng thể & giải pháp bảo mật dữ liệu sinh trắc học | 1.2 | DEV1/DEV2 | work-package, phase:2, owner:DEV1/DEV2 | #TBD | Backlog |
 | ISSUE-WP-1.2.5 | 1.2.5 | [WP-1.2.5] Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | 1.2 | DEV2 | work-package, phase:2, owner:DEV2 | #TBD | Backlog |
-| ISSUE-WP-1.2.6 | 1.2.6 | [WP-1.2.6] Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | 1.2 | BA | work-package, phase:2, owner:BA | #TBD | Backlog |
+| ISSUE-WP-1.2.6 | 1.2.6 | [WP-1.2.6] Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | 1.2 | BA/DEV2 | work-package, phase:2, owner:BA/DEV2 | #TBD | Backlog |
 | ISSUE-WP-1.3.1 | 1.3.1 | [WP-1.3.1] Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm (có đồng thuận, lưu nội bộ) | 1.3 | BA/QA | work-package, phase:3, owner:BA/QA | #TBD | Backlog |
 | ISSUE-WP-1.3.2 | 1.3.2 | [WP-1.3.2] Thiết lập môi trường phát triển, khởi tạo lược đồ CSDL & dữ liệu danh mục mẫu | 1.3 | DEV2 | work-package, phase:3, owner:DEV2 | #TBD | Backlog |
 | ISSUE-WP-1.3.3 | 1.3.3 | [WP-1.3.3] Phát triển Module nhận diện khuôn mặt (F5: đăng ký mẫu, trích xuất đặc trưng, check-in) | 1.3 | DEV1 | work-package, phase:3, owner:DEV1 | #TBD | Backlog |
@@ -219,38 +225,38 @@ P90_milestone = E_milestone + 1.2816 × σ_milestone
 
 ### 2.3. Bảng PERT chi tiết 28 gói
 
-> **Cách đọc:** `O`, `M`, `P`, `E`, `σ` tính bằng giờ công; `σ²` dùng để cộng dồn phương sai; `P/O` là chỉ báo độ bất định tương đối. Mọi dòng đều thỏa `O ≤ M ≤ P` (kiểm tra tại Mục 2.5).
+> **Cách đọc:** `O`, `M`, `P`, `E`, `σ`, `P−O` tính bằng giờ công; `σ²` dùng để cộng dồn phương sai; `P/O` là chỉ báo độ bất định tương đối. Cột **Cảnh báo rủi ro (`C06`)** gắn cờ theo ngưỡng: **`🔴 Cao`** (`σ ≥ 0.67 h` hoặc `P−O ≥ 4.0 h`), **`🟡 Trung bình`** (`0.50 ≤ σ < 0.67 h` hoặc `3.0 ≤ P−O < 4.0 h`), **`🟢 Thấp`** (`σ < 0.50 h`). Mọi dòng đều thỏa `O ≤ M ≤ P` (kiểm tra tại Mục 2.5).
 
-| Mã WBS | Mã Issue | Gói công việc | Milestone | Owner | O (h) | M (h) | P (h) | E (h) | σ (h) | σ² | P/O |
-|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1.1.1 | ISSUE-WP-1.1.1 | Thành lập nhóm, phân vai, thiết lập kho Fork và nhánh | 1.1 | PM | 1.5 | 2.5 | 4 | 2.58 | 0.42 | 0.1736 | 2.67 |
-| 1.1.2 | ISSUE-WP-1.1.2 | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | 1.1 | PM | 2 | 3 | 4.5 | 3.08 | 0.42 | 0.1736 | 2.25 |
-| 1.1.3 | ISSUE-WP-1.1.3 | Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Tiêu chí nghiệm thu) | 1.1 | BA | 3 | 4 | 6 | 4.17 | 0.50 | 0.2500 | 2.00 |
-| 1.1.4 | ISSUE-WP-1.1.4 | Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | 1.1 | DEV1 | 3.5 | 5 | 7 | 5.08 | 0.58 | 0.3403 | 2.00 |
-| 1.1.5 | ISSUE-WP-1.1.5 | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | 1.1 | DEV2 | 2 | 3 | 5 | 3.17 | 0.50 | 0.2500 | 2.50 |
-| 1.1.6 | ISSUE-WP-1.1.6 | Lập kế hoạch tiến độ (Gantt), Sổ đăng ký rủi ro & Chốt Scope Baseline | 1.1 | PM | 2 | 3 | 4.5 | 3.08 | 0.42 | 0.1736 | 2.25 |
-| 1.2.1 | ISSUE-WP-1.2.1 | Khảo sát quy trình điểm danh thực tế & xác nhận giả định GĐ-01–GĐ-07 | 1.2 | BA | 2.5 | 3 | 4.5 | 3.17 | 0.33 | 0.1111 | 1.80 |
-| 1.2.2 | ISSUE-WP-1.2.2 | Soạn thảo SRS, Use Case & luồng nghiệp vụ F1–F9 | 1.2 | BA | 4.5 | 6 | 8 | 6.08 | 0.58 | 0.3403 | 1.78 |
-| 1.2.3 | ISSUE-WP-1.2.3 | Đánh giá & chốt công nghệ (AI/CV, Backend, Frontend, CSDL) và thiết bị/SDK vân tay | 1.2 | DEV1 | 2 | 2.5 | 4 | 2.67 | 0.33 | 0.1111 | 2.00 |
-| 1.2.4 | ISSUE-WP-1.2.4 | Thiết kế kiến trúc tổng thể & giải pháp bảo mật dữ liệu sinh trắc học | 1.2 | DEV1 | 2.5 | 3 | 5 | 3.25 | 0.42 | 0.1736 | 2.00 |
-| 1.2.5 | ISSUE-WP-1.2.5 | Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | 1.2 | DEV2 | 2.5 | 3 | 4.5 | 3.17 | 0.33 | 0.1111 | 1.80 |
-| 1.2.6 | ISSUE-WP-1.2.6 | Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | 1.2 | BA | 2 | 2.5 | 4 | 2.67 | 0.33 | 0.1111 | 2.00 |
-| 1.3.1 | ISSUE-WP-1.3.1 | Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm (có đồng thuận, lưu nội bộ) | 1.3 | BA/QA | 2 | 3 | 4.5 | 3.08 | 0.42 | 0.1736 | 2.25 |
-| 1.3.2 | ISSUE-WP-1.3.2 | Thiết lập môi trường phát triển, khởi tạo lược đồ CSDL & dữ liệu danh mục mẫu | 1.3 | DEV2 | 1.5 | 2.5 | 4 | 2.58 | 0.42 | 0.1736 | 2.67 |
-| 1.3.3 | ISSUE-WP-1.3.3 | Phát triển Module nhận diện khuôn mặt (F5: đăng ký mẫu, trích xuất đặc trưng, check-in) | 1.3 | DEV1 | 5 | 7 | 10 | 7.17 | 0.83 | 0.6944 | 2.00 |
-| 1.3.4 | ISSUE-WP-1.3.4 | Phát triển Module xác thực vân tay & chế độ mô phỏng dự phòng (F6: tích hợp SDK) | 1.3 | DEV1 | 4 | 5.5 | 8 | 5.67 | 0.67 | 0.4444 | 2.00 |
-| 1.3.5 | ISSUE-WP-1.3.5 | Phát triển Backend/API nghiệp vụ (F1–F4, F7–F9: sinh viên, lớp, RBAC, buổi học, báo cáo) | 1.3 | DEV2 | 5 | 7 | 10 | 7.17 | 0.83 | 0.6944 | 2.00 |
-| 1.3.6 | ISSUE-WP-1.3.6 | Phát triển Giao diện người dùng cho Giảng viên & Quản trị viên (F1–F9) | 1.3 | DEV2 | 4 | 5.5 | 8 | 5.67 | 0.67 | 0.4444 | 2.00 |
-| 1.3.7 | ISSUE-WP-1.3.7 | Tích hợp toàn hệ thống (Camera + Vân tay + Backend + Frontend + CSDL), Code Review & tối ưu | 1.3 | DEV1/DEV2 | 3 | 4.5 | 7 | 4.67 | 0.67 | 0.4444 | 2.33 |
-| 1.4.1 | ISSUE-WP-1.4.1 | Lập Kế hoạch kiểm thử (Test Plan), kịch bản kiểm thử (Test Cases) & dữ liệu test | 1.4 | QA | 2 | 3 | 4.5 | 3.08 | 0.42 | 0.1736 | 2.25 |
-| 1.4.2 | ISSUE-WP-1.4.2 | Kiểm thử chức năng các phân hệ nghiệp vụ (F1–F4, F7–F9) & phân quyền RBAC | 1.4 | QA | 3 | 4 | 6 | 4.17 | 0.50 | 0.2500 | 2.00 |
-| 1.4.3 | ISSUE-WP-1.4.3 | Kiểm thử đo độ chính xác khuôn mặt (F5, MT1 ≥ 90%) & tỷ lệ xác thực vân tay (F6, MT2 ≥ 95%) | 1.4 | QA | 3 | 4 | 6 | 4.17 | 0.50 | 0.2500 | 2.00 |
-| 1.4.4 | ISSUE-WP-1.4.4 | Sửa lỗi (Bug Fixing), tối ưu hiệu năng và kiểm thử hồi quy (Regression Testing) | 1.4 | DEV1/DEV2/QA | 3.5 | 5 | 7 | 5.08 | 0.58 | 0.3403 | 2.00 |
-| 1.4.5 | ISSUE-WP-1.4.5 | Chạy thử nghiệm thực tế (Pilot Test) với tối thiểu 01 lớp/nhóm SV mẫu & lập biên bản | 1.4 | PM/BA/DEV/QA | 2.5 | 3.5 | 5 | 3.58 | 0.42 | 0.1736 | 2.00 |
-| 1.5.1 | ISSUE-WP-1.5.1 | Biên soạn Tài liệu hướng dẫn cài đặt & Hướng dẫn sử dụng (HDSD cho GV, QTV, SV) | 1.5 | BA | 3 | 4 | 6 | 4.17 | 0.50 | 0.2500 | 2.00 |
-| 1.5.2 | ISSUE-WP-1.5.2 | Tổng hợp Báo cáo kiểm thử, Báo cáo tổng kết đồ án & Slide thuyết trình | 1.5 | PM/BA/DEV/QA | 4 | 5.5 | 8 | 5.67 | 0.67 | 0.4444 | 2.00 |
-| 1.5.3 | ISSUE-WP-1.5.3 | Kiểm tra quy chuẩn kho GitHub (.gitignore, bảo mật dữ liệu) & mở Pull Request nộp bài | 1.5 | PM | 1.5 | 2 | 3 | 2.08 | 0.25 | 0.0625 | 2.00 |
-| 1.5.4 | ISSUE-WP-1.5.4 | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | 1.5 | PM/BA/DEV/QA | 1.5 | 2 | 3.5 | 2.17 | 0.33 | 0.1111 | 2.33 |
+| Mã WBS | Mã Issue | Gói công việc | Milestone | Owner (`R` RACI) | O (h) | M (h) | P (h) | E (h) | P−O (h) | σ (h) | σ² | P/O | Cảnh báo rủi ro |
+|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
+| 1.1.1 | ISSUE-WP-1.1.1 | Thành lập nhóm, phân vai, thiết lập kho Fork và nhánh | 1.1 | PM | 1.5 | 2.5 | 4 | 2.58 | 2.5 | 0.42 | 0.1736 | 2.67 | 🟢 Thấp |
+| 1.1.2 | ISSUE-WP-1.1.2 | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | 1.1 | PM | 2 | 3 | 4.5 | 3.08 | 2.5 | 0.42 | 0.1736 | 2.25 | 🟢 Thấp |
+| 1.1.3 | ISSUE-WP-1.1.3 | Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Tiêu chí nghiệm thu) | 1.1 | BA | 3 | 4 | 6 | 4.17 | 3.0 | 0.50 | 0.2500 | 2.00 | 🟡 Trung bình |
+| 1.1.4 | ISSUE-WP-1.1.4 | Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | 1.1 | DEV1 | 3.5 | 5 | 7 | 5.08 | 3.5 | 0.58 | 0.3403 | 2.00 | 🟡 Trung bình |
+| 1.1.5 | ISSUE-WP-1.1.5 | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | 1.1 | DEV2/QA | 2 | 3 | 5 | 3.17 | 3.0 | 0.50 | 0.2500 | 2.50 | 🟡 Trung bình |
+| 1.1.6 | ISSUE-WP-1.1.6 | Lập kế hoạch tiến độ (Gantt), Sổ đăng ký rủi ro & Chốt Scope Baseline | 1.1 | PM/BA | 2 | 3 | 4.5 | 3.08 | 2.5 | 0.42 | 0.1736 | 2.25 | 🟢 Thấp |
+| 1.2.1 | ISSUE-WP-1.2.1 | Khảo sát quy trình điểm danh thực tế & xác nhận giả định GĐ-01–GĐ-07 | 1.2 | BA | 2.5 | 3 | 4.5 | 3.17 | 2.0 | 0.33 | 0.1111 | 1.80 | 🟢 Thấp |
+| 1.2.2 | ISSUE-WP-1.2.2 | Soạn thảo SRS, Use Case & luồng nghiệp vụ F1–F9 | 1.2 | BA | 4.5 | 6 | 8 | 6.08 | 3.5 | 0.58 | 0.3403 | 1.78 | 🟡 Trung bình |
+| 1.2.3 | ISSUE-WP-1.2.3 | Đánh giá & chốt công nghệ (AI/CV, Backend, Frontend, CSDL) và thiết bị/SDK vân tay | 1.2 | DEV1/DEV2 | 2 | 2.5 | 4 | 2.67 | 2.0 | 0.33 | 0.1111 | 2.00 | 🟢 Thấp *(K4 gap)* |
+| 1.2.4 | ISSUE-WP-1.2.4 | Thiết kế kiến trúc tổng thể & giải pháp bảo mật dữ liệu sinh trắc học | 1.2 | DEV1/DEV2 | 2.5 | 3 | 5 | 3.25 | 2.5 | 0.42 | 0.1736 | 2.00 | 🟢 Thấp |
+| 1.2.5 | ISSUE-WP-1.2.5 | Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | 1.2 | DEV2 | 2.5 | 3 | 4.5 | 3.17 | 2.0 | 0.33 | 0.1111 | 1.80 | 🟢 Thấp |
+| 1.2.6 | ISSUE-WP-1.2.6 | Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | 1.2 | BA/DEV2 | 2 | 2.5 | 4 | 2.67 | 2.0 | 0.33 | 0.1111 | 2.00 | 🟢 Thấp |
+| 1.3.1 | ISSUE-WP-1.3.1 | Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm (có đồng thuận, lưu nội bộ) | 1.3 | BA/QA | 2 | 3 | 4.5 | 3.08 | 2.5 | 0.42 | 0.1736 | 2.25 | 🟢 Thấp |
+| 1.3.2 | ISSUE-WP-1.3.2 | Thiết lập môi trường phát triển, khởi tạo lược đồ CSDL & dữ liệu danh mục mẫu | 1.3 | DEV2 | 1.5 | 2.5 | 4 | 2.58 | 2.5 | 0.42 | 0.1736 | 2.67 | 🟢 Thấp |
+| 1.3.3 | ISSUE-WP-1.3.3 | Phát triển Module nhận diện khuôn mặt (F5: đăng ký mẫu, trích xuất đặc trưng, check-in) | 1.3 | DEV1 | 5 | 7 | 10 | 7.17 | 5.0 | 0.83 | 0.6944 | 2.00 | **🔴 Cao** |
+| 1.3.4 | ISSUE-WP-1.3.4 | Phát triển Module xác thực vân tay & chế độ mô phỏng dự phòng (F6: tích hợp SDK) | 1.3 | DEV1 | 4 | 5.5 | 8 | 5.67 | 4.0 | 0.67 | 0.4444 | 2.00 | **🔴 Cao** |
+| 1.3.5 | ISSUE-WP-1.3.5 | Phát triển Backend/API nghiệp vụ (F1–F4, F7–F9: sinh viên, lớp, RBAC, buổi học, báo cáo) | 1.3 | DEV2 | 5 | 7 | 10 | 7.17 | 5.0 | 0.83 | 0.6944 | 2.00 | **🔴 Cao** |
+| 1.3.6 | ISSUE-WP-1.3.6 | Phát triển Giao diện người dùng cho Giảng viên & Quản trị viên (F1–F9) | 1.3 | DEV2 | 4 | 5.5 | 8 | 5.67 | 4.0 | 0.67 | 0.4444 | 2.00 | **🔴 Cao** |
+| 1.3.7 | ISSUE-WP-1.3.7 | Tích hợp toàn hệ thống (Camera + Vân tay + Backend + Frontend + CSDL), Code Review & tối ưu | 1.3 | DEV1/DEV2 | 3 | 4.5 | 7 | 4.67 | 4.0 | 0.67 | 0.4444 | 2.33 | **🔴 Cao** |
+| 1.4.1 | ISSUE-WP-1.4.1 | Lập Kế hoạch kiểm thử (Test Plan), kịch bản kiểm thử (Test Cases) & dữ liệu test | 1.4 | QA | 2 | 3 | 4.5 | 3.08 | 2.5 | 0.42 | 0.1736 | 2.25 | 🟢 Thấp |
+| 1.4.2 | ISSUE-WP-1.4.2 | Kiểm thử chức năng các phân hệ nghiệp vụ (F1–F4, F7–F9) & phân quyền RBAC | 1.4 | QA | 3 | 4 | 6 | 4.17 | 3.0 | 0.50 | 0.2500 | 2.00 | 🟡 Trung bình |
+| 1.4.3 | ISSUE-WP-1.4.3 | Kiểm thử đo độ chính xác khuôn mặt (F5, MT1 ≥ 90%) & tỷ lệ xác thực vân tay (F6, MT2 ≥ 95%) | 1.4 | QA | 3 | 4 | 6 | 4.17 | 3.0 | 0.50 | 0.2500 | 2.00 | 🟡 Trung bình |
+| 1.4.4 | ISSUE-WP-1.4.4 | Sửa lỗi (Bug Fixing), tối ưu hiệu năng và kiểm thử hồi quy (Regression Testing) | 1.4 | DEV1/DEV2/QA | 3.5 | 5 | 7 | 5.08 | 3.5 | 0.58 | 0.3403 | 2.00 | 🟡 Trung bình |
+| 1.4.5 | ISSUE-WP-1.4.5 | Chạy thử nghiệm thực tế (Pilot Test) với tối thiểu 01 lớp/nhóm SV mẫu & lập biên bản | 1.4 | PM/BA/DEV/QA | 2.5 | 3.5 | 5 | 3.58 | 2.5 | 0.42 | 0.1736 | 2.00 | 🟢 Thấp |
+| 1.5.1 | ISSUE-WP-1.5.1 | Biên soạn Tài liệu hướng dẫn cài đặt & Hướng dẫn sử dụng (HDSD cho GV, QTV, SV) | 1.5 | BA | 3 | 4 | 6 | 4.17 | 3.0 | 0.50 | 0.2500 | 2.00 | 🟡 Trung bình |
+| 1.5.2 | ISSUE-WP-1.5.2 | Tổng hợp Báo cáo kiểm thử, Báo cáo tổng kết đồ án & Slide thuyết trình | 1.5 | PM/BA/DEV/QA | 4 | 5.5 | 8 | 5.67 | 4.0 | 0.67 | 0.4444 | 2.00 | **🔴 Cao** |
+| 1.5.3 | ISSUE-WP-1.5.3 | Kiểm tra quy chuẩn kho GitHub (.gitignore, bảo mật dữ liệu) & mở Pull Request nộp bài | 1.5 | PM | 1.5 | 2 | 3 | 2.08 | 1.5 | 0.25 | 0.0625 | 2.00 | 🟢 Thấp |
+| 1.5.4 | ISSUE-WP-1.5.4 | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | 1.5 | PM/BA/DEV/QA | 1.5 | 2 | 3.5 | 2.17 | 2.0 | 0.33 | 0.1111 | 2.33 | 🟢 Thấp |
 
 ### 2.4. Basis of Estimates 28 gói
 
@@ -312,6 +318,48 @@ Bảng dưới đây giải thích **vì sao ra `O/M/P`** cho từng gói. Cột
 - 05/05 milestone có cộng dồn tại Mục 3.1.
 - 09/09 phân hệ `F1`–`F9`, 05/05 mục tiêu `MT1`–`MT5`, 07/07 nhóm deliverables đều được ánh xạ qua 28 gói (theo ma trận truy xuất tại `03_wbs_phan_ra_cong_viec.md`).
 - Không có gói nào thuộc Out-of-Scope.
+
+### 2.6. Phân bổ nỗ lực PERT chi tiết theo 05 vai trò (RACI)
+
+Để làm đầu vào minh bạch cho **đánh giá tải (`Utilization %`) theo từng giai đoạn** tại `03_danh_gia_va_can_bang_nguon_luc.md` và **tính chi phí nhân công quy đổi** tại `05_du_toan_chi_phi_va_ha_tang.md`, toàn bộ `112.33 h` Baseline của 28 gói WBS được phân rã tường minh sang 05 vai trò theo nguyên tắc bám sát Ma trận RACI (`04_raci_va_kiem_soat_pham_vi.md`):
+
+- **Gói 01 vai trò `A/R` duy nhất:** phân bổ **100%** giờ công `E` cho vai trò đó.
+- **Gói `A` khác `R` (01 `A` + 01 `R`):** phân bổ **85%** cho người thực hiện (`R`) và **15%** cho người chịu trách nhiệm rà soát/phê duyệt (`A`).
+- **Gói đa `R` phối hợp:** phân bổ theo tỷ trọng phần việc thực tế trong Từ điển WBS (`03_wbs_phan_ra_cong_viec.md`), bảo đảm tổng tỷ lệ mỗi gói đúng bằng **100%**.
+
+| Mã WBS | Giai đoạn | E (h) | Tỷ lệ phân bổ theo RACI (`A`/`R`) | PM (h) | BA (h) | DEV1 (h) | DEV2 (h) | QA (h) |
+| :-: | :-: | ---: | :--- | ---: | ---: | ---: | ---: | ---: |
+| `1.1.1` | `1.1` | 2.58 | PM 100% | 2.58 | 0.00 | 0.00 | 0.00 | 0.00 |
+| `1.1.2` | `1.1` | 3.08 | PM 100% | 3.08 | 0.00 | 0.00 | 0.00 | 0.00 |
+| `1.1.3` | `1.1` | 4.17 | BA 85%, PM 15% | 0.63 | 3.54 | 0.00 | 0.00 | 0.00 |
+| `1.1.4` | `1.1` | 5.08 | DEV1 85%, PM 15% | 0.76 | 0.00 | 4.32 | 0.00 | 0.00 |
+| `1.1.5` | `1.1` | 3.17 | DEV2 60%, QA 25% *(tệp 05)*, PM 15% | 0.48 | 0.00 | 0.00 | 1.90 | 0.79 |
+| `1.1.6` | `1.1` | 3.08 | PM 60%, BA 40% | 1.85 | 1.23 | 0.00 | 0.00 | 0.00 |
+| `1.2.1` | `1.2` | 3.17 | BA 85%, PM 15% | 0.48 | 2.69 | 0.00 | 0.00 | 0.00 |
+| `1.2.2` | `1.2` | 6.08 | BA 100% | 0.00 | 6.08 | 0.00 | 0.00 | 0.00 |
+| `1.2.3` | `1.2` | 2.67 | DEV1 45%, DEV2 40%, PM 15% | 0.40 | 0.00 | 1.20 | 1.07 | 0.00 |
+| `1.2.4` | `1.2` | 3.25 | DEV1 65%, DEV2 35% | 0.00 | 0.00 | 2.11 | 1.14 | 0.00 |
+| `1.2.5` | `1.2` | 3.17 | DEV2 100% | 0.00 | 0.00 | 0.00 | 3.17 | 0.00 |
+| `1.2.6` | `1.2` | 2.67 | BA 65%, DEV2 35% | 0.00 | 1.73 | 0.00 | 0.93 | 0.00 |
+| `1.3.1` | `1.3` | 3.08 | BA 45%, QA 45%, PM 10% | 0.31 | 1.39 | 0.00 | 0.00 | 1.39 |
+| `1.3.2` | `1.3` | 2.58 | DEV2 100% | 0.00 | 0.00 | 0.00 | 2.58 | 0.00 |
+| `1.3.3` | `1.3` | 7.17 | DEV1 100% | 0.00 | 0.00 | 7.17 | 0.00 | 0.00 |
+| `1.3.4` | `1.3` | 5.67 | DEV1 100% | 0.00 | 0.00 | 5.67 | 0.00 | 0.00 |
+| `1.3.5` | `1.3` | 7.17 | DEV2 100% | 0.00 | 0.00 | 0.00 | 7.17 | 0.00 |
+| `1.3.6` | `1.3` | 5.67 | DEV2 100% | 0.00 | 0.00 | 0.00 | 5.67 | 0.00 |
+| `1.3.7` | `1.3` | 4.67 | DEV1 55%, DEV2 45% | 0.00 | 0.00 | 2.57 | 2.10 | 0.00 |
+| `1.4.1` | `1.4` | 3.08 | QA 100% | 0.00 | 0.00 | 0.00 | 0.00 | 3.08 |
+| `1.4.2` | `1.4` | 4.17 | QA 100% | 0.00 | 0.00 | 0.00 | 0.00 | 4.17 |
+| `1.4.3` | `1.4` | 4.17 | QA 100% | 0.00 | 0.00 | 0.00 | 0.00 | 4.17 |
+| `1.4.4` | `1.4` | 5.08 | DEV1 30%, DEV2 30%, QA 30%, PM 10% | 0.51 | 0.00 | 1.53 | 1.53 | 1.53 |
+| `1.4.5` | `1.4` | 3.58 | QA 30%, PM 20%, BA 20%, DEV1 15%, DEV2 15% | 0.72 | 0.72 | 0.54 | 0.54 | 1.08 |
+| `1.5.1` | `1.5` | 4.17 | BA 100% | 0.00 | 4.17 | 0.00 | 0.00 | 0.00 |
+| `1.5.2` | `1.5` | 5.67 | PM 25%, BA 25%, QA 20%, DEV1 15%, DEV2 15% | 1.42 | 1.42 | 0.85 | 0.85 | 1.13 |
+| `1.5.3` | `1.5` | 2.08 | PM 100% | 2.08 | 0.00 | 0.00 | 0.00 | 0.00 |
+| `1.5.4` | `1.5` | 2.17 | Cả 05 thành viên chia đều (20%/người) | 0.43 | 0.43 | 0.43 | 0.43 | 0.43 |
+| **Tổng** | **12 tuần** | **112.33** | **Khớp 100% Baseline P50** | **15.72** | **23.40** | **26.38** | **29.07** | **17.76** |
+
+*(Ghi chú: Cộng tổng tính trên giá trị chưa làm tròn trước khi làm tròn 2 chữ số thập phân để hiển thị; tổng 5 vai trò `15.72 + 23.40 + 26.38 + 29.07 + 17.76 = 112.33 h`, khớp tuyệt đối.)*
 
 ---
 
@@ -494,25 +542,40 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 >
 > Tài liệu dùng `130.95 h` làm trần chính thức để đồng bộ với tệp `01` và `05`.
 
-### 5.2. Kiểm tra theo vai trò
+### 5.2. Kiểm tra theo vai trò và Ma trận 05 Giai đoạn × 05 Vai trò
 
-> **Cơ sở phân bổ:** Tỷ lệ effort theo vai trò được suy ra từ Ma trận RACI (`04_raci...`) và nguyên tắc phối hợp thực tế; **không thay đổi vai trò `A/R`** đã chốt. Đây là giả định phục vụ kiểm tra tải, có thể điều chỉnh khi có CR.
+> **Cơ sở phân bổ:** Toàn bộ số liệu dưới đây được cộng dồn trực tiếp từ **Bảng 2.6** (trước cân bằng tải – *Before Resource Leveling*) và đối chiếu với `Available Hours` trong `01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.3). Đây là bảng đầu vào chính thức cho bước **Đánh giá & Cân bằng nguồn lực** tại tệp `03_danh_gia_va_can_bang_nguon_luc.md`.
 
-| Vai trò | E (h) | Available (h) | Utilization | Còn dư (h) | Nhận xét |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| **PM** – Nguyễn Huy Hoàng | 15.73 | 25.05 | 62.8% | 9.32 | Còn dư nhiều, hỗ trợ điều phối/review |
-| **BA** – Nguyễn Thị Ngọc Khánh | 25.29 | 27.75 | 91.1% | 2.46 | Gần kín, cần theo dõi |
-| **DEV1** – Nguyễn Đăng Quyền | 25.25 | 26.70 | 94.6% | 1.45 | Gần kín, ưu tiên AI/vân tay |
-| **DEV2** – Nguyễn Duy Kiên | 26.21 | 26.70 | 98.2% | 0.49 | **Điểm nghẽn chính**, sát trần |
-| **QA** – Nguyễn Thùy Dương | 19.85 | 24.75 | 80.2% | 4.90 | Còn dư, hỗ trợ test data/retest |
-| **Tổng** | **112.33** | **130.95** | **85.8%** | **18.62** |  |
+**a) Tổng hợp Demand vs. Capacity theo vai trò (toàn dự án 12 tuần – Trước cân bằng):**
 
-**Nhận xét:**
+| Vai trò | E (h) | Available (h) | Utilization | Còn dư / Vượt (h) | Phân loại trạng thái | Nhận xét |
+| :--- | ---: | ---: | ---: | ---: | :---: | :--- |
+| **PM** – Nguyễn Huy Hoàng | 15.72 | 25.05 | 62.8% | +9.33 | Tối ưu (`Optimal`) | Còn dư lớn, có thể hỗ trợ điều phối/review/CSDL |
+| **BA** – Nguyễn Thị Ngọc Khánh | 23.40 | 27.75 | 84.3% | +4.35 | Tối ưu (`Optimal`) | Sát ngưỡng trên Optimal, hỗ trợ test dữ liệu/UI |
+| **DEV1** – Nguyễn Đăng Quyền | 26.38 | 26.70 | 98.8% | +0.32 | **Cận biên (`High Risk`)** | Sát trần, tập trung AI khuôn mặt & SDK vân tay |
+| **DEV2** – Nguyễn Duy Kiên | 29.07 | 26.70 | **108.9%** | **−2.37** | **🔴 Quá tải (`Over-allocated`)** | **Điểm nghẽn chính**, bắt buộc cân bằng tải ở tệp `03` |
+| **QA** – Nguyễn Thùy Dương | 17.76 | 24.75 | 71.8% | +6.99 | Tối ưu (`Optimal`) | Còn dư, có thể viết Test Cases sớm & hỗ trợ kiểm tra UI |
+| **Tổng toàn nhóm** | **112.33** | **130.95** | **85.8%** | **+18.62** | **Chênh lệch Max–Min: `46.1%`** | Vượt mức khuyến nghị `≤ 20%` (`C10`), cần điều phối ở tệp `03` |
 
-- `DEV2` là **điểm nghẽn** với `98.2%` tải; chỉ còn `0.49 h` dư. Bất kỳ phát sinh nào ở `1.3.2`, `1.3.5`, `1.3.6` đều có nguy cơ đẩy `DEV2` vượt trần.
-- `PM` và `QA` còn dư lần lượt `9.32 h` và `4.90 h`; có thể hỗ trợ code review, test data, kiểm tra tài liệu và điều phối.
-- `BA` và `DEV1` gần kín; cần tránh giao thêm việc ngoài phạm vi.
-- Tổng thể `85.8%` là mức hợp lý, nhưng **không còn nhiều dư địa** khi cộng dự phòng 15%.
+**b) Ma trận phân bổ Demand (h) & Utilization (%) theo 05 Giai đoạn × 05 Vai trò (Trước cân bằng):**
+
+| Giai đoạn | PM *(Avail)* | BA *(Avail)* | DEV1 *(Avail)* | DEV2 *(Avail)* | QA *(Avail)* | Tổng E (h) |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **`1.1` Khởi tạo & Phạm vi** *(W1–2)* | **9.38** *(4.50 – 208.4%)* | 4.78 *(5.25 – 91.0%)* | 4.32 *(4.80 – 90.0%)* | 1.90 *(4.95 – 38.4%)* | 0.79 *(4.50 – 17.6%)* | **21.17** |
+| **`1.2` Khảo sát & Thiết kế** *(W3–4)* | 0.88 *(4.50 – 19.4%)* | **10.51** *(5.25 – 200.2%)* | 3.31 *(4.80 – 69.0%)* | **6.30** *(4.95 – 127.4%)* | 0.00 *(4.50 – 0.0%)* | **21.00** |
+| **`1.3` Dữ liệu & Xây dựng** *(W5–8)* | 0.31 *(8.03 – 3.8%)* | 1.39 *(8.63 – 16.1%)* | **15.40** *(8.55 – 180.1%)* | **17.52** *(8.40 – 208.5%)* | 1.39 *(7.88 – 17.6%)* | **36.00** |
+| **`1.4` Kiểm thử & Pilot** *(W9–10)* | 1.23 *(4.50 – 27.2%)* | 0.72 *(5.25 – 13.7%)* | 2.06 *(4.80 – 43.0%)* | 2.06 *(4.95 – 41.7%)* | **14.02** *(4.50 – 311.5%)* | **20.08** |
+| **`1.5` Tài liệu & Bàn giao** *(W11–12)* | **3.93** *(3.53 – 111.6%)* | **6.02** *(3.38 – 178.3%)* | 1.28 *(3.75 – 34.2%)* | 1.28 *(3.45 – 37.2%)* | 1.57 *(3.38 – 46.4%)* | **14.08** |
+| **Tổng cộng (12 tuần)** | **15.72** *(62.8%)* | **23.40** *(84.3%)* | **26.38** *(98.8%)* | **29.07** *(108.9%)* | **17.76** *(71.8%)* | **112.33** |
+
+**Nhận xét quan trọng (đầu vào trực tiếp cho `03_danh_gia_va_can_bang_nguon_luc.md`):**
+
+- **Quá tải toàn cục:** `DEV2` chạm **`108.9%`** (vượt trần `2.37 h`) và `DEV1` sát trần **`98.8%`**, trong khi `PM` (`62.8%`) và `QA` (`71.8%`) còn dư tổng cộng `16.32 h`.
+- **Quá tải cục bộ theo giai đoạn (Peak Load):**
+  - GĐ `1.3` (Tuần 5–8): `DEV2` (`208.5%`) và `DEV1` (`180.1%`) gánh gần như toàn bộ khối lượng lập trình trong khi `PM`, `BA`, `QA` chỉ dùng `< 18%` quỹ giờ của giai đoạn này.
+  - GĐ `1.4` (Tuần 9–10): `QA` dồn tải tới **`311.5%`** nếu để toàn bộ `1.4.1`–`1.4.3` sang Tuần 9 mới bắt đầu.
+  - GĐ `1.1`, `1.2`, `1.5`: Xuất hiện đỉnh tải cục bộ ở `PM` và `BA` do tập trung tài liệu/khảo sát.
+- **Hướng cân bằng bắt buộc ở tệp `03`:** Áp dụng đồng thời **Resource Smoothing** (khởi động sớm `1.3.2` từ cuối Tuần 4, viết Test Plan/Test Cases `1.4.1` ngay ở Tuần 7–8, soạn khung HDSD/báo cáo `1.5.1`–`1.5.2` song song Tuần 9–10) và **điều chuyển hỗ trợ chéo RACI** (`PM` có điểm `K5=3.5`, `K6=3.5` và `QA` có `K3=4.0`, `K5=3.5` tham gia hỗ trợ `1.3.2`, `1.3.5`/`1.3.6`, dữ liệu mẫu và kiểm thử đơn vị) để đưa toàn bộ 05 thành viên về mức **`≤ 100%`** và thu hẹp chênh lệch Max–Min về **`≤ 20%`**.
 
 ### 5.3. Phân tích độ bất định và top gói rủi ro
 
@@ -548,38 +611,78 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 
 ---
 
-## 6. KẾT LUẬN VÀ KHUYẾN NGHỊ
+## 6. TÀI NGUYÊN PHI NHÂN SỰ VÀ DỰ TOÁN QUY ĐỔI TỪ PERT (LIÊN KẾT TỆP 05)
 
-### 6.1. Kết quả chính
+Để đáp ứng đầy đủ tiêu chí tách bạch **nguồn lực nhân sự** và **tài nguyên phi nhân sự + dự toán** (`C04` trong Checklist Task 03) và cung cấp trực tiếp số liệu hoàn thiện cho `05_du_toan_chi_phi_va_ha_tang.md`, mục này tổng hợp tài nguyên phi nhân sự và quy đổi chi phí từ Bảng 2.6/5.2.
 
-- **28/28 gói WBS Cấp 3** đã được ước lượng PERT đầy đủ, mỗi gói gắn với **01 Issue**.
+### 6.1. Tổng hợp tài nguyên phi nhân sự theo RBS-2 và RBS-3
+
+| Nhóm RBS | Hạng mục tài nguyên phi nhân sự | Gói WBS sử dụng | Định lượng & Đơn vị | Chi phí tiền mặt dự kiến *(theo tệp `05`)* |
+| :-: | :--- | :--- | :--- | :---: |
+| **RBS-2.1** | Laptop cá nhân của 05 thành viên *(máy trạm DEV1, DEV2, QA, PM, BA)* | Toàn bộ `1.1.1`–`1.5.4` | `05` máy *(tối thiểu 8 GB RAM; khuyến nghị 16 GB cho DEV/QA)* | `0 VNĐ` *(tận dụng máy cá nhân)* |
+| **RBS-2.2** | Tài nguyên Cloud GPU dự phòng *(Google Colab / Kaggle Free Tier)* | `1.2.3`, `1.3.3`, `1.4.3` *(nếu cần)* | `0–15` giờ GPU miễn phí *(chỉ dùng nếu máy cá nhân không đủ tải)* | `0 VNĐ` |
+| **RBS-2.3** | Thiết bị sinh trắc học: `01` Camera/Webcam `≥720p` + `01` Đầu đọc vân tay USB có SDK | `1.2.3`, `1.3.1`, `1.3.3`, `1.3.4`, `1.4.3`, `1.4.5`, `1.5.4` | `01` Camera + `01` Đầu đọc vân tay *(kèm Simulator dự phòng `GĐ-02`)* | **KB1 (mượn):** `0 VNĐ`<br>**KB2 (tự mua):** `~250.000 – 1.500.000 VNĐ` |
+| **RBS-3.1–3.3** | Phần mềm QLDA (Git/GitHub Projects), IDE, Thư viện AI mã nguồn mở, SDK vân tay, Backend/Frontend/CSDL | `1.1.1`–`1.5.4` | `05` tài khoản GitHub + stack mã nguồn mở chạy local/LAN (`< 500 MB` CSDL) | `0 VNĐ` *(100% mã nguồn mở/miễn phí)* |
+| **RBS-3.4** | Bộ dữ liệu ảnh khuôn mặt & mẫu vân tay thử nghiệm có đồng thuận + Seed Data | `1.3.1`, `1.3.2`, `1.4.1`, `1.4.3`, `1.4.5` | `20–30` tình nguyện viên, `< 1 GB` lưu nội bộ *(tuyệt đối không lên GitHub)* | `~30.000 – 50.000 VNĐ` *(in phiếu đồng thuận nếu bản giấy)* |
+| **RBS-4.1** | In ấn báo cáo (`baocao_doan.pdf`) & hậu cần chạy Pilot Test | `1.4.5`, `1.5.2`, `1.5.4` | `01` bộ báo cáo + `01` buổi Pilot lớp mẫu | `~50.000 – 200.000 VNĐ` |
+
+### 6.2. Quy đổi chi phí nhân công PERT theo 05 giai đoạn × 05 vai trò
+
+Áp dụng đúng bảng đơn giá giờ công quy đổi giả định tại Mục 3.1 của `05_du_toan_chi_phi_va_ha_tang.md`: **`PM = 60.000`**, **`BA = 55.000`**, **`DEV1 = 65.000`**, **`DEV2 = 60.000`**, **`QA = 50.000`** VNĐ/giờ công *(phục vụ thực hành lập dự toán CNTT, không chi tiền mặt)*:
+
+| Giai đoạn WBS | Tuần | PM *(60k/h)* | BA *(55k/h)* | DEV1 *(65k/h)* | DEV2 *(60k/h)* | QA *(50k/h)* | Tổng giờ PERT (h) | Thành tiền quy đổi (VNĐ) |
+| :--- | :-: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **1.1 Khởi tạo & Phạm vi** | 1–2 | 9.38 h | 4.78 h | 4.32 h | 1.90 h | 0.79 h | **21.17** | **1.259.813** |
+| **1.2 Khảo sát & Thiết kế** | 3–4 | 0.88 h | 10.51 h | 3.31 h | 6.30 h | 0.00 h | **21.00** | **1.224.021** |
+| **1.3 Dữ liệu & Xây dựng** | 5–8 | 0.31 h | 1.39 h | 15.40 h | 17.52 h | 1.39 h | **36.00** | **2.216.188** |
+| **1.4 Kiểm thử & Pilot** | 9–10 | 1.23 h | 0.72 h | 2.06 h | 2.06 h | 14.02 h | **20.08** | **1.071.563** |
+| **1.5 Tài liệu & Bàn giao** | 11–12 | 3.93 h | 6.02 h | 1.28 h | 1.28 h | 1.57 h | **14.08** | **805.667** |
+| **Tổng cộng Baseline (C)** | **1–12** | **15.72 h**<br>*(943.250 đ)* | **23.40 h**<br>*(1.287.229 đ)* | **26.38 h**<br>*(1.714.646 đ)* | **29.07 h**<br>*(1.744.000 đ)* | **17.76 h**<br>*(888.125 đ)* | **112.33** | **6.577.250** |
+
+### 6.3. Tổng hợp dự toán ngân sách dự án (BAC)
+
+| Thành phần ngân sách *(khớp Mục 4.3 tệp `05`)* | Phân loại | Giá trị / Công thức | Ghi chú |
+| :--- | :---: | :--- | :--- |
+| **A. Chi phí trực tiếp cơ sở** *(Thiết bị, in ấn, Pilot)* | Tiền mặt | **KB1:** `80.000 – 250.000 VNĐ`<br>**KB2:** `330.000 – 1.750.000 VNĐ` | Chốt theo kết quả chọn thiết bị ở `1.2.3` |
+| **B. Hạ tầng phần mềm, Cloud & dữ liệu** | Tiền mặt | **`0 VNĐ`** | 100% mã nguồn mở, máy cá nhân, lưu nội bộ |
+| **C. Chi phí nhân công quy đổi (28 gói WBS)** | Quy đổi học phần | **`6.577.250 VNĐ`** *(112.33 h)* | Tính từ Bảng 6.2 trên giá trị chưa làm tròn |
+| **D. Quỹ dự phòng rủi ro (`Contingency Reserve – 15%`)** | Tách riêng | - Dự phòng tiền mặt (`15% × A`): `12.000–37.500 đ` (KB1) \| `49.500–262.500 đ` (KB2)<br>- Dự phòng nhân công (`15% × C`): **`986.588 VNĐ`** *(16.85 h)* | Theo `RBS-4.3` (dải `10%–20%`) |
+| **E1. Tổng thực chi tiền mặt dự kiến (`A + B + 15%×A`)** | **Tiền mặt** | **KB1:** `92.000 – 287.500 VNĐ` *(~18k–58k/người)*<br>**KB2:** `379.500 – 2.012.500 VNĐ` *(~76k–403k/người)* | Chia đều `20%/thành viên` theo `danhsachnhom.md` |
+| **E2. Tổng ngân sách quy đổi hoàn thành (`BAC = E1 + 1.15×C`)** | **Tổng BAC** | **KB1:** **`~7.655.838 – 7.851.338 VNĐ`**<br>**KB2:** **`~7.943.338 – 9.576.338 VNĐ`** | Đã bao gồm `7.563.838 VNĐ` nhân công có dự phòng (`129.18 h`) |
+
+---
+
+## 7. KẾT LUẬN VÀ KHUYẾN NGHỊ
+
+### 7.1. Kết quả chính
+
+- **28/28 gói WBS Cấp 3** đã được ước lượng PERT đầy đủ, mỗi gói gắn với **01 Issue**, kèm phân rã tường minh sang **05 vai trò × 05 giai đoạn** (Bảng 2.6 & 5.2) và **cảnh báo rủi ro tiến độ** (`06` gói mức `🔴 Cao`, `08` gói `🟡 Trung bình`, `14` gói `🟢 Thấp`).
 - **Baseline P50** = **112.33 h**; **σ** = **2.73 h**; **P90** = **115.83 h**.
 - **Contingency Reserve 15%** = **16.85 h**, tách riêng; **tổng có dự phòng** = **129.18 h**.
 - Tổng nỗ lực bằng **98.7%** quỹ giờ khả dụng `130.95 h`; biên an toàn còn **1.77 h**.
 - **Việc ẩn** chiếm **23.5 h** (20.9% baseline), đã nhúng vào các gói và không cộng trùng.
-- Tất cả giai đoạn đều có `P90/Available < 100%`; giai đoạn `1.1` sát trần nhất với **94.4%**.
+- **Dự toán quy đổi:** Chi phí nhân công Baseline `C = 6.577.250 VNĐ` (`7.563.838 VNĐ` có dự phòng 15%); tổng thực chi tiền mặt dự kiến `92k–287.5k VNĐ` (KB1) hoặc `379.5k–2.012.5k VNĐ` (KB2).
 
-### 6.2. Đánh giá tính khả thi
+### 7.2. Đánh giá tính khả thi
 
-- **Khả thi về nỗ lực** nếu giữ đúng phạm vi `F1`–`F9` và không phát sinh thêm tính năng ngoài kế hoạch.
-- **Rủi ro chính** nằm ở `1.3.3`–`1.3.7` (AI, SDK vân tay, tích hợp) và `1.4.3` (đo độ chính xác). Đây là các gói có `σ` cao nhất và gắn với skill gap `K4`.
-- **`DEV2` là điểm nghẽn**; cần san tải ngay từ Giai đoạn 2–3, không để dồn sang Giai đoạn 4.
-- **Biên an toàn mỏng:** Nếu dùng hết dự phòng, nhóm chạm trần quỹ giờ. Cần theo dõi hàng tuần và chuẩn bị phương án cắt giảm tính năng *Đề xuất*.
+- **Khả thi về tổng quỹ giờ nhóm** (`85.8%` Baseline) nếu giữ đúng phạm vi `F1`–`F9` và không phát sinh tính năng ngoài kế hoạch.
+- **Rủi ro chính** nằm ở `1.3.3`–`1.3.7` (AI, SDK vân tay, Backend, UI, tích hợp) và `1.5.2` (báo cáo/slide) — là 06 gói có `σ ≥ 0.67 h` và gắn trực tiếp với skill gap `K4`.
+- **Quá tải cần xử lý ngay tại tệp `03`:** Trước cân bằng, **`DEV2` quá tải toàn dự án (`108.9%`)**, `DEV1` sát trần (`98.8%`) và có đỉnh tải cục bộ lớn ở GĐ `1.3` (`DEV1`/`DEV2`) và GĐ `1.4` (`QA`). Cần san tải và giãn tiến độ nội bộ trong `03_danh_gia_va_can_bang_nguon_luc.md`.
+- **Biên an toàn mỏng:** Nếu dùng hết dự phòng, nhóm chạm trần quỹ giờ. Cần theo dõi hàng tuần và chuẩn bị phương án cắt giảm tính năng *Đề xuất* qua CR.
 
-### 6.3. Khuyến nghị
+### 7.3. Khuyến nghị
 
-1. **Chốt Baseline này** làm cơ sở lập Gantt và dự toán chi phí, với điều kiện nhóm xác nhận các giả định tại Mục 1.7.
-2. **Tạo 28 GitHub Issues** theo mẫu tại Mục 7.1 và cập nhật cột `GitHub Issue #`.
-3. **Theo dõi thực tế** theo tuần; cập nhật `E` thực tế và ghi nhận chênh lệch.
-4. **Tái ước lượng** `1.3.x` sau khi chốt công nghệ/SDK ở `1.2.3`.
-5. **Cập nhật tệp `05`** với tổng giờ công theo vai trò và giai đoạn để hoàn thiện Cost Baseline.
-6. **Rà soát Checklist Task 03** tại `04_checklist_kiem_tra_uoc_luong.md` (khi có tệp) và đồng bộ với `03_danh_gia_va_can_bang_nguon_luc.md`.
+1. **Chuyển số liệu Bảng 2.6 & 5.2 sang Đợt 3 (`03_danh_gia_va_can_bang_nguon_luc.md`)** để PM thực hiện cân bằng tải (`Resource Leveling` / `Resource Smoothing`), xử lý triệt để điểm quá tải `DEV2 = 108.9%` và các đỉnh tải cục bộ theo giai đoạn.
+2. **Cập nhật ngược `Estimate` (theo `E` PERT) và `Start/Target Date` sau cân bằng lên 28 GitHub Issues** theo mẫu tại Mục 8.1 và điền số `#Issue` thực tế vào cột `GitHub #`.
+3. **Đồng bộ Bảng 6.2 & 6.3 sang `05_du_toan_chi_phi_va_ha_tang.md`** để thay các thẻ `[Chờ tệp 02 PERT]` thành số liệu Cost Baseline hoàn chỉnh.
+4. **Tái ước lượng** nhóm gói `1.3.x` sau khi chốt công nghệ/SDK ở `1.2.3`.
+5. **Tự kiểm tra 15 tiêu chí Checklist Task 03** tại Đợt 4 (`04_checklist_kiem_tra_uoc_luong.md`) sau khi các tệp `01`, `02`, `03`, `05` hoàn tất.
 
 ---
 
-## 7. PHỤ LỤC
+## 8. PHỤ LỤC
 
-### 7.1. Mẫu GitHub Issue
+### 8.1. Mẫu GitHub Issue
 
 ```markdown
 ---
@@ -626,7 +729,7 @@ assignees: ["<github-username>"]
 - [ ] Không có dữ liệu sinh trắc thật trong repo.
 ```
 
-### 7.2. Ví dụ tính PERT
+### 8.2. Ví dụ tính PERT
 
 **Ví dụ 1 – Gói `1.3.3` (Module nhận diện khuôn mặt):**
 
@@ -658,33 +761,35 @@ Contingency 15% = 112.33 × 0.15 = 16.85 h
 Tổng có dự phòng = 112.33 + 16.85 = 129.18 h
 ```
 
-### 7.3. Nhật ký phiên bản
+### 8.3. Nhật ký phiên bản
 
 | Phiên bản | Ngày | Người thực hiện | Nội dung thay đổi | Trạng thái |
 | :-: | :-: | :--- | :--- | :--- |
-| `v1.0` | 11/12/2026 | Nhóm `nhom4-66httt1` *(PM chủ trì)* | Khởi tạo bảng ước lượng PERT cho 28 gói WBS Cấp 3; bổ sung Issue Register, Basis of Estimates, cộng dồn WP → Milestone → Dự án, bảng việc ẩn và kiểm tra capacity. | **Dự thảo (Draft)** – *Chờ nhóm rà soát & xác nhận* |
+| `v1.0` | 11/12/2026 | Nguyễn Đăng Quyền (DEV1 – MSV `2451160818`) | Đợt 1: Khởi tạo khung tài liệu, ước lượng PERT 3 điểm cho 28 gói WBS Cấp 3 (`1.1.1`–`1.5.4`), Issue Register, Basis of Estimates, cộng dồn WP → Milestone → Dự án, bảng 08 nhóm việc ẩn và kiểm tra tổng tải. | Đã cập nhật lên `v1.1` |
+| `v1.1` | 12/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Đợt 2: Hoàn thiện phần PERT còn lại — đồng bộ `Owner` theo RACI (`1.1.5`, `1.1.6`, `1.2.3`, `1.2.4`, `1.2.6`), bổ sung cột `P−O` & cờ cảnh báo rủi ro tiến độ (`C06`) trong Bảng 2.3, bổ sung Bảng 2.6 phân bổ 28 gói sang 05 vai trò, xây dựng Ma trận `05 Giai đoạn × 05 Vai trò` (`Mục 5.2`) làm đầu vào cân bằng tải cho tệp `03`, và bổ sung `Mục 6` tổng hợp tài nguyên phi nhân sự + quy đổi dự toán nhân công/BAC (`C04`) liên kết tệp `05`. | **Hoàn thiện Đợt 2** – *Chờ Đợt 3 cân bằng tải & nhóm rà soát* |
 
-### 7.4. Xác nhận rà soát
+### 8.4. Xác nhận rà soát
 
 | STT | Họ và tên | Vai trò | Trạng thái rà soát | Ngày xác nhận | Nội dung rà soát chính |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| 1 | Nguyễn Huy Hoàng | PM | *[Chờ xác nhận]* | — | Kiểm tra tổng E, dự phòng 15% và tính khả thi tiến độ |
-| 2 | Nguyễn Thị Ngọc Khánh | BA | *[Chờ xác nhận]* | — | Đối chiếu Basis of Estimates với khối lượng tài liệu `F1`–`F9` |
-| 3 | Nguyễn Đăng Quyền | DEV1 | *[Chờ xác nhận]* | — | Kiểm tra `1.3.3`, `1.3.4`, `1.3.7` và skill gap `K4` |
-| 4 | Nguyễn Duy Kiên | DEV2 | *[Chờ xác nhận]* | — | Kiểm tra `1.3.2`, `1.3.5`, `1.3.6` và tải của DEV2 |
-| 5 | Nguyễn Thùy Dương | QA | *[Chờ xác nhận]* | — | Kiểm tra `1.4.1`–`1.4.5`, ngưỡng `MT1`/`MT2` và việc ẩn kiểm thử |
+| 1 | Nguyễn Huy Hoàng | PM | *[Chờ xác nhận]* | — | Nhận số liệu Mục 2.6 & 5.2 để cân bằng tải ở tệp `03`, kiểm tra tổng E & dự phòng 15% |
+| 2 | Nguyễn Thị Ngọc Khánh | BA | *[Chờ xác nhận]* | — | Đối chiếu Basis of Estimates với khối lượng tài liệu `F1`–`F9` và quỹ giờ tệp `01` |
+| 3 | Nguyễn Đăng Quyền | DEV1 | **Đã hoàn thiện Đợt 1** | 11/12/2026 | Lập bản thảo PERT 28 gói, kiểm tra `1.3.3`, `1.3.4`, `1.3.7` và skill gap `K4` |
+| 4 | Nguyễn Duy Kiên | DEV2 | **Đã hoàn thiện Đợt 2 & xác nhận** | 12/12/2026 | Rà soát `1.1.5`, `1.2.5`, `1.3.2`, `1.3.5`, `1.3.6`, hoàn thiện phân bổ 5×5 vai trò×giai đoạn, cờ rủi ro `C06` và dự toán quy đổi liên kết tệp `05` |
+| 5 | Nguyễn Thùy Dương | QA | *[Chờ xác nhận]* | — | Kiểm tra `1.4.1`–`1.4.5`, ngưỡng `MT1`/`MT2` và đồng bộ bảng chi phí sang tệp `05` |
 | 6 | Đỗ Oanh Cường | GVHD | *[Chờ góp ý/duyệt]* | — | Góp ý phương pháp ước lượng và mức dự phòng |
 
-### 7.5. Bảng đối chiếu yêu cầu nhiệm vụ
+### 8.5. Bảng đối chiếu yêu cầu nhiệm vụ
 
 | Yêu cầu | Vị trí đáp ứng | Trạng thái |
 | :--- | :--- | :-: |
-| Ước lượng PERT cho 100% gói WBS Cấp 3 | Mục 2.3 – đủ 28 gói `1.1.1`–`1.5.4` | Đạt |
-| Mỗi gói khớp với 01 Issue | Mục 2.1, 2.2 – 28 Issue, quy tắc 1–1 | Đạt |
-| Ba số `O`, `M`, `P` với `O ≤ M ≤ P` | Mục 2.3, 2.5 – 28/28 đạt | Đạt |
-| `E = (O + 4M + P) / 6` và `σ = (P − O) / 6` | Mục 1.4, 2.3, 7.2 | Đạt |
-| Cơ sở ước lượng (Basis of Estimates) | Mục 2.4 – 28 dòng giải thích | Đạt |
-| Cộng dồn gói → Milestone → Dự án | Mục 3.1, 3.2, 3.3 | Đạt |
-| Tách riêng dòng dự phòng | Mục 3.4 – Contingency Reserve 15% | Đạt |
-| Tính cả việc ẩn: họp, làm sạch dữ liệu, tích hợp, test, sửa lỗi, báo cáo, slide | Mục 4.1–4.4 – HW-1…HW-8 | Đạt |
-| Kiểm tra năng lực & cân bằng tải | Mục 5.1, 5.2 | Đạt |
+| Ước lượng PERT cho 100% gói WBS Cấp 3 (`C01`) | Mục 2.3 – đủ 28 gói `1.1.1`–`1.5.4` | Đạt |
+| Tính đủ việc ẩn: họp, làm sạch dữ liệu, tích hợp, test, sửa lỗi, báo cáo, slide (`C02`) | Mục 4.1–4.4 – HW-1…HW-8 (`23.5 h` nhúng trong Baseline) | Đạt |
+| Loại trừ hoàn toàn Out-of-Scope (`C03`) | Mục 1.2, 2.5 – 0 gói ngoài phạm vi | Đạt |
+| Tách bạch nguồn lực nhân sự & phi nhân sự + dự toán (`C04`) | Mục 2.3, 2.6, 6.1–6.3 – đồng bộ `01` & `05`, đơn vị thống nhất | Đạt |
+| Ba số `O`, `M`, `P` thỏa `O ≤ M ≤ P`, đúng `E` và `σ` (`C05`) | Mục 1.4, 2.3, 2.5, 8.2 – 28/28 đạt | Đạt |
+| Đánh dấu cảnh báo rủi ro tiến độ với gói bất định cao (`C06`) | Mục 2.3 (cột `P−O` & `Cảnh báo rủi ro`), Mục 5.3 – gắn cờ 06 gói `🔴 Cao` | Đạt |
+| Cơ sở ước lượng rõ ràng (`C07`) | Mục 2.4 – 28 dòng Basis of Estimates | Đạt |
+| Tách riêng dòng dự phòng `10%–20%` (`C08`) | Mục 3.4 – Contingency Reserve `15%` (`16.85 h` / `986.588 đ`) | Đạt |
+| Mỗi gói khớp 1–1 với 01 Issue & cộng dồn WP → Milestone → Dự án | Mục 2.1, 2.2, 3.1–3.3, 8.1 | Đạt |
+| Phân bổ 05 vai trò × 05 giai đoạn làm đầu vào đánh giá/cân bằng tải (`03`) | Mục 2.6, 5.1, 5.2 | Đạt |
