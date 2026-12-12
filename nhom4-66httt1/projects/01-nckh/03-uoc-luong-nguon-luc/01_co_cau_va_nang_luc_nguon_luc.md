@@ -13,7 +13,10 @@
   - `02_tuyen_bo_pham_vi.md` (Phân hệ `F1`–`F9`, Out-of-Scope, Giả định `GĐ-01`–`GĐ-07`)
   - `03_wbs_phan_ra_cong_viec.md` (Cấu trúc WBS 3 cấp gồm 05 giai đoạn `1.1`–`1.5` và 28 gói công việc `1.1.1`–`1.5.4`)
   - `04_raci_va_kiem_soat_pham_vi.md` (Ma trận RACI cho 28 gói công việc)
-- **Phiên bản tài liệu:** `v1.1 – Đã cập nhật số liệu Đợt 0` *(Chờ xác nhận bổ sung: (1) kiểm tra lại tên thành viên DEV1, (2) chốt số thứ tự tuần thi cụ thể, và (3) bổ sung cấu hình laptop)*
+  - `02_bang_uoc_luong_pert_wbs.md` (PERT, phân bổ giờ công theo vai trò, Demand và đơn giá quy đổi)
+  - `04_checklist_kiem_tra_uoc_luong.md` (trạng thái tự kiểm tra C01–C15 và các nội dung còn chờ)
+  - `05_du_toan_chi_phi_va_ha_tang.md` (ngưỡng cấu hình, hạ tầng, dữ liệu và dự toán)
+- **Phiên bản tài liệu:** `v1.2 – Đã đối chiếu PERT, Checklist và dự toán hạ tầng` *(Số liệu thực tế còn chờ xác nhận: điểm kỹ năng DEV1, lịch thi, cấu hình thiết bị, lựa chọn phần cứng và số lượng mẫu dữ liệu.)*
 
 > **Lưu ý về tính trung thực dữ liệu:** Điểm kỹ năng (`K1`–`K10`) và quỹ giờ rảnh/tuần được cập nhật từ số liệu khảo sát nội bộ nhóm (Đợt 0). Các điểm còn thiếu hoặc cần rà soát lại gồm:
 > 1. Trong phiếu khảo sát gửi về, mục thành viên DEV thứ hai bị ghi nhầm tên thành `Nguyễn Thị Ngọc Khánh _DEV` — tạm ánh xạ vào **Nguyễn Đăng Quyền (`DEV1`)** theo `danhsachnhom.md` và gắn cờ `[Cần DEV1 xác nhận lại]`.
@@ -36,9 +39,11 @@
    - [4.1. Công thức và nguyên tắc xác định](#41-công-thức-và-nguyên-tắc-xác-định)
    - [4.2. Bảng khai báo giờ rảnh thực tế và Focus Factor theo thành viên](#42-bảng-khai-báo-giờ-rảnh-thực-tế-và-focus-factor-theo-thành-viên)
    - [4.3. Bảng tổng hợp Available Hours theo 5 giai đoạn (12 tuần)](#43-bảng-tổng-hợp-available-hours-theo-5-giai-đoạn-12-tuần)
+   - [4.4. Đối chiếu Demand PERT với Capacity theo vai trò](#44-đối-chiếu-demand-pert-với-capacity-theo-vai-trò)
 5. [Hiện trạng hạ tầng tính toán, thiết bị, phần mềm và dữ liệu](#5-hiện-trạng-hạ-tầng-tính-toán-thiết-bị-phần-mềm-và-dữ-liệu)
    - [5.1. Cấu hình máy tính cá nhân và thiết bị ngoại vi](#51-cấu-hình-máy-tính-cá-nhân-và-thiết-bị-ngoại-vi)
    - [5.2. Phần mềm, thư viện, công cụ và nguồn dữ liệu NCKH](#52-phần-mềm-thư-viện-công-cụ-và-nguồn-dữ-liệu-nckh)
+   - [5.3. Đánh giá khả thi và phương án dự phòng](#53-đánh-giá-khả-thi-và-phương-án-dự-phòng)
 6. [Xác nhận số liệu đầu vào của các thành viên](#6-xác-nhận-số-liệu-đầu-vào-của-các-thành-viên)
 
 ---
@@ -86,7 +91,7 @@ Tài liệu này thiết lập **cơ sở năng lực cung ứng nguồn lực (
 | **RBS-1** | **Nhân lực (Human Resources)** | 05 thành viên lớp `66HTTT1` theo đúng phân vai tại `danhsachnhom.md` và `04_raci_va_kiem_soat_pham_vi.md`: `PM` (Hoàng), `BA` (Khánh), `DEV1` (Quyền), `DEV2` (Kiên), `QA` (Dương). | Giờ công (`person-hours`) | Tổng quỹ giờ khả dụng dự kiến toàn nhóm là **`130.95 giờ`** trong 12 tuần (chi tiết Mục 4). |
 | **RBS-2** | **Hạ tầng tính toán & Thiết bị (Hardware / Compute)** | - 05 máy tính cá nhân của thành viên (trọng tâm `DEV1`, `DEV2` chạy nhận dạng khuôn mặt, backend, CSDL, UI).<br>- `01` Camera (Webcam laptop hoặc USB Camera phổ thông).<br>- `01` Đầu đọc vân tay USB có SDK hỗ trợ *(kèm phương án Simulator dự phòng theo `GĐ-02`)*.<br>- Tài nguyên GPU Cloud miễn phí (Colab/Kaggle) *(chỉ dùng nếu cần thử nghiệm/đánh giá mô hình nặng)*. | `GB RAM` / `Giờ GPU` / `Số thiết bị` | Cấu hình chi tiết laptop và model đầu đọc vân tay đang ở trạng thái `[Chờ bổ sung]` tại Mục 5.1. |
 | **RBS-3** | **Phần mềm, Công cụ & Dữ liệu (Software, APIs & Data)** | - **QLDA & Giao tiếp:** Git, GitHub, GitHub Projects, công cụ vẽ sơ đồ (Draw.io/Mermaid), trình soạn thảo Markdown/Office.<br>- **Phát triển:** IDE (VS Code...), thư viện nhận dạng khuôn mặt mã nguồn mở, SDK thiết bị vân tay, framework Backend/Frontend, Hệ quản trị CSDL quan hệ.<br>- **Dữ liệu:** Tập ảnh khuôn mặt & mẫu vân tay thử nghiệm tự thu thập có đồng thuận (lưu nội bộ, không đẩy lên GitHub) + bộ dữ liệu danh mục giả lập (Seed Data). | `Số tài khoản` / `Số bộ mẫu` / `Dung lượng (GB)` | Dùng phần mềm miễn phí / mã nguồn mở (0đ bản quyền); Tech Stack cụ thể chốt ở gói `1.2.3` (`GĐ-06`). |
-| **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** | - **Chi phí trực tiếp:** Chi phí mua/mượn đầu đọc vân tay USB hoặc webcam *(nếu chưa có sẵn)*, chi phí in ấn phiếu đồng thuận/báo cáo.<br>- **Chi phí nhân công quy đổi giả định:** Đơn giá giờ công giả định theo vai trò PM/BA/DEV/QA để thực hành lập dự toán CNTT.<br>- **Dự phòng rủi ro:** Khoản `Contingency Reserve` tách riêng từ **10%–20%** tổng nỗ lực/chi phí ước lượng. | `VNĐ` | Chi tiết bảng dự toán do nhóm lập đồng bộ tại `02_bang_uoc_luong_pert_wbs.md` và `05_du_toan_chi_phi_va_ha_tang.md`. |
+| **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** | - **Chi phí trực tiếp:** Thiết bị nếu phải mua, in ấn và Pilot; kịch bản cơ sở mượn/dùng sẵn (KB1) khoảng `80.000–250.000 VNĐ`, kịch bản tự mua (KB2) khoảng `330.000–1.750.000 VNĐ`.<br>- **Nhân công quy đổi giả định:** `112.33 giờ` Baseline PERT, tương đương `6.577.250 VNĐ` theo đơn giá vai trò.<br>- **Dự phòng:** Tách riêng `15%` theo tệp `02`/`05`: `16.85 giờ` (`986.588 VNĐ`) cho nhân công; chi phí trực tiếp dự phòng tính riêng bằng `15% × A` trong tệp `05`. | `VNĐ` / `person-hours` | Chi phí nhân công là giá trị quy đổi học phần, không phải khoản lương phải chi. Tổng giờ có dự phòng là `129.18 h`; xem Mục 4.4. |
 
 ---
 
@@ -128,7 +133,7 @@ Từ số liệu thực tế ở Bảng 3.2 đối chiếu với Ma trận RACI 
 
 1. **Skill Gap nghiêm trọng nhất nằm ở `K4` (Tích hợp phần cứng & SDK Vân tay – điểm TB `2.30`):**
    - Cả hai thành viên phát triển trực tiếp (`DEV1` và `DEV2`) đều tự chấm **`2.0/5`** (thấp hơn mức tối thiểu `≥ 3.0` cho vai trò `R` ở gói `1.2.3`, `1.3.4`), trong khi `BA` cũng ở mức `2.0/5` và `QA` là `2.5/5`. Chỉ có `PM` (Hoàng) đạt mức `3.0/5`.
-   - **Hệ quả ước lượng:** Khi ước lượng PERT cho gói `1.2.3` và `1.3.4`, cần cộng thêm quỹ giờ nghiên cứu tài liệu SDK và giữ biên độ bất định (`P - O`) cao; đồng thời bố trí `PM` tham gia hỗ trợ kỹ thuật bước đầu và giữ cơ chế Simulator dự phòng (`GĐ-02`).
+   - **Hệ quả khi triển khai:** Theo dõi riêng thời gian nghiên cứu SDK ở gói `1.2.3`/`1.3.4`, giữ phương án Simulator dự phòng (`GĐ-02`) và bố trí hỗ trợ ghép cặp. Nhu cầu đã được ước lượng trong Baseline PERT ở tệp `02`; nếu phát sinh vượt giả định, báo PM để dùng quỹ dự phòng theo quy trình.
 2. **Đánh giá rủi ro SPOF ở `K3` (Nhận diện khuôn mặt – `1.3.3`) và `K6` (Backend/API – `1.3.5`):**
    - Về mặt kỹ năng, cả nhóm đều đạt `≥ 3.0` ở `K3` (nổi bật `QA` `4.0/5`, `BA`/`DEV1`/`DEV2` `3.5/5`), và có cả `DEV1` (`4.0/5`) lẫn `DEV2` (`4.0/5`) vững ở `K6`. Do đó **không bị thiếu người có thể hỗ trợ chéo (Backup)** nếu thực hiện ghép cặp `DEV1` ↔ `DEV2` đúng quy tắc tại Mục 4.3 tệp `04`.
 3. **Điểm mạnh nổi bật của nhóm:** Kỹ năng phân tích tài liệu (`K2` = `3.60`), viết báo cáo/thuyết trình (`K10` = `3.80`) và AI/CV nền tảng (`K3` = `3.50`) khá đồng đều, thuận lợi cho các gói tài liệu, khảo sát và chạy thử nghiệm.
@@ -178,7 +183,22 @@ Cách tính chi tiết cho từng giai đoạn (làm tròn 2 chữ số thập p
 | Nguyễn Thùy Dương | **QA** | 4.50 | 4.50 | 7.88 | 4.50 | 3.38 | **24.75 giờ** |
 | **Tổng quỹ giờ cả nhóm** | | **24.00 giờ** | **24.00 giờ** | **41.48 giờ** | **24.00 giờ** | **17.48 giờ** | **130.95 giờ** |
 
-> **Cảnh báo sớm cho bước lập PERT (`02`) và Đánh giá tải (`03`):** Với quỹ thời gian trung bình `~3.0–3.5 giờ/tuần/người`, tổng quỹ giờ khả dụng thực tế của **toàn nhóm trong 12 tuần là `130.95 giờ`** (trung bình `~25–28 giờ/người`, riêng Giai đoạn 3 xây dựng hệ thống chỉ có `~7.9–8.6 giờ/người`). Khi ước lượng PERT cho 28 gói WBS ở tệp `02`, nhóm cần bám sát ràng buộc quỹ giờ thực tế này hoặc kiểm tra xem thành viên có thể tăng giờ rảnh vào Giai đoạn 3–4 nếu `Utilization > 100%`.
+> **Cảnh báo cân bằng tải:** Với quỹ thời gian trung bình `~3.0–3.5 giờ/tuần/người`, tổng quỹ giờ khả dụng thực tế của **toàn nhóm trong 12 tuần là `130.95 giờ`** (trung bình `~25–28 giờ/người`, riêng Giai đoạn 3 xây dựng hệ thống chỉ có `~7.9–8.6 giờ/người`). Baseline PERT ở tệp `02` đã hoàn thành; kết quả đối chiếu tại Mục `4.4` cho thấy quá tải cá nhân và đỉnh tải theo giai đoạn cần xử lý trong kế hoạch Resource Leveling ở tệp `03`.
+
+### 4.4. Đối chiếu Demand PERT với Capacity theo vai trò
+
+Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải từ Mục `5.2` tệp `02` với quỹ giờ tại Mục `4.3`. Đây là ảnh chụp **trước Resource Leveling**, không phải kết quả sau điều chỉnh; trạng thái quá tải và chênh lệch cần được xử lý, không được xem là đã đạt C10.
+
+| Thành viên | Vai trò | Demand PERT `E` (h) | Capacity (h) | Utilization | Còn dư / (vượt) (h) | Chi phí quy đổi (VNĐ) | Đánh giá trước cân bằng |
+| :--- | :---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| Nguyễn Huy Hoàng | PM | 15.72 | 25.05 | 62.8% | +9.33 | 943.250 | Tối ưu; có thể hỗ trợ điều phối và review |
+| Nguyễn Thị Ngọc Khánh | BA | 23.40 | 27.75 | 84.3% | +4.35 | 1.287.229 | Tối ưu, gần ngưỡng trên |
+| Nguyễn Đăng Quyền | DEV1 | 26.38 | 26.70 | 98.8% | +0.32 | 1.714.646 | Cận biên; tập trung AI và tích hợp SDK |
+| Nguyễn Duy Kiên | DEV2 | 29.07 | 26.70 | **108.9%** | **−2.37** | 1.744.000 | **Quá tải; cần điều chuyển/giãn công việc** |
+| Nguyễn Thùy Dương | QA | 17.76 | 24.75 | 71.8% | +6.99 | 888.125 | Tối ưu; có thể chuẩn bị Test Cases sớm |
+| **Tổng** | **05 vai trò** | **112.33** | **130.95** | **85.8%** | **+18.62** | **6.577.250** | Chênh lệch Utilization cao nhất–thấp nhất **46.1 điểm %** |
+
+`Contingency Reserve` được giữ riêng ở cấp dự án, không cộng vào Demand từng cá nhân khi tính bảng trên. Sau dự phòng 15%, tổng nỗ lực là `129.18 h` (khoảng `98.7%` tổng Capacity); con số tổng này không xóa được quá tải riêng của DEV2. Việc phân phối sau cân bằng, ngưỡng C10 và so sánh trước–sau thuộc tệp `03_danh_gia_va_can_bang_nguon_luc.md`; checklist `04` hiện ghi C10 chưa đạt.
 
 ---
 
@@ -186,16 +206,16 @@ Cách tính chi tiết cho từng giai đoạn (làm tròn 2 chữ số thập p
 
 ### 5.1. Cấu hình máy tính cá nhân và thiết bị ngoại vi
 
-| Hạng mục thiết bị | Chủ sở hữu / Phụ trách | Thông số hiện có *(CPU, RAM, GPU/VRAM, HĐH / Model thiết bị)* | Đáp ứng cho công việc WBS | Trạng thái |
+| Hạng mục thiết bị | Chủ sở hữu / Phụ trách | Cấu hình thực tế và ngưỡng đối chiếu theo tệp `05` | Đáp ứng cho công việc WBS | Trạng thái |
 | :--- | :---: | :--- | :--- | :---: |
-| Laptop cá nhân #1 (`PM`) | Hoàng | `[Chưa cung cấp trong Đợt 0 — Cần bổ sung CPU/RAM/HĐH]` | Soạn thảo tài liệu QLDA, quản lý Git, chạy demo/kiểm tra | `[Chờ bổ sung]` |
-| Laptop cá nhân #2 (`BA`) | Khánh | `[Chưa cung cấp trong Đợt 0 — Cần bổ sung CPU/RAM/HĐH]` | Soạn thảo SRS, vẽ sơ đồ, Wireframe, HDSD, hỗ trợ test dữ liệu | `[Chờ bổ sung]` |
-| Laptop cá nhân #3 (`DEV1`) | Quyền | `[Chưa cung cấp trong Đợt 0 — Cần bổ sung CPU/RAM/GPU/HĐH]` | Phát triển & chạy module AI khuôn mặt (`1.3.3`), SDK vân tay (`1.3.4`), tích hợp (`1.3.7`) | `[Chờ bổ sung]` |
-| Laptop cá nhân #4 (`DEV2`) | Kiên | `[Chưa cung cấp trong Đợt 0 — Cần bổ sung CPU/RAM/GPU/HĐH]` | Phát triển Backend, CSDL, Giao diện người dùng (`1.3.2`, `1.3.5`, `1.3.6`) | `[Chờ bổ sung]` |
-| Laptop cá nhân #5 (`QA`) | Dương | `[Chưa cung cấp trong Đợt 0 — Cần bổ sung CPU/RAM/HĐH]` | Chạy bản dựng tích hợp để thực thi Test Cases, đo độ chính xác (`1.4.2`–`1.4.5`) | `[Chờ bổ sung]` |
-| Camera / Webcam | Nhóm `nhom4-66httt1` | `[Chờ chốt ở gói 1.2.3: Webcam tích hợp laptop hoặc USB Camera]` | Thu ảnh mẫu (`1.3.1`), nhận dạng khuôn mặt (`1.3.3`, `1.4.3`, `1.4.5`) | `[Chờ chốt ở 1.2.3]` |
-| Đầu đọc vân tay USB | Nhóm `nhom4-66httt1` | `[Chờ chốt ở gói 1.2.3: Model có SDK hỗ trợ hoặc Simulator dự phòng theo GĐ-02]` | Xác thực vân tay (`1.3.4`, `1.4.3`, `1.4.5`) | `[Chờ chốt ở 1.2.3]` |
-| Tài nguyên Cloud GPU *(nếu cần)* | `DEV1` | `[Tùy chọn dự phòng: Google Colab / Kaggle bản miễn phí]` | Chỉ sử dụng nếu laptop cá nhân không đủ năng lực thử nghiệm mô hình | `[Tùy chọn dự phòng]` |
+| Laptop cá nhân #1 (`PM`) | Hoàng | Cấu hình thực tế chưa khai báo; yêu cầu tối thiểu RAM `4–8 GB`, trình duyệt và công cụ soạn thảo; khuyến nghị RAM `8 GB`, kết nối Git/GitHub ổn định. | Soạn thảo tài liệu QLDA, quản lý Git, chạy demo/kiểm tra | Chờ thành viên xác nhận |
+| Laptop cá nhân #2 (`BA`) | Khánh | Cấu hình thực tế chưa khai báo; yêu cầu tối thiểu RAM `4–8 GB`, trình duyệt và công cụ soạn thảo; khuyến nghị RAM `8 GB`, kết nối Git/GitHub ổn định. | Soạn thảo SRS, vẽ sơ đồ, Wireframe, HDSD, hỗ trợ test dữ liệu | Chờ thành viên xác nhận |
+| Laptop cá nhân #3 (`DEV1`) | Quyền | Cấu hình thực tế chưa khai báo; tối thiểu CPU 4 nhân, RAM `8 GB`, SSD trống ≥ `20 GB`, cổng USB; khuyến nghị CPU 6–8 nhân, RAM `16 GB`, GPU NVIDIA ≥ `4 GB VRAM`. | Phát triển AI khuôn mặt (`1.3.3`), SDK vân tay (`1.3.4`), tích hợp (`1.3.7`) | Chờ xác nhận cấu hình; ngưỡng lấy từ tệp `05` |
+| Laptop cá nhân #4 (`DEV2`) | Kiên | Cấu hình thực tế chưa khai báo; tối thiểu CPU 4 nhân, RAM `8 GB`, SSD trống ≥ `20 GB`; khuyến nghị RAM `16 GB`, SSD trống ≥ `40 GB`. | Phát triển Backend, CSDL, Giao diện người dùng (`1.3.2`, `1.3.5`, `1.3.6`) | Chờ xác nhận cấu hình; ngưỡng lấy từ tệp `05` |
+| Laptop cá nhân #5 (`QA`) | Dương | Cấu hình thực tế chưa khai báo; tối thiểu RAM `8 GB`, webcam/cổng USB và chạy được ứng dụng tích hợp; khuyến nghị RAM `16 GB`. | Chạy bản dựng tích hợp để thực thi Test Cases, đo độ chính xác (`1.4.2`–`1.4.5`) | Chờ xác nhận cấu hình; ngưỡng lấy từ tệp `05` |
+| Camera / Webcam | Nhóm `nhom4-66httt1` | Chưa chốt thiết bị; yêu cầu tối thiểu `720p`, `30 fps`, lấy nét ở khoảng cách `0.4–1.0 m`; ưu tiên webcam laptop, mượn/mua USB webcam nếu không đạt. | Thu ảnh mẫu (`1.3.1`), nhận dạng khuôn mặt (`1.3.3`, `1.4.3`, `1.4.5`) | Chốt tại gói `1.2.3` |
+| Đầu đọc vân tay USB | Nhóm `nhom4-66httt1` | Chưa chốt model; cần SDK/API tương thích Windows và ngôn ngữ triển khai, kết nối USB ổn định; Simulator là phương án dự phòng. | Xác thực vân tay (`1.3.4`, `1.4.3`, `1.4.5`) | Chốt sau khi thử SDK tại gói `1.2.3` |
+| Tài nguyên Cloud GPU *(nếu cần)* | `DEV1` | Colab/Kaggle Free Tier dự phòng, tham chiếu `12–16 GB RAM` và GPU T4 theo phiên; không dùng làm nơi lưu dữ liệu sinh trắc học. | Chỉ sử dụng nếu laptop cá nhân không đủ năng lực thử nghiệm mô hình | Miễn phí; chỉ kích hoạt khi cần |
 
 ### 5.2. Phần mềm, thư viện, công cụ và nguồn dữ liệu NCKH
 
@@ -208,6 +228,17 @@ Cách tính chi tiết cho từng giai đoạn (làm tròn 2 chữ số thập p
 | **Backend, Frontend & CSDL** | Stack quen thuộc của `DEV1`/`DEV2` *(giả định `GĐ-06`, chốt tại `1.2.3`)* | Chạy local/LAN thử nghiệm | 0 VNĐ | `[Chờ DEV chốt ở 1.2.3]` |
 | **Bộ dữ liệu ảnh khuôn mặt & vân tay mẫu** | Tự thu thập từ thành viên nhóm & sinh viên tình nguyện *(tối thiểu 01 nhóm/lớp mẫu theo `MT5`, có xác nhận đồng thuận, lưu nội bộ không đưa lên GitHub)* | Dự kiến `[Chốt số lượng mẫu ở 1.3.1]` (~ `< 1 GB` nội bộ) | 0 VNĐ | `[Thu thập ở 1.3.1]` |
 
+### 5.3. Đánh giá khả thi và phương án dự phòng
+
+| Hạng mục | Đánh giá theo phạm vi và dự toán | Điều kiện / phương án dự phòng |
+| :--- | :--- | :--- |
+| Năng lực máy tính | Mức cấu hình tối thiểu trong tệp `05` phù hợp với phát triển cục bộ; tính đáp ứng thực tế chưa thể kết luận do chưa có cấu hình 05 máy. Máy DEV1 là rủi ro chính cho thử nghiệm AI và SDK. | Các thành viên xác nhận CPU/RAM/ổ đĩa/HĐH; nếu GPU cục bộ không đủ, chỉ dùng Colab/Kaggle miễn phí cho thử nghiệm phù hợp, không tải dữ liệu sinh trắc học thật lên dịch vụ ngoài. |
+| Camera và vân tay | Một webcam và một đầu đọc đáp ứng phạm vi nguyên mẫu; phần cứng vân tay có rủi ro tương thích SDK/driver. | Ưu tiên webcam sẵn có và mượn thiết bị; kiểm tra SDK/driver trước khi mua. Nếu không có thiết bị hoặc SDK không chạy, dùng Fingerprint Simulator theo `GĐ-02` và ghi rõ giới hạn kiểm thử. |
+| Phần mềm và lưu trữ | Công cụ và thư viện dự kiến là miễn phí/mã nguồn mở; CSDL thử nghiệm dự kiến `< 500 MB`, dữ liệu sinh trắc học `< 1 GB`. Không dự kiến API trả phí, VPS hoặc lưu trữ cloud dài hạn. | Chốt Tech Stack ở `1.2.3`; dữ liệu thu thập có đồng thuận, giới hạn quyền truy cập, lưu cục bộ và không đưa lên GitHub. Số lượng mẫu cần chốt ở `1.3.1`. |
+| Ngân sách | Chi tiền mặt cơ sở ước tính KB1 `80.000–250.000 VNĐ` nếu mượn/dùng thiết bị sẵn có; KB2 `330.000–1.750.000 VNĐ` nếu phải mua. Dự phòng trực tiếp 15% được tính riêng trong tệp `05`; nhân công `6.577.250 VNĐ` là giá trị quy đổi, không phải tiền mặt. | Chưa có hạn mức chi trả được nhóm xác nhận; PM cần chốt phương án mượn/mua và báo giá trước khi giải ngân tại gói `1.2.3`. Không mua thiết bị nếu chưa thử SDK và được nhóm đồng thuận. |
+
+Các giả định về thiết bị, dữ liệu, chi phí và phương án dự phòng trên thống nhất với tệp `05`; cấu hình máy thực tế, model thiết bị, số lượng mẫu và hạn mức chi trả vẫn là dữ kiện cần xác nhận. Vì vậy C12 trong checklist `04` tiếp tục ở trạng thái đạt một phần cho đến khi có xác nhận và đánh giá sau cân bằng tải.
+
 ---
 
 ## 6. Xác nhận số liệu đầu vào của các thành viên
@@ -219,3 +250,5 @@ Cách tính chi tiết cho từng giai đoạn (làm tròn 2 chữ số thập p
 | 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | `[Chờ xác nhận lại]` | `[Chờ bổ sung]` | Xác nhận số liệu mục `DEV` cuối trong Đợt 0 là của Quyền; bổ sung cấu hình máy & tuần thi |
 | 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | Đã gửi Đợt 0 | `[Chờ bổ sung]` | Xác nhận lịch tuần thi cụ thể và cấu hình laptop |
 | 5 | Nguyễn Thùy Dương | QA | `2451160764` | Đã gửi Đợt 0 | `[Chờ bổ sung]` | Xác nhận lịch tuần thi cụ thể và cấu hình laptop |
+
+> **Các mục cần xác nhận để đóng hồ sơ năng lực:** lịch thi thực tế của cả nhóm; điểm kỹ năng DEV1; cấu hình 05 máy; webcam/đầu đọc được chọn và kết quả thử SDK; số lượng mẫu thu thập. Các thông tin này chưa có trong tài liệu nguồn, do đó không suy đoán hoặc ghi thành số liệu đã xác nhận. Trạng thái các mục liên quan C09, C11, C12 được theo dõi tại checklist `04`.
