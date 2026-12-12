@@ -206,16 +206,16 @@ Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải t�
 
 ### 5.1. Cấu hình máy tính cá nhân và thiết bị ngoại vi
 
-| Hạng mục thiết bị | Chủ sở hữu / Phụ trách | Cấu hình thực tế và ngưỡng đối chiếu theo tệp `05` | Đáp ứng cho công việc WBS | Trạng thái |
+| Hạng mục thiết bị | Chủ sở hữu / Phụ trách | Cấu hình thực tế / giả định và ngưỡng đối chiếu theo tệp `05` | Đáp ứng cho công việc WBS | Trạng thái |
 | :--- | :---: | :--- | :--- | :---: |
-| Laptop cá nhân #1 (`PM`) | Hoàng | Cấu hình thực tế chưa khai báo; yêu cầu tối thiểu RAM `4–8 GB`, trình duyệt và công cụ soạn thảo; khuyến nghị RAM `8 GB`, kết nối Git/GitHub ổn định. | Soạn thảo tài liệu QLDA, quản lý Git, chạy demo/kiểm tra | Chờ thành viên xác nhận |
-| Laptop cá nhân #2 (`BA`) | Khánh | Cấu hình thực tế chưa khai báo; yêu cầu tối thiểu RAM `4–8 GB`, trình duyệt và công cụ soạn thảo; khuyến nghị RAM `8 GB`, kết nối Git/GitHub ổn định. | Soạn thảo SRS, vẽ sơ đồ, Wireframe, HDSD, hỗ trợ test dữ liệu | Chờ thành viên xác nhận |
-| Laptop cá nhân #3 (`DEV1`) | Quyền | Cấu hình thực tế chưa khai báo; tối thiểu CPU 4 nhân, RAM `8 GB`, SSD trống ≥ `20 GB`, cổng USB; khuyến nghị CPU 6–8 nhân, RAM `16 GB`, GPU NVIDIA ≥ `4 GB VRAM`. | Phát triển AI khuôn mặt (`1.3.3`), SDK vân tay (`1.3.4`), tích hợp (`1.3.7`) | Chờ xác nhận cấu hình; ngưỡng lấy từ tệp `05` |
-| Laptop cá nhân #4 (`DEV2`) | Kiên | Cấu hình thực tế chưa khai báo; tối thiểu CPU 4 nhân, RAM `8 GB`, SSD trống ≥ `20 GB`; khuyến nghị RAM `16 GB`, SSD trống ≥ `40 GB`. | Phát triển Backend, CSDL, Giao diện người dùng (`1.3.2`, `1.3.5`, `1.3.6`) | Chờ xác nhận cấu hình; ngưỡng lấy từ tệp `05` |
-| Laptop cá nhân #5 (`QA`) | Dương | Cấu hình thực tế chưa khai báo; tối thiểu RAM `8 GB`, webcam/cổng USB và chạy được ứng dụng tích hợp; khuyến nghị RAM `16 GB`. | Chạy bản dựng tích hợp để thực thi Test Cases, đo độ chính xác (`1.4.2`–`1.4.5`) | Chờ xác nhận cấu hình; ngưỡng lấy từ tệp `05` |
-| Camera / Webcam | Nhóm `nhom4-66httt1` | Chưa chốt thiết bị; yêu cầu tối thiểu `720p`, `30 fps`, lấy nét ở khoảng cách `0.4–1.0 m`; ưu tiên webcam laptop, mượn/mua USB webcam nếu không đạt. | Thu ảnh mẫu (`1.3.1`), nhận dạng khuôn mặt (`1.3.3`, `1.4.3`, `1.4.5`) | Chốt tại gói `1.2.3` |
-| Đầu đọc vân tay USB | Nhóm `nhom4-66httt1` | Chưa chốt model; cần SDK/API tương thích Windows và ngôn ngữ triển khai, kết nối USB ổn định; Simulator là phương án dự phòng. | Xác thực vân tay (`1.3.4`, `1.4.3`, `1.4.5`) | Chốt sau khi thử SDK tại gói `1.2.3` |
-| Tài nguyên Cloud GPU *(nếu cần)* | `DEV1` | Colab/Kaggle Free Tier dự phòng, tham chiếu `12–16 GB RAM` và GPU T4 theo phiên; không dùng làm nơi lưu dữ liệu sinh trắc học. | Chỉ sử dụng nếu laptop cá nhân không đủ năng lực thử nghiệm mô hình | Miễn phí; chỉ kích hoạt khi cần |
+| Laptop cá nhân #1 (`PM`) | Hoàng | **Giả định:** Intel Core i5-1135G7, 4 nhân / 8 luồng; RAM `8 GB`; Intel Iris Xe Graphics; SSD `512 GB`; Windows 11. | Soạn thảo tài liệu QLDA, quản lý Git/GitHub, theo dõi tiến độ, chạy demo và kiểm tra sản phẩm. | Giả định đạt mức cơ bản; chờ xác nhận |
+| Laptop cá nhân #2 (`BA`) | Khánh | Intel Core i7-13620H (Gen 13), 10 nhân / 16 luồng; RAM `16 GB` LPDDR5 `4800 MT/s`; Intel UHD Graphics tích hợp (Shared GPU Memory tối đa `7.8 GB`); SSD NVMe; Windows (phiên bản chưa xác nhận). | Soạn thảo SRS, phân tích nghiệp vụ, vẽ UML/Wireframe, quản lý tài liệu Git và hỗ trợ kiểm thử dữ liệu. | Đã kiểm tra CPU, RAM, GPU; chờ xác nhận Windows và model máy |
+| Laptop cá nhân #3 (`DEV1`) | Quyền | **Giả định:** Intel Core i5-12500H, 12 nhân / 16 luồng; RAM `16 GB` DDR4/DDR5; NVIDIA GeForce RTX 3050 `4 GB VRAM`; SSD `512 GB`; Windows 11. | Phát triển AI khuôn mặt (`1.3.3`), SDK vân tay (`1.3.4`), tích hợp các module (`1.3.7`). | Giả định đáp ứng mức khuyến nghị; chờ xác nhận |
+| Laptop cá nhân #4 (`DEV2`) | Kiên | RAM `20 GB` (Windows nhận `19.7 GB`); GPU tích hợp Intel UHD Graphics và GPU rời NVIDIA GeForce RTX (chưa xác định model/VRAM); SSD NVMe; CPU chưa xác định. | Phát triển Backend, CSDL và giao diện người dùng (`1.3.2`, `1.3.5`, `1.3.6`). | Đã xác nhận một phần RAM/GPU/SSD; chờ bổ sung CPU và model GPU |
+| Laptop cá nhân #5 (`QA`) | Dương | **Giả định:** AMD Ryzen 5 5500U, 6 nhân / 12 luồng; RAM `16 GB`; AMD Radeon Graphics tích hợp; SSD `512 GB`; Windows 11. | Chạy bản dựng tích hợp để thực thi Test Cases, kiểm thử chức năng và đo độ chính xác (`1.4.2`–`1.4.5`). | Giả định đáp ứng mức khuyến nghị; chờ xác nhận |
+| Camera / Webcam | Nhóm `nhom4-66httt1` | Chưa chốt thiết bị; yêu cầu tối thiểu `720p`, `30 fps`, lấy nét ở khoảng cách `0.4–1.0 m`; ưu tiên webcam laptop, mượn/mua USB Webcam nếu không đạt. | Thu ảnh mẫu (`1.3.1`), nhận dạng khuôn mặt (`1.3.3`, `1.4.3`, `1.4.5`). | Chốt tại gói `1.2.3` |
+| Đầu đọc vân tay USB | Nhóm `nhom4-66httt1` | Chưa chốt model; cần SDK/API tương thích Windows và ngôn ngữ triển khai, kết nối USB ổn định; Simulator là phương án dự phòng. | Xác thực vân tay (`1.3.4`, `1.4.3`, `1.4.5`). | Chốt sau khi thử SDK tại gói `1.2.3` |
+| Tài nguyên Cloud GPU (nếu cần) | `DEV1` | Colab/Kaggle Free Tier dự phòng; GPU T4 theo phiên; không sử dụng làm nơi lưu dữ liệu sinh trắc học. | Chỉ sử dụng khi laptop cá nhân không đủ năng lực thử nghiệm mô hình. | Miễn phí; chỉ kích hoạt khi cần |
 
 ### 5.2. Phần mềm, thư viện, công cụ và nguồn dữ liệu NCKH
 
@@ -245,10 +245,10 @@ Các giả định về thiết bị, dữ liệu, chi phí và phương án d�
 
 | STT | Họ và tên | Vai trò | MSV | Skill Matrix & Giờ rảnh | Cấu hình laptop & Lịch tuần thi | Ghi chú cần xác nhận |
 | :-: | :--- | :---: | :-: | :-: | :-: | :--- |
-| 1 | Nguyễn Huy Hoàng | PM | `2451160780` | Đã gửi Đợt 0 | `[Chờ bổ sung]` | Xác nhận lịch tuần thi cụ thể và cấu hình laptop |
-| 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | Đã gửi Đợt 0 | `[Chờ bổ sung]` | Xác nhận lịch tuần thi cụ thể và cấu hình laptop |
-| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | `[Chờ xác nhận lại]` | `[Chờ bổ sung]` | Xác nhận số liệu mục `DEV` cuối trong Đợt 0 là của Quyền; bổ sung cấu hình máy & tuần thi |
-| 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | Đã gửi Đợt 0 | `[Chờ bổ sung]` | Xác nhận lịch tuần thi cụ thể và cấu hình laptop |
-| 5 | Nguyễn Thùy Dương | QA | `2451160764` | Đã gửi Đợt 0 | `[Chờ bổ sung]` | Xác nhận lịch tuần thi cụ thể và cấu hình laptop |
+| 1 | Nguyễn Huy Hoàng | PM | `2451160780` | Đã gửi Đợt 0 | Cấu hình giả định; chờ xác nhận | Xác nhận lịch tuần thi và cấu hình thực tế |
+| 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | Đã gửi Đợt 0 | CPU/RAM/GPU đã kiểm tra; chờ Windows và model máy | Xác nhận lịch tuần thi, phiên bản Windows và model máy |
+| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | `[Chờ xác nhận lại]` | Cấu hình giả định; chờ xác nhận | Xác nhận số liệu mục `DEV` cuối trong Đợt 0 là của Quyền; xác nhận cấu hình thực tế và tuần thi |
+| 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | Đã gửi Đợt 0 | RAM/GPU/SSD đã xác nhận một phần; chờ CPU và model/VRAM GPU | Xác nhận lịch tuần thi, CPU, model GPU và VRAM |
+| 5 | Nguyễn Thùy Dương | QA | `2451160764` | Đã gửi Đợt 0 | Cấu hình giả định; chờ xác nhận | Xác nhận lịch tuần thi và cấu hình thực tế |
 
-> **Các mục cần xác nhận để đóng hồ sơ năng lực:** lịch thi thực tế của cả nhóm; điểm kỹ năng DEV1; cấu hình 05 máy; webcam/đầu đọc được chọn và kết quả thử SDK; số lượng mẫu thu thập. Các thông tin này chưa có trong tài liệu nguồn, do đó không suy đoán hoặc ghi thành số liệu đã xác nhận. Trạng thái các mục liên quan C09, C11, C12 được theo dõi tại checklist `04`.
+> **Các mục cần xác nhận để đóng hồ sơ năng lực:** lịch thi thực tế của cả nhóm; điểm kỹ năng DEV1; cấu hình giả định của Hoàng, Quyền, Dương; CPU và model/VRAM GPU của Kiên; phiên bản Windows và model máy của Khánh; webcam/đầu đọc được chọn và kết quả thử SDK; số lượng mẫu thu thập. Cấu hình Hoàng, Quyền, Dương đang là giả định, không phải số liệu thực tế đã xác minh. Trạng thái các mục liên quan C09, C11, C12 được theo dõi tại checklist `04`.
