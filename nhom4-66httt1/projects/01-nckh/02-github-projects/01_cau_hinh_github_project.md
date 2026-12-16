@@ -113,37 +113,37 @@ Depends on #<số-issue>  (hoặc "Không có" đối với gói khởi tạo)
 ### 5.2. Mẫu Issue cho Yêu cầu thay đổi phạm vi (`[CR-01]`)
 
 ```markdown
-Tiêu đề: [CR-01] <Tên yêu cầu thay đổi phát sinh>
-Labels bắt buộc: type:change-request (+ out-of-scope nếu bị từ chối)
+Tiêu đề: [CR-XX] <Tên yêu cầu thay đổi phát sinh>
+Labels bắt buộc: type:change-request (hoặc change-request) + phase:x (+ out-of-scope nếu bị từ chối)
 
-## 1. Nguồn phát sinh & mô tả yêu cầu mới
-## 2. Phân tích tác động đến Phạm vi (WBS) – Tiến độ – Nhân lực
-## 3. Đề xuất phương án xử lý
-## 4. Quyết định phê duyệt của nhóm trưởng/PM
+## 1. Nguồn phát sinh, mã WBS/phân hệ và giả định bị tác động
+## 2. Đánh giá tác động đa chiều (5 tiêu chí: Phạm vi, Tiến độ, Kỹ thuật, QA, Bảo mật – thang 1..3)
+## 3. Quyết định CCB & điều kiện kiểm soát QA Gate (Checklist)
+## 4. Nhận xét Review độc lập (Reviewer comment trước khi đóng/chốt)
 ```
 
 ---
 
 ## 6. Cấu hình 03 khung nhìn (Views) và Minh chứng chụp màn hình
 
-Toàn bộ 04 ảnh minh chứng được lưu tại `images/` với dung lượng đều nhỏ hơn giới hạn `2 MB/ảnh` (`table_view.png`: `176.2 KB`, `board_view.png`: `154.3 KB`, `roadmap_view.png`: `208.9 KB`, `issue_review_sample.png`: `134.8 KB`).
+Trên Project `66httt1-nhom4` (`#18`), nhóm cấu hình đủ **03 khung nhìn trọng tâm** (`Table`, `Board`, `Roadmap`) bên cạnh các view mặc định (`Backlog`, `My items`). Toàn bộ 04 ảnh minh chứng được lưu tại `images/` với dung lượng đều nhỏ hơn giới hạn `2 MB/ảnh` (`table_view.png`: `176.2 KB`, `board_view.png`: `154.3 KB`, `roadmap_view.png`: `208.9 KB`, `issue_review_sample.png`: `134.8 KB`).
 
 ### 6.1. View 1 — Table (Danh mục WBS chi tiết)
-- Hiển thị đầy đủ các cột: `Title`, `Assignees`, `Status`, `Milestone`, `Phase`, `Labels`, `Priority`, `Estimate`, `Start date`, `Target date`; nhóm (*Group by*) theo `Phase` / `Milestone`.
+- Hiển thị đầy đủ các cột: `Title` (`[WP-x.y.z]`), `Assignees`, `Status`, `Milestone`, `Phase`, `Labels`, `Priority`, `Estimate`, `Start date`, `Target date`, `Linked pull requests`, `Sub-issues progress`; nhóm (*Group by*) theo `Phase` / `Milestone`.
 
 ![Table View – Danh mục WBS chi tiết trên GitHub Projects](images/table_view.png)
 
 ### 6.2. View 2 — Board (Bảng Kanban theo Status)
-- Hiển thị trực quan luồng trạng thái gồm 04 cột: `Todo` → `In Progress` → `In Review` → `Done`.
+- Hiển thị trực quan luồng trạng thái gồm 04 cột: `Todo` → `In Progress` → `In Review` → `Done`, kèm bộ đếm tổng `Estimate` trên đầu mỗi cột (tại thời điểm chụp ảnh: `Done` gồm `7` thẻ = `21.25 h`; `Todo` gồm `23` thẻ = `93.1 h`).
 
 ![Board View – Bảng Kanban quản trị trạng thái công việc](images/board_view.png)
 
 ### 6.3. View 3 — Roadmap (Biểu đồ tiến độ 12 tuần)
-- Cấu hình thanh thời gian theo cặp trường `Start date` → `Target date`, bao phủ trọn vẹn 05 giai đoạn từ `07/12/2026` đến `28/02/2027`.
+- Cấu hình thanh thời gian theo cặp trường `Start date` → `Target date`, bao phủ trọn vẹn 05 giai đoạn từ `07/12/2026` đến `28/02/2027` cùng mốc đường ngày hiện tại và thanh cuộn ngang theo tháng/tuần.
 
 ![Roadmap View – Biểu đồ tiến độ theo Start Date và Target Date](images/roadmap_view.png)
 
 ### 6.4. Minh chứng Issue chuẩn và quy trình Review / Change Request
-- Thể hiện đầy đủ cấu trúc mô tả, checklist Acceptance Criteria, phân công `Assignees`, `Labels` chuẩn và quá trình kiểm duyệt.
+- Ảnh minh họa thực tế phiếu **Change Request mô phỏng `CR-000`** *(Kích hoạt Fingerprint Simulator – phân hệ `F6`)* do `@Duy-Kien1706` khởi tạo và review cho `@dquyen14`, thể hiện đầy đủ bảng đánh giá 5 chiều (`8/15 điểm – Mức 2`), 03 checkbox điều kiện *QA Gate*, nhãn phân loại (`change-request`, `module:F6`, `phase:3`, `role:DEV1`, `role:QA`), Milestone `1.3` và phần nhận xét Review độc lập ở bình luận.
 
 ![Issue Review Sample – Minh chứng Issue chuẩn trên GitHub](images/issue_review_sample.png)

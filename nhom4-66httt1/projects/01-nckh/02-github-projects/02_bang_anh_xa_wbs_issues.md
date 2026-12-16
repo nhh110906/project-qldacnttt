@@ -25,7 +25,9 @@
 ---
 ## 2. Ma trận truy vết 100% gói công việc WBS Cấp 3 sang GitHub Issues
 
-> **Ghi chú về gói `1.1.5`:** Để đảm bảo 100% thành viên (5/5) đều có Issue độc lập ngay trong Giai đoạn 1 theo cấu trúc 05 tệp của Task 01, gói `1.1.5` (`3.17 h`) được tách minh bạch thành `#5` (`[WBS-1.1.5]` – `2.38 h`, RACI & CR của `@Duy-Kien1706`) và `#6` (`[WBS-1.1.5b]` – `0.79 h`, kiểm soát thay đổi góc nhìn QA của `@ThuyDuong856`). Tổng nỗ lực `2.38 + 0.79 = 3.17 h`, bảo toàn tuyệt đối tổng dự án **`112.33 h`**.
+> **Ghi chú đồng bộ tên gọi trên GitHub UI:**
+> - Trên giao diện GitHub Projects (`66httt1-nhom4`), tiêu đề các Issue được rút gọn theo tiền tố `[WP-x.y.z]` (tương ứng `[WBS-x.y.z]` trong tài liệu), riêng gói kiểm soát thay đổi góc nhìn QA hiển thị là `[WP-1.1.5-QA]` (`#6`, tương ứng `1.1.5b`).
+> - Để đảm bảo 100% thành viên (5/5) đều có Issue độc lập ngay trong Giai đoạn 1 theo cấu trúc 05 tệp của Task 01, gói `1.1.5` (`3.17 h`) được tách minh bạch thành `#5` (`2.38 h`, RACI & CR của `@Duy-Kien1706`) và `#6` (`0.79 h`, QA Gate của `@ThuyDuong856`). Tổng nỗ lực `2.38 + 0.79 = 3.17 h`, bảo toàn tuyệt đối tổng dự án **`112.33 h`**.
 
 | Mã WBS | Tên gói công việc | Mã & Link Issue | Milestone | Người thực hiện (`R` – GitHub Username) | Estimate (h) | Start Date | Target Date | Phụ thuộc (`Depends on`) | Trạng thái |
 | :-: | :--- | :-: | :--- | :--- | ---: | :-: | :-: | :--- | :-: |
@@ -60,18 +62,49 @@
 | `1.5.4` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | [#30](https://github.com/nhh110906/project-qldacnttt/issues/30) | `1.5 Hoàn thiện tài liệu & Bàn giao` | `@nhh110906`, `@ngockyanh206`, `@dquyen14`, `@Duy-Kien1706`, `@ThuyDuong856` | 2.17 | 2027-02-26 | 2027-02-28 | `Depends on #28, #29` | Todo |
 | **Tổng WBS** | **28/28 gói WBS Cấp 3 (`29` Issues thực thi)** | **`#2`–`#30`** | **05 Milestones** | **05 thành viên (`nhom4-66httt1`)** | **112.33 h** | **2026-12-07** | **2027-02-28** | **Chuỗi phụ thuộc khép kín** | **6 Done / 1 Review / 1 In Progress / 21 Todo** |
 
+### 2.1. Tổng hợp tiến độ và nỗ lực theo 05 Milestones (WBS Cấp 2)
+
+| Milestone | Tuần | Danh sách Issues WBS | Số gói WBS | Số Issues | Tổng `Estimate` (h) | Tỷ trọng nỗ lực |
+| :--- | :-: | :--- | :-: | :-: | ---: | ---: |
+| `1.1 Khởi tạo & Xác định phạm vi` | 1–2 | `#7, #2, #3, #4, #5, #6, #8` | 6 | 7 | 21.16 | 18.8% |
+| `1.2 Khảo sát, Phân tích & Thiết kế` | 3–4 | `#9, #10, #11, #12, #13, #14` | 6 | 6 | 21.01 | 18.7% |
+| `1.3 Dữ liệu mẫu, Xây dựng & Tích hợp` | 5–8 | `#15, #16, #17, #18, #19, #20, #21` | 7 | 7 | 36.01 | 32.1% |
+| `1.4 Kiểm thử & Chạy thử nghiệm` | 9–10 | `#22, #23, #24, #25, #26` | 5 | 5 | 20.08 | 17.9% |
+| `1.5 Hoàn thiện tài liệu & Bàn giao` | 11–12 | `#27, #28, #29, #30` | 4 | 4 | 14.09 | 12.5% |
+| **Tổng cộng Baseline** | **1–12** | **`#2`–`#30`** | **28** | **29** | **112.33** *(±0.02 làm tròn)* | **100%** |
+
+*(Lưu ý: Trên ảnh chụp Board tại `01_cau_hinh_github_project.md`, Issue `#9` đã chuyển `Done` nên cột `Done` hiển thị `7` thẻ với tổng `21.25 h` = `#7` + `#2` + `#3` + `#4` + `#5` + `#6` + `#9`.)*
+
 ---
 
-## 3. Issue mô phỏng Kiểm soát thay đổi phạm vi (Change Request – Tách riêng khỏi WBS Baseline)
+## 3. Các Issue Kiểm soát thay đổi phạm vi (Change Request – Tách riêng khỏi WBS Baseline)
 
 | Mã CR | Tiêu đề Issue | Mã & Link Issue | Labels gắn | Kết quả xử lý |
 | :-: | :--- | :-: | :--- | :--- |
 | `CR-01` | `[CR-01] Đề xuất bổ sung điểm danh ra về (Check-out) cuối buổi học (Scope Creep – GĐ-05)` | [#31](https://github.com/nhh110906/project-qldacnttt/issues/31) | `type:change-request`, `out-of-scope`, `priority:medium`, `phase:3` | **Từ chối (Out-of-Scope)** – Đóng `Close as not planned` *(không cộng vào WBS Baseline `112.33 h`)* |
+| `CR-000` *(Minh họa)* | `PHIẾU YÊU CẦU THAY ĐỔI PHẠM VI: Kích hoạt Fingerprint Simulator & so khớp 1–1 (GĐ-02)` | Minh chứng tại `images/issue_review_sample.png` | `change-request`, `module:F6`, `phase:3`, `role:DEV1`, `role:QA` | **Chấp thuận có điều kiện (Mức 2 – 8/15 điểm)** *(theo Mục 7.2 tệp 04 & Mục 6.3 tệp 05; tách riêng để theo dõi rủi ro `GĐ-02`)* |
 
 ---
 
-## 4. Kiểm chứng độ phủ 100% và loại trừ Out-of-Scope
+## 4. Kiểm chứng độ phủ 100%, ánh xạ phân hệ `F1`–`F9` và loại trừ Out-of-Scope
 
-- **Độ phủ WBS:** **28/28 gói công việc WBS Cấp 3 (`100%`)** đã được ánh xạ vào GitHub Issues `#2`–`#30` với đúng tiền tố `[WBS-x.y.z]`, đủ 05 mục mô tả, checklist Acceptance Criteria (`≥ 2` mục/Issue), `Assignees`, `Milestone`, `Phase`, `Estimate`, `Start Date`, `Target Date` và `Depends on #<id>`.
+### 4.1. Ma trận truy xuất 09 phân hệ sản phẩm (`F1`–`F9`) & Mục tiêu SMART → GitHub Issues
+
+| Mã phân hệ / Mục tiêu | Tên hạng mục | Gói WBS & GitHub Issues liên kết trực tiếp | Nhóm Deliverables (`02`) |
+| :---: | :--- | :--- | :---: |
+| **F1** (`MT3`, `MT4`) | Quản lý sinh viên & dữ liệu sinh trắc học | `#10` (`1.2.2`), `#13` (`1.2.5`), `#14` (`1.2.6`), `#16` (`1.3.2`), `#19` (`1.3.5`), `#20` (`1.3.6`), `#23` (`1.4.2`) | #1, #2, #3, #4, #5, #6 |
+| **F2** (`MT3`, `MT4`) | Quản lý môn học và lớp học phần | `#10` (`1.2.2`), `#13` (`1.2.5`), `#14` (`1.2.6`), `#16` (`1.3.2`), `#19` (`1.3.5`), `#20` (`1.3.6`), `#23` (`1.4.2`) | #1, #2, #3, #4, #5, #6 |
+| **F3** (`MT4`) | Quản lý tài khoản và phân quyền (RBAC) | `#10` (`1.2.2`), `#12` (`1.2.4`), `#13` (`1.2.5`), `#16` (`1.3.2`), `#19` (`1.3.5`), `#20` (`1.3.6`), `#23` (`1.4.2`) | #1, #2, #3, #4, #5, #6 |
+| **F4** (`MT3`, `MT4`) | Quản lý buổi học | `#10` (`1.2.2`), `#13` (`1.2.5`), `#14` (`1.2.6`), `#19` (`1.3.5`), `#20` (`1.3.6`), `#23` (`1.4.2`) | #1, #2, #3, #4, #5, #6 |
+| **F5** (`MT1 ≥ 90%`) | Điểm danh bằng nhận dạng khuôn mặt | `#11` (`1.2.3`), `#12` (`1.2.4`), `#15` (`1.3.1`), `#17` (`1.3.3`), `#21` (`1.3.7`), `#24` (`1.4.3`), `#25` (`1.4.4`), `#26` (`1.4.5`) | #2, #4, #5, #6 |
+| **F6** (`MT2 ≥ 95%`) | Xác thực bằng vân tay & Simulator | `#11` (`1.2.3`), `#12` (`1.2.4`), `#15` (`1.3.1`), `#18` (`1.3.4`), `#21` (`1.3.7`), `#24` (`1.4.3`), `#25` (`1.4.4`), `#26` (`1.4.5`) | #2, #4, #5, #6 |
+| **F7** (`MT3`) | Theo dõi và quản lý kết quả điểm danh | `#10` (`1.2.2`), `#13` (`1.2.5`), `#19` (`1.3.5`), `#20` (`1.3.6`), `#21` (`1.3.7`), `#23` (`1.4.2`) | #1, #2, #3, #4, #5, #6 |
+| **F8** (`MT3`, `MT4`) | Thống kê và báo cáo | `#10` (`1.2.2`), `#14` (`1.2.6`), `#19` (`1.3.5`), `#20` (`1.3.6`), `#23` (`1.4.2`), `#26` (`1.4.5`) | #1, #2, #4, #5, #6 |
+| **F9** (`MT4`) | Chức năng quản trị hệ thống | `#10` (`1.2.2`), `#12` (`1.2.4`), `#19` (`1.3.5`), `#20` (`1.3.6`), `#23` (`1.4.2`) | #1, #2, #4, #5, #6 |
+| **Quản lý & Bàn giao** (`MT5`) | Hồ sơ QLDA, kiểm thử, HDSD, PR nộp bài | `#7, #2, #3, #4, #5, #6, #8, #9, #22, #26, #27, #28, #29, #30` | #1, #6, #7 |
+
+### 4.2. Tổng kết kiểm chứng Baseline
+
+- **Độ phủ WBS:** **28/28 gói công việc WBS Cấp 3 (`100%`)** đã được ánh xạ vào GitHub Issues `#2`–`#30` với đầy đủ 05 mục mô tả, checklist Acceptance Criteria (`≥ 2` mục/Issue), `Assignees`, `Milestone`, `Phase`, `Estimate`, `Start Date`, `Target Date` và `Depends on #<id>`.
 - **Độ phủ sản phẩm:** Bao phủ đủ **09 phân hệ `F1`–`F9`**, **05 mục tiêu `MT1`–`MT5`** và **07 nhóm Deliverables** của `02_tuyen_bo_pham_vi.md`.
 - **Loại trừ Out-of-Scope:** Không có Issue thực thi nào thuộc danh sách loại trừ (Mobile App, cổng sinh viên, CCTV toàn phòng, 3D Liveness, tích hợp LMS/SSO/cửa từ, SMS/Zalo OA, Cloud Server dài hạn). Yêu cầu phát sinh ngoài phạm vi (`[CR-01]`, `#31`) đã được gắn nhãn `out-of-scope` và đóng `Close as not planned`.
