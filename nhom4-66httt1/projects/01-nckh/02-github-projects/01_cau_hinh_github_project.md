@@ -1,0 +1,149 @@
+# 01. CẤU HÌNH GITHUB PROJECT, LABELS, MILESTONES, CUSTOM FIELDS VÀ ISSUE TEMPLATE
+
+- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT)
+- **Lớp học phần:** `66HTTT1`
+- **Nhóm thực hiện:** `nhom4-66httt1`
+- **Dự án:** `01-nckh` – *Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay*
+- **Giảng viên hướng dẫn:** Đỗ Oanh Cường
+- **Nhiệm vụ:** Bài thực hành số 02 (`[task02]`) – Ánh xạ phạm vi dự án NCKH vào GitHub Projects và Quản trị công việc nhóm
+- **Ngày cập nhật:** 16/12/2026
+
+---
+
+## 1. Thông tin định danh và đường dẫn truy cập (Public)
+
+| Hạng mục | Thông tin cấu hình thực tế |
+| :--- | :--- |
+| **Tên GitHub Project** | `[QLDACNTT] nhom4-66httt1 - Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay` |
+| **URL GitHub Project (Public)** | https://github.com/users/nhh110906/projects/18 |
+| **Chế độ hiển thị (Visibility)** | **Public** *(Giảng viên và mọi thành viên đều truy cập trực tiếp được)* |
+| **Kho lưu trữ Fork liên kết** | https://github.com/nhh110906/project-qldacnttt |
+| **URL Tab Issues của kho Fork** | https://github.com/nhh110906/project-qldacnttt/issues |
+| **Nhánh làm việc của nhóm** | `nhom4-66httt1` *(chữ thường, không commit vào nhánh `main`)* |
+| **Thành viên có quyền Write (5/5)** | `nhh110906` (PM – Hoàng), `ngockyanh206` (BA – Khánh), `dquyen14` (DEV1 – Quyền), `Duy-Kien1706` (DEV2 – Kiên), `ThuyDuong856` (QA – Dương) |
+
+---
+
+## 2. Danh sách Milestones (Ánh xạ 05 giai đoạn WBS Cấp 2)
+
+Toàn bộ lộ trình 12 tuần (`07/12/2026` – `28/02/2027`) được tổ chức thành **05 Milestones** gắn ngày hoàn thành dự kiến (*Due date*):
+
+| STT | Tên Milestone | Giai đoạn tương ứng | Thời gian dự kiến | Due Date | Số lượng Issues |
+| :-: | :--- | :-: | :-: | :-: | :-: |
+| 1 | `1.1 Khởi tạo & Xác định phạm vi` | GĐ 1 (Tuần 1–2) | 07/12/2026 – 20/12/2026 | `2026-12-20` | 7 *(6 Done, 1 In Review)* |
+| 2 | `1.2 Khảo sát, Phân tích & Thiết kế` | GĐ 2 (Tuần 3–4) | 21/12/2026 – 03/01/2027 | `2027-01-03` | 6 *(1 In Progress, 5 Todo)* |
+| 3 | `1.3 Dữ liệu mẫu, Xây dựng & Tích hợp` | GĐ 3 (Tuần 5–8) | 04/01/2027 – 31/01/2027 | `2027-01-31` | 8 *(7 WBS + 1 `[CR-01]`)* |
+| 4 | `1.4 Kiểm thử & Chạy thử nghiệm` | GĐ 4 (Tuần 9–10) | 01/02/2027 – 14/02/2027 | `2027-02-14` | 5 *(Todo)* |
+| 5 | `1.5 Hoàn thiện tài liệu & Bàn giao` | GĐ 5 (Tuần 11–12) | 15/02/2027 – 28/02/2027 | `2027-02-28` | 4 *(Todo)* |
+
+---
+
+## 3. Bộ nhãn phân loại chuẩn (Labels)
+
+Nhóm đã thiết lập đầy đủ **11 Labels chuẩn bắt buộc** theo đúng 3 nhóm của Task 02, kết hợp thêm nhãn bổ trợ theo giai đoạn/vai trò/phân hệ để lọc nhanh trên bảng `Table` và `Board`:
+
+### 3.1. Nhóm Labels bắt buộc (11 nhãn chuẩn Task 02)
+
+| Nhóm phân loại | Tên Label | Mã màu | Mục đích sử dụng |
+| :--- | :--- | :---: | :--- |
+| **Loại công việc** | `type:research` | `#1D76DB` | Khảo sát nghiệp vụ, nghiên cứu công nghệ/SDK, thu thập dữ liệu mẫu |
+| **Loại công việc** | `type:docs` | `#0075CA` | Tài liệu quản lý dự án, SRS, HDSD, báo cáo tổng kết, quy chuẩn Git |
+| **Loại công việc** | `type:design` | `#D4C5F9` | Thiết kế kiến trúc hệ thống (SAD), CSDL (ERD), Wireframe/UI Flow |
+| **Loại công việc** | `type:dev` | `#0E8A16` | Lập trình CSDL, Module khuôn mặt `F5`, Vân tay/Simulator `F6`, Backend, UI, tích hợp |
+| **Loại công việc** | `type:test` | `#FBCA04` | Lập Test Plan/Test Cases, kiểm thử chức năng/RBAC, đo `MT1`/`MT2`, sửa lỗi hồi quy, Pilot |
+| **Loại công việc** | `type:change-request` | `#B60205` | Yêu cầu thay đổi phạm vi phát sinh (Change Request – `[CR-01]`) |
+| **Mức độ ưu tiên** | `priority:high` | `#D93F0B` | Gói công việc đường găng / cốt lõi (`P0`) |
+| **Mức độ ưu tiên** | `priority:medium` | `#FBCA04` | Gói công việc ưu tiên trung bình (`P1`) |
+| **Mức độ ưu tiên** | `priority:low` | `#0E8A16` | Gói công việc ưu tiên thấp (`P2`) |
+| **Kiểm soát trạng thái / phạm vi** | `blocked` | `#000000` | Công việc đang bị chặn bởi phụ thuộc kỹ thuật hoặc phần cứng |
+| **Kiểm soát trạng thái / phạm vi** | `out-of-scope` | `#E99695` | Hạng mục nằm ngoài phạm vi cam kết (Scope Creep bị từ chối) |
+
+### 3.2. Nhóm Labels bổ trợ quản trị dự án
+
+- **Theo giai đoạn:** `phase:1`, `phase:2`, `phase:3`, `phase:4`, `phase:5`
+- **Theo vai trò RACI:** `role:PM`, `role:BA`, `role:DEV1`, `role:DEV2`, `role:QA`
+- **Theo phân hệ sản phẩm:** `module:F1-F4`, `module:F5`, `module:F6`, `module:F7-F9`, `work-package`
+
+---
+
+## 4. Cấu hình Custom Fields trên GitHub Project #18
+
+| Tên Field | Kiểu dữ liệu | Giá trị / Tùy chọn cấu hình | Vai trò quản trị |
+| :--- | :---: | :--- | :--- |
+| **Status** | Single select | `Todo` → `In Progress` → `In Review` → `Done` | 04 cột luồng công việc chuẩn trên Kanban Board |
+| **Phase** | Single select | `GĐ1 - Khởi tạo & Phạm vi`, `GĐ2 - Khảo sát & Thiết kế`, `GĐ3 - Dữ liệu & Xây dựng`, `GĐ4 - Kiểm thử & Pilot`, `GĐ5 - Tài liệu & Bàn giao` | Nhóm dòng (*Group by*) theo 05 giai đoạn WBS Cấp 2 |
+| **Priority** | Single select | `P0` *(High)*, `P1` *(Medium)*, `P2` *(Low)* | Sắp xếp thứ tự ưu tiên xử lý |
+| **Size** | Single select | `XS` (`<2.5h`), `S` (`2.5–3.5h`), `M` (`3.6–5.5h`), `L` (`5.6–7.5h`), `XL` (`>7.5h`) | Phân nhóm kích thước gói công việc |
+| **Estimate** | Number | Giờ công kỳ vọng `E` theo PERT (`02_bang_uoc_luong_pert_wbs.md`) | Tổng hợp nỗ lực (`ΣE = 112.33 h` cho 28 gói WBS) |
+| **Start date** | Date | Định dạng `YYYY-MM-DD` (`2026-12-07` → `2027-02-26`) | Ngày bắt đầu hiển thị trên Roadmap |
+| **Target date** | Date | Định dạng `YYYY-MM-DD` (`2026-12-08` → `2027-02-28`) | Hạn hoàn thành dự kiến trên Roadmap |
+| **Milestone / Assignees / Labels** | Built-in | Đồng bộ trực tiếp từ Issues của kho `nhh110906/project-qldacnttt` | Truy xuất RACI, phân loại và tiến độ giai đoạn |
+
+---
+
+## 5. Biểu mẫu mô tả Issue chuẩn (Issue Template)
+
+### 5.1. Mẫu Issue cho gói công việc WBS Cấp 3 (`[WBS-x.y.z]`)
+
+Mọi Issue thực thi trong phạm vi (In-Scope) đều áp dụng thống nhất **05 mục bắt buộc**:
+
+```markdown
+Tiêu đề: [WBS-x.y.z] <Tên gói công việc>
+
+## 1. Mã WBS
+- **Mã WBS:** `x.y.z`
+- **Giai đoạn (Milestone):** <Tên Milestone>
+- **Phụ trách (RACI):** A: <Vai trò (@username)> | R: <Vai trò (@username)>
+- **Ước lượng PERT:** O=<..>h | M=<..>h | P=<..>h | **E=<..>h** | σ=<..>h
+
+## 2. Mô tả công việc
+<Mô tả chi tiết phạm vi thực hiện trích từ Từ điển WBS>
+
+## 3. Sản phẩm đầu ra (Deliverable)
+<Tên tệp tài liệu, mã nguồn hoặc biên bản bàn giao cụ thể>
+
+## 4. Phụ thuộc công việc
+Depends on #<số-issue>  (hoặc "Không có" đối với gói khởi tạo)
+
+## 5. Tiêu chí nghiệm thu (Acceptance Criteria)
+- [ ] Tiêu chí kiểm chứng 1 (đo lường được)
+- [ ] Tiêu chí kiểm chứng 2 (đo lường được)
+```
+
+### 5.2. Mẫu Issue cho Yêu cầu thay đổi phạm vi (`[CR-01]`)
+
+```markdown
+Tiêu đề: [CR-01] <Tên yêu cầu thay đổi phát sinh>
+Labels bắt buộc: type:change-request (+ out-of-scope nếu bị từ chối)
+
+## 1. Nguồn phát sinh & mô tả yêu cầu mới
+## 2. Phân tích tác động đến Phạm vi (WBS) – Tiến độ – Nhân lực
+## 3. Đề xuất phương án xử lý
+## 4. Quyết định phê duyệt của nhóm trưởng/PM
+```
+
+---
+
+## 6. Cấu hình 03 khung nhìn (Views) và Minh chứng chụp màn hình
+
+Toàn bộ 04 ảnh minh chứng được lưu tại `images/` với dung lượng đều nhỏ hơn giới hạn `2 MB/ảnh` (`table_view.png`: `176.2 KB`, `board_view.png`: `154.3 KB`, `roadmap_view.png`: `208.9 KB`, `issue_review_sample.png`: `134.8 KB`).
+
+### 6.1. View 1 — Table (Danh mục WBS chi tiết)
+- Hiển thị đầy đủ các cột: `Title`, `Assignees`, `Status`, `Milestone`, `Phase`, `Labels`, `Priority`, `Estimate`, `Start date`, `Target date`; nhóm (*Group by*) theo `Phase` / `Milestone`.
+
+![Table View – Danh mục WBS chi tiết trên GitHub Projects](images/table_view.png)
+
+### 6.2. View 2 — Board (Bảng Kanban theo Status)
+- Hiển thị trực quan luồng trạng thái gồm 04 cột: `Todo` → `In Progress` → `In Review` → `Done`.
+
+![Board View – Bảng Kanban quản trị trạng thái công việc](images/board_view.png)
+
+### 6.3. View 3 — Roadmap (Biểu đồ tiến độ 12 tuần)
+- Cấu hình thanh thời gian theo cặp trường `Start date` → `Target date`, bao phủ trọn vẹn 05 giai đoạn từ `07/12/2026` đến `28/02/2027`.
+
+![Roadmap View – Biểu đồ tiến độ theo Start Date và Target Date](images/roadmap_view.png)
+
+### 6.4. Minh chứng Issue chuẩn và quy trình Review / Change Request
+- Thể hiện đầy đủ cấu trúc mô tả, checklist Acceptance Criteria, phân công `Assignees`, `Labels` chuẩn và quá trình kiểm duyệt.
+
+![Issue Review Sample – Minh chứng Issue chuẩn trên GitHub](images/issue_review_sample.png)
