@@ -58,6 +58,7 @@
 
 - [x] **C02.** Đã tính đủ các **công việc ẩn thường bị bỏ quên**: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (bug fixing), viết báo cáo NCKH và chuẩn bị slide bảo vệ.
   - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `4.1`–`4.4`) liệt kê và lượng hóa đủ **08 nhóm việc ẩn (`HW-1`–`HW-8`)** với tổng **`23.5 h`** (`20.9%` Baseline): họp & điều phối (`HW-1: 8.0 h`), làm sạch dữ liệu (`HW-2: 2.5 h`), tích hợp & glue code (`HW-3: 3.0 h`), kiểm thử & test data (`HW-4: 3.0 h`), sửa lỗi & rework (`HW-5: 2.5 h`), viết báo cáo & minh chứng (`HW-6: 2.0 h`), slide & tổng duyệt (`HW-7: 1.5 h`), quản trị Git/PR (`HW-8: 1.0 h`). Đã có cơ chế chống cộng trùng (nhúng vào `M`, không cộng chồng lên `112.33 h`) tại Mục `4.4`.
+    - **Đối chiếu truy xuất sang WBS:** `03_wbs_phan_ra_cong_viec.md` Mục `2.4` rà soát **06 nhóm công việc ẩn** theo yêu cầu bài giảng, ánh xạ về gói WBS và `HW-1`–`HW-7` = **`22.5 h`** (`≈ 20.0%` Baseline); `HW-8` (Git/PR) nằm ngoài 06 nhóm nên chỉ ghi nhận, không tính vào `22.5 h`.
 
 - [x] **C03.** Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope** (Task 01) vào bảng ước lượng.
   - **Minh chứng / Vị trí đối chiếu:** Đối chiếu Mục `5` của `02_tuyen_bo_pham_vi.md` với `02_bang_uoc_luong_pert_wbs.md` (Mục `1.2`, `2.3`, `2.5`) và `05_du_toan_chi_phi_va_ha_tang.md` (Mục `2.4`): **0/28 gói PERT** và **0 khoản dự toán** có Mobile App iOS/Android, cổng sinh viên, CCTV toàn phòng, 3D Liveness, tích hợp LMS/ERP/SSO/cửa từ, SMS/Zalo OA hay thuê Cloud Server dài hạn.
