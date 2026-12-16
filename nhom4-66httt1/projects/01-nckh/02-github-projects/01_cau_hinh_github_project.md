@@ -100,7 +100,7 @@ Tiêu đề: [WBS-x.y.z] <Tên gói công việc>
 <Mô tả chi tiết phạm vi thực hiện trích từ Từ điển WBS>
 
 ## 3. Sản phẩm đầu ra (Deliverable)
-<Tên tệp tài liệu, mã nguồn hoặc biên bản bàn giao cụ thể, chi tiết>
+<Tên tệp tài liệu, mã nguồn hoặc biên bản bàn giao cụ thể>
 
 ## 4. Phụ thuộc công việc
 Depends on #<số-issue>  (hoặc "Không có" đối với gói khởi tạo)
