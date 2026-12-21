@@ -79,7 +79,7 @@
 
 ## 2. Biểu đồ Gantt Mermaid
 
-Biểu đồ nhóm theo 5 giai đoạn để dễ đọc trên GitHub và Mermaid. Có thể chuyển sang bảng chi tiết 28 gói khi thuyết trình.
+Biểu đồ dưới đây hiển thị riêng từng gói WBS/Issue theo đúng ngày `Start date` và `Target date` của Schedule Baseline. Gói `1.1.5` được tách thành hai Issue `#5` và `#6`, đồng thời gói `#19` được đánh dấu là gói găng cần theo dõi.
 
 ```mermaid
 gantt
@@ -88,38 +88,43 @@ gantt
     axisFormat %d/%m
 
     section Giai đoạn 1
-    #7 Thành lập nhóm & kho Fork          :done, wp711, 2026-12-07, 2026-12-08
-    #2,#3,#4,#5,#6 Phạm vi & chuẩn bị     :done, wp12, 2026-12-07, 2026-12-13
-    #8 Lập kế hoạch & chốt baseline        :active, wp116, 2026-12-12, 2026-12-20
+    [1.1.1] #7 Thành lập nhóm & kho Fork :done, w711, 2026-12-07, 2026-12-08
+    [1.1.2] #2 Tổng quan & mục tiêu SMART :done, w712, 2026-12-07, 2026-12-10
+    [1.1.3] #3 Tuyên bố phạm vi :done, w713, 2026-12-07, 2026-12-12
+    [1.1.4] #4 Cấu trúc WBS :done, w714, 2026-12-07, 2026-12-13
+    [1.1.5] #5 RACI & kiểm soát thay đổi :done, w715, 2026-12-07, 2026-12-13
+    [1.1.5] #6 QA Gate kiểm soát thay đổi :done, w716, 2026-12-07, 2026-12-13
+    [1.1.6] #8 Lập kế hoạch & chốt baseline :active, w118, 2026-12-12, 2026-12-20
 
     section Giai đoạn 2
-    #9 Khảo sát & xác nhận giả định       :active, wp121, 2026-12-21, 2026-12-25
-    #10 SRS & Use Case                    :wp122, 2026-12-22, 2027-01-01
-    #11 Công nghệ & thiết bị              :wp123, 2026-12-21, 2026-12-26
-    #12 Kiến trúc & bảo mật               :wp124, 2026-12-27, 2027-01-02
-    #13 ERD & CSDL                        :wp125, 2026-12-27, 2027-01-03
-    #14 Wireframe/UI                       :wp126, 2026-12-28, 2027-01-03
+    [1.2.1] #9 Khảo sát & xác nhận giả định :active, w121, 2026-12-21, 2026-12-25
+    [1.2.2] #10 SRS & Use Case :w122, 2026-12-22, 2027-01-01
+    [1.2.3] #11 Công nghệ & thiết bị :w123, 2026-12-21, 2026-12-26
+    [1.2.4] #12 Kiến trúc & bảo mật :w124, 2026-12-27, 2027-01-02
+    [1.2.5] #13 ERD & CSDL :w125, 2026-12-27, 2027-01-03
+    [1.2.6] #14 Wireframe/UI :w126, 2026-12-28, 2027-01-03
 
     section Giai đoạn 3
-    #15 Thu thập dữ liệu sinh trắc học    :wp131, 2027-01-04, 2027-01-10
-    #16 Thiết lập môi trường/CSDL         :wp132, 2027-01-04, 2027-01-08
-    #17 Nhận diện khuôn mặt               :wp133, 2027-01-05, 2027-01-24
-    #18 Xác thực vân tay                  :wp134, 2027-01-11, 2027-01-24
-    #19 Backend/API                       :crit, wp135, 2027-01-06, 2027-01-24
-    #20 Giao diện người dùng              :wp136, 2027-01-12, 2027-01-28
-    #21 Tích hợp hệ thống                 :crit, wp137, 2027-01-25, 2027-01-31
+    [1.3.1] #15 Thu thập dữ liệu sinh trắc học :w131, 2027-01-04, 2027-01-10
+    [1.3.2] #16 Thiết lập môi trường/CSDL :w132, 2027-01-04, 2027-01-08
+    [1.3.3] #17 Nhận diện khuôn mặt :w133, 2027-01-05, 2027-01-24
+    [1.3.4] #18 Xác thực vân tay :w134, 2027-01-11, 2027-01-24
+    [1.3.5] #19 Backend/API :crit, w135, 2027-01-06, 2027-01-24
+    [1.3.6] #20 Giao diện người dùng :w136, 2027-01-12, 2027-01-28
+    [1.3.7] #21 Tích hợp hệ thống :crit, w137, 2027-01-25, 2027-01-31
 
     section Giai đoạn 4
-    #22 Kế hoạch kiểm thử                 :wp141, 2027-01-26, 2027-02-03
-    #23,#24 Kiểm thử chức năng & kỹ thuật :crit, wp142, 2027-02-01, 2027-02-08
-    #25 Sửa lỗi & regression              :crit, wp144, 2027-02-06, 2027-02-12
-    #26 Pilot Test                        :crit, wp145, 2027-02-10, 2027-02-14
+    [1.4.1] #22 Kế hoạch kiểm thử :w141, 2027-01-26, 2027-02-03
+    [1.4.2] #23 Kiểm thử chức năng & RBAC :crit, w142, 2027-02-01, 2027-02-07
+    [1.4.3] #24 Kiểm thử độ chính xác :crit, w143, 2027-02-02, 2027-02-08
+    [1.4.4] #25 Sửa lỗi & regression :crit, w144, 2027-02-06, 2027-02-12
+    [1.4.5] #26 Pilot Test :crit, w145, 2027-02-10, 2027-02-14
 
     section Giai đoạn 5
-    #27 HDSD                              :wp151, 2027-02-15, 2027-02-21
-    #28 Báo cáo & slide                   :wp152, 2027-02-15, 2027-02-25
-    #29 Kiểm tra kho & PR                 :crit, wp153, 2027-02-24, 2027-02-26
-    #30 Demo & nghiệm thu                 :crit, wp154, 2027-02-26, 2027-02-28
+    [1.5.1] #27 HDSD :w151, 2027-02-15, 2027-02-21
+    [1.5.2] #28 Báo cáo & slide :w152, 2027-02-15, 2027-02-25
+    [1.5.3] #29 Kiểm tra kho & PR :crit, w153, 2027-02-24, 2027-02-26
+    [1.5.4] #30 Demo & nghiệm thu :crit, w154, 2027-02-26, 2027-02-28
 ```
 
 ---
