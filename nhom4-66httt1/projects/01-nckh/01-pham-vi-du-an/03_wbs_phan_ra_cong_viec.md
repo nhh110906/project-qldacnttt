@@ -164,9 +164,9 @@ Theo yêu cầu kiểm soát ước lượng — **trước khi tính tổng, b�
 | 4 | Kiểm thử, sửa lỗi (bug fixing) và chỉnh sửa tài liệu | `1.4.1`–`1.4.5` | `HW-4`, `HW-5` | 5.5 | `HW-4` (3.0 h) kiểm thử & test data; `HW-5` (2.5 h) sửa lỗi & rework; phần **chỉnh sửa tài liệu** dùng chung `HW-6` |
 | 5 | Viết báo cáo NCKH | `1.5.2` *(cùng `1.1.3`, `1.2.2`, `1.5.1`)* | `HW-6` | 2.0 | Cộng vào `M` của gói tổng hợp báo cáo: hợp nhất, format, kiểm tra chéo số liệu và minh chứng |
 | 6 | Chuẩn bị slide và kịch bản bảo vệ | `1.5.2`, `1.5.4` | `HW-7` | 1.5 | Cộng vào `M` của gói báo cáo và gói demo: thiết kế slide, kịch bản bảo vệ, tổng duyệt và Q&A |
-| | **Tổng 06 nhóm** | | **`HW-1`–`HW-7`** | **22.5** | **`≈ 20.0%` Baseline `112.33 h`** |
+| | **Tổng 06 nhóm** | | **`HW-1`–`HW-7`** | **22.5** | **`≈ 20.0%` Baseline `400.00 h`** |
 
-**Kết luận rà soát:** WBS đã bao gồm đủ **6/6 nhóm** công việc ẩn. Toàn bộ `22.5 h` đã **nhúng trong `M`** của Baseline PERT nên **không cộng thêm** vào tổng `112.33 h` (tránh cộng trùng). Tên và mã 28 gói được **giữ nguyên** để không lệch với Ma trận RACI (`04`) và 29 Issues `#2`–`#30` trên GitHub; nội dung việc ẩn được bổ sung trực tiếp vào mô tả của các gói liên quan (`1.1.6`, `1.3.1`, `1.4.4`, `1.5.2`, `1.5.4`). Riêng `HW-8` – Git/PR & quy chuẩn (`1.0 h`, gói `1.1.1`, `1.5.3`) đã có trong PERT nhưng **nằm ngoài phạm vi 06 nhóm trên**, chỉ ghi nhận để đối chiếu và không tính vào `22.5 h`.
+**Kết luận rà soát:** WBS đã bao gồm đủ **6/6 nhóm** công việc ẩn. Toàn bộ `22.5 h` đã **nhúng trong `M`** của Baseline PERT nên **không cộng thêm** vào tổng `400.00 h` (tránh cộng trùng). Tên và mã 28 gói được **giữ nguyên** để không lệch với Ma trận RACI (`04`) và 29 Issues `#2`–`#30` trên GitHub; nội dung việc ẩn được bổ sung trực tiếp vào mô tả của các gói liên quan (`1.1.6`, `1.3.1`, `1.4.4`, `1.5.2`, `1.5.4`). Riêng `HW-8` – Git/PR & quy chuẩn (`1.0 h`, gói `1.1.1`, `1.5.3`) đã có trong PERT nhưng **nằm ngoài phạm vi 06 nhóm trên**, chỉ ghi nhận để đối chiếu và không tính vào `22.5 h`.
 
 ---
 
@@ -233,7 +233,8 @@ Bảng đối chiếu dưới đây xác nhận **Quy tắc 100%**: mọi nhóm 
 | :-: | :-: | :--- | :--- | :--- |
 | `v1.0` | 09/12/2026 | Nguyễn Đăng Quyền (DEV1 – MSV `2451160818`) | Khởi tạo tài liệu WBS 3 cấp (05 giai đoạn, 28 gói công việc `1.1.1`–`1.5.4`), Từ điển WBS và Ma trận truy xuất phạm vi – sản phẩm bàn giao. | Đã cập nhật lên `v1.1` |
 | `v1.1` | 09/12/2026 | Nguyễn Đăng Quyền (DEV1 – MSV `2451160818`) | Hoàn thiện bảng phân rã công việc đủ 3 cấp (`Cấp 1: 1.0` → `Cấp 2: 1.1–1.5` → `Cấp 3: 1.1.1–1.5.4`), chuẩn hóa bảng Từ điển WBS 4 cột (`Mã WBS`, `Tên gói công việc`, `Mô tả công việc`, `Đầu ra dự kiến`) và đồng bộ với các tệp `01`, `02`, `04`, `05`. | Đã cập nhật lên `v1.2` |
-| `v1.2` | 16/12/2026 | Nguyễn Đăng Quyền (DEV1 – MSV `2451160818`) | Bổ sung Mục `2.4` rà soát **06 nhóm công việc ẩn** (họp định kỳ & họp xử lý rủi ro; thu thập – làm sạch – gán nhãn dữ liệu; tích hợp; kiểm thử – sửa lỗi – chỉnh sửa tài liệu; viết báo cáo NCKH; slide & kịch bản bảo vệ) đối chiếu với `HW-1`–`HW-7` = `22.5 h ≈ 20.0%` Baseline; làm rõ mô tả các gói `1.1.6`, `1.3.1`, `1.4.4`, `1.5.2`, `1.5.4`. Không thay đổi số gói, mã WBS hay tổng giờ `112.33 h`. | **Dự thảo (Draft)** – *Chờ nhóm rà soát & xác nhận* |
+| `v1.2` | 16/12/2026 | Nguyễn Đăng Quyền (DEV1 – MSV `2451160818`) | Bổ sung Mục `2.4` rà soát **06 nhóm công việc ẩn** (họp định kỳ & họp xử lý rủi ro; thu thập – làm sạch – gán nhãn dữ liệu; tích hợp; kiểm thử – sửa lỗi – chỉnh sửa tài liệu; viết báo cáo NCKH; slide & kịch bản bảo vệ) đối chiếu với `HW-1`–`HW-7` = `22.5 h ≈ 20.0%` Baseline; làm rõ mô tả các gói `1.1.6`, `1.3.1`, `1.4.4`, `1.5.2`, `1.5.4`. Không thay đổi số gói, mã WBS hay tổng giờ `400.00 h`. | **Dự thảo (Draft)** – *Chờ nhóm rà soát & xác nhận* |
+| `v1.3` | 21/12/2026 | Nhóm `nhom4-66httt1` | Chốt đề xuất Scope Baseline: 28 gói WBS, 400.00 h PERT, stack Python/FastAPI + React + PostgreSQL và Fingerprint Simulator dự phòng; GVHD chưa phê duyệt tự động. | **Scope Baseline đề xuất – chờ phê duyệt GVHD** |
 
 ### 5.2. Bảng xác nhận rà soát nội bộ nhóm `nhom4-66httt1`
 
