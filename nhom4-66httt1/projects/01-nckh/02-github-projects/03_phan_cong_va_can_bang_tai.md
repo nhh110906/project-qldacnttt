@@ -131,6 +131,5 @@ Nhóm đã thực hiện vận hành vòng đời chuẩn 04 bước (**Nhận v
 
 | Phiên bản | Ngày | Người thực hiện | Nội dung cập nhật |
 | :-: | :-: | :--- | :--- |
-| `v1.0` | 16/12/2026 | Nhóm `nhom4-66httt1` | Khởi tạo Phần A (Cân bằng tải) và Phần B (`B.1` `#5`, `B.2` `#3`). |
-| `v1.1` | 16/12/2026 | Nhóm `nhom4-66httt1` | Bổ sung hoàn chỉnh `B.3` (`#6`), `B.4` (`#8`, `#9`), **Phần C** (Báo cáo xử lý `CR-01` & mô phỏng `CR-000` khớp ảnh `issue_review_sample.png`) và **Phần D** (Checklist nghiệm thu Task 02). |
-
+| `v1.0` | 16/12/2026 | Nhóm: `nhom4-66httt1` | Khởi tạo Phần A (Cân bằng tải) và Phần B (`B.1` `#5`, `B.2` `#3`). |
+| `v1.1` | 16/12/2026 | Nhóm: `nhom4-66httt1` | Bổ sung hoàn chỉnh `B.3` (`#6`), `B.4` (`#8`, `#9`), **Phần C** (Báo cáo xử lý `CR-01` & mô phỏng `CR-000` khớp ảnh `issue_review_sample.png`) và **Phần D** (Checklist nghiệm thu Task 02). |
