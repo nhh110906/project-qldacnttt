@@ -10,7 +10,7 @@
 - **Tài liệu nguồn đối chiếu:**
   - `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (28 gói công việc WBS Cấp 3: `1.1.1`–`1.5.4`)
   - `01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md` (Ma trận RACI)
-  - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` (Ước lượng giờ công PERT `E`, tổng `112.33 h`)
+  - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` (Ước lượng giờ công PERT `E`, tổng `400.00 h`)
 - **Ngày cập nhật:** 16/12/2026
 ---
 ## 1. Quy ước ánh xạ tài khoản GitHub thành viên
@@ -27,7 +27,7 @@
 
 > **Ghi chú đồng bộ tên gọi trên GitHub UI:**
 > - Trên giao diện GitHub Projects (`66httt1-nhom4`), tiêu đề các Issue được rút gọn theo tiền tố `[WP-x.y.z]` (tương ứng `[WBS-x.y.z]` trong tài liệu), riêng gói kiểm soát thay đổi góc nhìn QA hiển thị là `[WP-1.1.5-QA]` (`#6`, tương ứng `1.1.5b`).
-> - Để đảm bảo 100% thành viên (5/5) đều có Issue độc lập ngay trong Giai đoạn 1 theo cấu trúc 05 tệp của Task 01, gói `1.1.5` (`3.17 h`) được tách minh bạch thành `#5` (`2.38 h`, RACI & CR của `@Duy-Kien1706`) và `#6` (`0.79 h`, QA Gate của `@ThuyDuong856`). Tổng nỗ lực `2.38 + 0.79 = 3.17 h`, bảo toàn tuyệt đối tổng dự án **`112.33 h`**.
+> - Để đảm bảo 100% thành viên (5/5) đều có Issue độc lập ngay trong Giai đoạn 1 theo cấu trúc 05 tệp của Task 01, gói `1.1.5` (`3.17 h`) được tách minh bạch thành `#5` (`2.38 h`, RACI & CR của `@Duy-Kien1706`) và `#6` (`0.79 h`, QA Gate của `@ThuyDuong856`). Tổng nỗ lực `2.38 + 0.79 = 3.17 h`, bảo toàn tuyệt đối tổng dự án **`400.00 h`**.
 
 | Mã WBS | Tên gói công việc | Mã & Link Issue | Milestone | Người thực hiện (`R` – GitHub Username) | Estimate (h) | Start Date | Target Date | Phụ thuộc (`Depends on`) | Trạng thái |
 | :-: | :--- | :-: | :--- | :--- | ---: | :-: | :-: | :--- | :-: |
@@ -60,7 +60,7 @@
 | `1.5.2` | Tổng hợp Báo cáo kiểm thử, Báo cáo tổng kết đồ án & Slide thuyết trình | [#28](https://github.com/nhh110906/project-qldacnttt/issues/28) | `1.5 Hoàn thiện tài liệu & Bàn giao` | `@nhh110906`, `@ngockyanh206`, `@dquyen14`, `@Duy-Kien1706`, `@ThuyDuong856` | 5.67 | 2027-02-15 | 2027-02-25 | `Depends on #25, #26, #27` | Todo |
 | `1.5.3` | Kiểm tra quy chuẩn kho GitHub (`.gitignore`, bảo mật dữ liệu) & mở Pull Request nộp bài | [#29](https://github.com/nhh110906/project-qldacnttt/issues/29) | `1.5 Hoàn thiện tài liệu & Bàn giao` | `@nhh110906` | 2.08 | 2027-02-24 | 2027-02-26 | `Depends on #27, #28` | Todo |
 | `1.5.4` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | [#30](https://github.com/nhh110906/project-qldacnttt/issues/30) | `1.5 Hoàn thiện tài liệu & Bàn giao` | `@nhh110906`, `@ngockyanh206`, `@dquyen14`, `@Duy-Kien1706`, `@ThuyDuong856` | 2.17 | 2027-02-26 | 2027-02-28 | `Depends on #28, #29` | Todo |
-| **Tổng WBS** | **28/28 gói WBS Cấp 3 (`29` Issues thực thi)** | **`#2`–`#30`** | **05 Milestones** | **05 thành viên (`nhom4-66httt1`)** | **112.33 h** | **2026-12-07** | **2027-02-28** | **Chuỗi phụ thuộc khép kín** | **6 Done / 1 Review / 1 In Progress / 21 Todo** |
+| **Tổng WBS** | **28/28 gói WBS Cấp 3 (`29` Issues thực thi)** | **`#2`–`#30`** | **05 Milestones** | **05 thành viên (`nhom4-66httt1`)** | **400.00 h** | **2026-12-07** | **2027-02-28** | **Chuỗi phụ thuộc khép kín** | **6 Done / 1 Review / 1 In Progress / 21 Todo** |
 
 ### 2.1. Tổng hợp tiến độ và nỗ lực theo 05 Milestones (WBS Cấp 2)
 
@@ -69,9 +69,9 @@
 | `1.1 Khởi tạo & Xác định phạm vi` | 1–2 | `#7, #2, #3, #4, #5, #6, #8` | 6 | 7 | 21.16 | 18.8% |
 | `1.2 Khảo sát, Phân tích & Thiết kế` | 3–4 | `#9, #10, #11, #12, #13, #14` | 6 | 6 | 21.01 | 18.7% |
 | `1.3 Dữ liệu mẫu, Xây dựng & Tích hợp` | 5–8 | `#15, #16, #17, #18, #19, #20, #21` | 7 | 7 | 36.01 | 32.1% |
-| `1.4 Kiểm thử & Chạy thử nghiệm` | 9–10 | `#22, #23, #24, #25, #26` | 5 | 5 | 20.08 | 17.9% |
+| `1.4 Kiểm thử & Chạy thử nghiệm` | 9–10 | `#22, #23, #24, #25, #26` | 5 | 5 | 71.48 | 17.9% |
 | `1.5 Hoàn thiện tài liệu & Bàn giao` | 11–12 | `#27, #28, #29, #30` | 4 | 4 | 14.09 | 12.5% |
-| **Tổng cộng Baseline** | **1–12** | **`#2`–`#30`** | **28** | **29** | **112.33** *(±0.02 làm tròn)* | **100%** |
+| **Tổng cộng Baseline** | **1–12** | **`#2`–`#30`** | **28** | **29** | **400.00** *(±0.02 làm tròn)* | **100%** |
 
 *(Lưu ý: Trên ảnh chụp Board tại `01_cau_hinh_github_project.md`, Issue `#9` đã chuyển `Done` nên cột `Done` hiển thị `7` thẻ với tổng `21.25 h` = `#7` + `#2` + `#3` + `#4` + `#5` + `#6` + `#9`.)*
 
@@ -81,7 +81,7 @@
 
 | Mã CR | Tiêu đề Issue | Mã & Link Issue | Labels gắn | Kết quả xử lý |
 | :-: | :--- | :-: | :--- | :--- |
-| `CR-01` | `[CR-01] Đề xuất bổ sung điểm danh ra về (Check-out) cuối buổi học (Scope Creep – GĐ-05)` | [#31](https://github.com/nhh110906/project-qldacnttt/issues/31) | `type:change-request`, `out-of-scope`, `priority:medium`, `phase:3` | **Từ chối (Out-of-Scope)** – Đóng `Close as not planned` *(không cộng vào WBS Baseline `112.33 h`)* |
+| `CR-01` | `[CR-01] Đề xuất bổ sung điểm danh ra về (Check-out) cuối buổi học (Scope Creep – GĐ-05)` | [#31](https://github.com/nhh110906/project-qldacnttt/issues/31) | `type:change-request`, `out-of-scope`, `priority:medium`, `phase:3` | **Từ chối (Out-of-Scope)** – Đóng `Close as not planned` *(không cộng vào WBS Baseline `400.00 h`)* |
 | `CR-000` *(Minh họa)* | `PHIẾU YÊU CẦU THAY ĐỔI PHẠM VI: Kích hoạt Fingerprint Simulator & so khớp 1–1 (GĐ-02)` | Minh chứng tại `images/issue_review_sample.png` | `change-request`, `module:F6`, `phase:3`, `role:DEV1`, `role:QA` | **Chấp thuận có điều kiện (Mức 2 – 8/15 điểm)** *(theo Mục 7.2 tệp 04 & Mục 6.3 tệp 05; tách riêng để theo dõi rủi ro `GĐ-02`)* |
 
 ---

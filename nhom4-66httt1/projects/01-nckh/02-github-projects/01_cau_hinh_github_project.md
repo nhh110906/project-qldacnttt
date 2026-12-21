@@ -74,10 +74,23 @@ Nhóm đã thiết lập đầy đủ **11 Labels chuẩn bắt buộc** theo đ
 | **Phase** | Single select | `GĐ1 - Khởi tạo & Phạm vi`, `GĐ2 - Khảo sát & Thiết kế`, `GĐ3 - Dữ liệu & Xây dựng`, `GĐ4 - Kiểm thử & Pilot`, `GĐ5 - Tài liệu & Bàn giao` | Nhóm dòng (*Group by*) theo 05 giai đoạn WBS Cấp 2 |
 | **Priority** | Single select | `P0` *(High)*, `P1` *(Medium)*, `P2` *(Low)* | Sắp xếp thứ tự ưu tiên xử lý |
 | **Size** | Single select | `XS` (`<2.5h`), `S` (`2.5–3.5h`), `M` (`3.6–5.5h`), `L` (`5.6–7.5h`), `XL` (`>7.5h`) | Phân nhóm kích thước gói công việc |
-| **Estimate** | Number | Giờ công kỳ vọng `E` theo PERT (`02_bang_uoc_luong_pert_wbs.md`) | Tổng hợp nỗ lực (`ΣE = 112.33 h` cho 28 gói WBS) |
+| **Estimate** | Number | Giờ công kỳ vọng `E` theo PERT (`02_bang_uoc_luong_pert_wbs.md`) | Tổng hợp nỗ lực (`ΣE = 400.00 h` cho 28 gói WBS) |
 | **Start date** | Date | Định dạng `YYYY-MM-DD` (`2026-12-07` → `2027-02-26`) | Ngày bắt đầu hiển thị trên Roadmap |
 | **Target date** | Date | Định dạng `YYYY-MM-DD` (`2026-12-08` → `2027-02-28`) | Hạn hoàn thành dự kiến trên Roadmap |
 | **Milestone / Assignees / Labels** | Built-in | Đồng bộ trực tiếp từ Issues của kho `nhh110906/project-qldacnttt` | Truy xuất RACI, phân loại và tiến độ giai đoạn |
+
+---
+
+## 4A. Trạng thái đồng bộ GitHub với Baseline 400 giờ
+
+- Baseline PERT mới của repository tài liệu: **400.00 h**.
+- Baseline cũ còn xuất hiện trong phần mô tả `E` của các GitHub Issue hiện có (`#2`–`#30`) vì Issue Issue cũ phải được cập nhật bằng người có quyền edit Project.
+- Trạng thái này **chưa thể coi là đồng bộ hoàn tất** cho đến khi 28 Issue được cập nhật:
+  - `Estimate` theo tổng 400.00 h;
+  - `Start date`/`Target date` theo lịch 12 tuần;
+  - `Assignees`, `Milestone`, `Phase`, `Priority` và `Status`.
+- GitHub MCP hiện tại cho phép đọc issue nhưng không cung cấp action cập nhật Project tùy chỉnh; Project `#18` cũng đang được truy cập ở trạng thái chưa đăng nhập trong phiên này.
+- Hành động cần thực hiện trên GitHub bằng tài khoản có quyền: mở từng Issue hoặc dùng **Bulk edit/Table view**, thay `Estimate`/dates và lưu; sau đó chụp lại Table/Board/Roadmap.
 
 ---
 

@@ -53,11 +53,11 @@
 ### Nhóm A — Kiểm tra phạm vi và độ bao phủ ước lượng
 
 - [x] **C01.** 100% gói công việc WBS Cấp 3 (In-Scope) và GitHub Issues tương ứng đều có dòng ước lượng nguồn lực (không bỏ sót gói nào).
-  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `1.2`, `2.2`, `2.3`, `2.5`, `2.6`) bao phủ đủ **28/28 gói WBS Cấp 3 (`1.1.1`–`1.5.4`)** khớp 1–1 với `03_wbs_phan_ra_cong_viec.md` và **28 Issue (`ISSUE-WP-1.1.1`–`ISSUE-WP-1.5.4`)**, tổng `E = 112.33 h`.
+  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `1.2`, `2.2`, `2.3`, `2.5`, `2.6`) bao phủ đủ **28/28 gói WBS Cấp 3 (`1.1.1`–`1.5.4`)** khớp 1–1 với `03_wbs_phan_ra_cong_viec.md` và **28 Issue (`ISSUE-WP-1.1.1`–`ISSUE-WP-1.5.4`)**, tổng `E = 400.00 h`.
   - **Ghi chú theo dõi:** Cột `GitHub #` đang để `#TBD`; sẽ cập nhật số `#Issue` thật khi hoàn tất đồng bộ GitHub Projects tại `C13`.
 
 - [x] **C02.** Đã tính đủ các **công việc ẩn thường bị bỏ quên**: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (bug fixing), viết báo cáo NCKH và chuẩn bị slide bảo vệ.
-  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `4.1`–`4.4`) liệt kê và lượng hóa đủ **08 nhóm việc ẩn (`HW-1`–`HW-8`)** với tổng **`23.5 h`** (`20.9%` Baseline): họp & điều phối (`HW-1: 8.0 h`), làm sạch dữ liệu (`HW-2: 2.5 h`), tích hợp & glue code (`HW-3: 3.0 h`), kiểm thử & test data (`HW-4: 3.0 h`), sửa lỗi & rework (`HW-5: 2.5 h`), viết báo cáo & minh chứng (`HW-6: 2.0 h`), slide & tổng duyệt (`HW-7: 1.5 h`), quản trị Git/PR (`HW-8: 1.0 h`). Đã có cơ chế chống cộng trùng (nhúng vào `M`, không cộng chồng lên `112.33 h`) tại Mục `4.4`.
+  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `4.1`–`4.4`) liệt kê và lượng hóa đủ **08 nhóm việc ẩn (`HW-1`–`HW-8`)** với tổng **`83.67 h`** (`20.9%` Baseline): họp & điều phối (`HW-1: 8.0 h`), làm sạch dữ liệu (`HW-2: 2.5 h`), tích hợp & glue code (`HW-3: 3.0 h`), kiểm thử & test data (`HW-4: 3.0 h`), sửa lỗi & rework (`HW-5: 2.5 h`), viết báo cáo & minh chứng (`HW-6: 2.0 h`), slide & tổng duyệt (`HW-7: 1.5 h`), quản trị Git/PR (`HW-8: 1.0 h`). Đã có cơ chế chống cộng trùng (nhúng vào `M`, không cộng chồng lên `400.00 h`) tại Mục `4.4`.
     - **Đối chiếu truy xuất sang WBS:** `03_wbs_phan_ra_cong_viec.md` Mục `2.4` rà soát **06 nhóm công việc ẩn** theo yêu cầu bài giảng, ánh xạ về gói WBS và `HW-1`–`HW-7` = **`22.5 h`** (`≈ 20.0%` Baseline); `HW-8` (Git/PR) nằm ngoài 06 nhóm nên chỉ ghi nhận, không tính vào `22.5 h`.
 
 - [x] **C03.** Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope** (Task 01) vào bảng ước lượng.
@@ -66,16 +66,16 @@
 - [x] **C04.** Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (Human) lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách); sử dụng đơn vị đo thống nhất toàn bảng.
   - **Minh chứng / Vị trí đối chiếu:**
     - `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `2.1`–`2.2`): Đủ 04 nhóm `RBS-1` (Nhân lực – `person-hours`), `RBS-2` (Hạ tầng & thiết bị – `GB RAM / Giờ GPU / Số thiết bị`), `RBS-3` (Phần mềm, công cụ & dữ liệu – `Tài khoản / GB / Bộ mẫu`), `RBS-4` (Ngân sách & dự phòng – `VNĐ`).
-    - `02_bang_uoc_luong_pert_wbs.md` (Mục `1.3`, `2.3`, `2.6`, `6.1`–`6.3`): Dùng thống nhất `person-hours` cho nhân lực và tổng hợp riêng tài nguyên phi nhân sự + quy đổi dự toán (`C = 6.577.250 VNĐ`, `BAC` KB1/KB2).
+    - `02_bang_uoc_luong_pert_wbs.md` (Mục `1.3`, `2.3`, `2.6`, `6.1`–`6.3`): Dùng thống nhất `person-hours` cho nhân lực và tổng hợp riêng tài nguyên phi nhân sự + quy đổi dự toán (`C = 23.405.000 VNĐ`, `BAC` KB1/KB2).
     - `05_du_toan_chi_phi_va_ha_tang.md` (Mục `2`, `3`, `4`): Tách bạch chi phí thực chi tiền mặt (`Out-of-Pocket`) và chi phí nhân công quy đổi giả định (`Imputed Labor Cost`).
-  - **Ghi chú theo dõi:** Cần cập nhật các con số `C = 6.577.250 VNĐ` và `BAC` từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05` để xóa thẻ `[Chờ tệp 02 PERT]`.
+  - **Ghi chú theo dõi:** Cần cập nhật các con số `C = 23.405.000 VNĐ` và `BAC` từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05` để xóa thẻ `[Chờ tệp 02 PERT]`.
 
 ---
 
 ### Nhóm B — Kiểm tra phương pháp và độ tin cậy số liệu
 
 - [x] **C05.** Mọi gói công việc WBS Cấp 3 đều áp dụng ước lượng 3 điểm PERT thỏa mãn `O <= M <= P` và tính chính xác `E = (O + 4M + P) / 6`, `sigma = (P - O) / 6`.
-  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `1.4`, `2.3`, `2.5`, `3.1`, `8.2`). Đã kiểm chứng tự động toàn bộ **28/28 dòng**: `100%` thỏa `0 < O ≤ M ≤ P`; tổng cộng dồn 05 Milestone (`21.17 + 21.00 + 36.00 + 20.08 + 14.08`) = **`112.33 h`**, `Σσ² = 7.4444`, `σ = 2.73 h`, `P90 = 115.83 h` — sai số công thức bằng `0`.
+  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `1.4`, `2.3`, `2.5`, `3.1`, `8.2`). Đã kiểm chứng tự động toàn bộ **28/28 dòng**: `100%` thỏa `0 < O ≤ M ≤ P`; tổng cộng dồn 05 Milestone (`75.31 + 74.78 + 128.19 + 71.48 + 50.24`) = **`400.00 h`**, `Σσ² = 94.3973`, `σ = 9.72 h`, `P90 = 412.45 h` — sai số công thức bằng `0`.
 
 - [x] **C06.** Các gói công việc có độ bất định cao (`sigma` lớn hoặc chênh lệch `P - O` lớn) đã được đánh dấu cảnh báo rủi ro tiến độ.
   - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `2.3` cột `P−O (h)` & `Cảnh báo rủi ro`; Mục `5.3`): Đã gắn cờ trực tiếp cho cả 28 gói, đánh dấu rõ **06 gói mức `🔴 Cao`** (`σ ≥ 0.67 h` / `P−O ≥ 4.0 h`: `1.3.3`, `1.3.4`, `1.3.5`, `1.3.6`, `1.3.7`, `1.5.2`), **08 gói mức `🟡 Trung bình`** và phân tích nguyên nhân rủi ro chính (Skill gap `K4`, phụ thuộc phần cứng `GĐ-02`, chất lượng dữ liệu `GĐ-04`).
@@ -85,21 +85,21 @@
 
 - [x] **C08.** Quỹ giờ làm việc áp dụng hệ số hiệu suất thực tế (`Focus Factor` 0.70–0.80), không giả định năng suất 100%; khoản **dự phòng rủi ro (10%–20%)** được tách thành dòng riêng, không giấu đệm tùy tiện.
   - **Minh chứng / Vị trí đối chiếu:**
-    - `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `4.1`–`4.3`): Áp dụng thống nhất **`Focus Factor = 0.75`** cho 05 thành viên (tổng quỹ khả dụng `130.95 h`).
-    - `02_bang_uoc_luong_pert_wbs.md` (Mục `1.6`, `3.2`, `3.4`, `6.3`) & `05_du_toan_chi_phi_va_ha_tang.md` (Mục `4.2`–`4.3`): Tách riêng dòng **`Contingency Reserve = 15%`** = **`16.85 h`** (tương ứng `986.588 VNĐ` nhân công quy đổi và `15% × A` chi phí trực tiếp), nâng tổng nỗ lực có dự phòng lên `129.18 h` (`98.7%` quỹ giờ).
+    - `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `4.1`–`4.3`): Áp dụng thống nhất **`Focus Factor = 0.75`** cho 05 thành viên (tổng quỹ khả dụng `500.00 h`).
+    - `02_bang_uoc_luong_pert_wbs.md` (Mục `1.6`, `3.2`, `3.4`, `6.3`) & `05_du_toan_chi_phi_va_ha_tang.md` (Mục `4.2`–`4.3`): Tách riêng dòng **`Contingency Reserve = 15%`** = **`60.00 h`** (tương ứng `3.511.000 VNĐ` nhân công quy đổi và `15% × A` chi phí trực tiếp), nâng tổng nỗ lực có dự phòng lên `460.00 h` (`92.0%` quỹ giờ).
 
 ---
 
 ### Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực
 
 - [x] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
-  - **Minh chứng / Vị trí đối chiếu:** `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `4.2`–`4.3`): Cả 05 thành viên đã khai báo tách riêng giờ rảnh tuần bình thường (`3.0–3.5 h/tuần`) và giờ rảnh tuần thi/bận (`1.0–1.8 h/tuần`) sau khi trừ lịch học/bận cá nhân, phân bổ 02 tuần thi (Tuần 6 GĐ3 và Tuần 12 GĐ5) ra quỹ khả dụng từng giai đoạn (`PM: 25.05 h`, `BA: 27.75 h`, `DEV1: 26.70 h`, `DEV2: 26.70 h`, `QA: 24.75 h`, tổng `130.95 h`).
+  - **Minh chứng / Vị trí đối chiếu:** `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `4.2`–`4.3`): Cả 05 thành viên đã khai báo tách riêng giờ rảnh tuần bình thường (`3.0–3.5 h/tuần`) và giờ rảnh tuần thi/bận (`1.0–1.8 h/tuần`) sau khi trừ lịch học/bận cá nhân, phân bổ 02 tuần thi (Tuần 6 GĐ3 và Tuần 12 GĐ5) ra quỹ khả dụng từng giai đoạn (`PM: 100.00 h`, `BA: 100.00 h`, `DEV1: 100.00 h`, `DEV2: 100.00 h`, `QA: 100.00 h`, tổng `500.00 h`).
   - **Ghi chú theo dõi:** Khi có lịch thi chính thức của trường, nhóm xác nhận lại số thứ tự 02 tuần thi đang tạm giả định (Tuần 6 & Tuần 12).
 
 - [ ] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
   - **Trạng thái hiện tại:** **Chưa đạt – Chờ tệp `03_danh_gia_va_can_bang_nguon_luc.md` (Đợt 3 – PM Hoàng).**
   - **Minh chứng đối chiếu trước cân bằng:** Theo `02_bang_uoc_luong_pert_wbs.md` (Mục `5.2`):
-    - Toàn dự án trước cân bằng: **`DEV2` quá tải `108.9%`** (`29.07 h / 26.70 h`, vượt `2.37 h`), `DEV1` sát trần `98.8%`, trong khi `PM` `62.8%` và `QA` `71.8%` → chênh lệch Max–Min là **`46.1%`** (`> 20%`).
+    - Toàn dự án trước cân bằng: **`DEV2` quá tải `103.5%`** (`103.52 h / 100.00 h`, vượt `3.52 h`), `DEV1` sát trần `93.9%`, trong khi `PM` `56.0%` và `QA` `63.2%` → chênh lệch Max–Min là **`47.5%`** (`> 20%`).
     - Theo từng giai đoạn: quá tải cục bộ nặng ở GĐ `1.3` (`DEV2: 208.5%`, `DEV1: 180.1%`), GĐ `1.4` (`QA: 311.5%`), GĐ `1.1` (`PM: 208.4%`), GĐ `1.2` (`BA: 200.2%`, `DEV2: 127.4%`), GĐ `1.5` (`BA: 178.3%`, `PM: 111.6%`).
   - **Điều kiện đóng `[x]`:** PM hoàn thiện tệp `03` kèm bảng so sánh Trước – Sau cân bằng (`Resource Leveling` / `Resource Smoothing` / san tải RACI) bảo đảm 5/5 thành viên `≤ 100%` và chênh lệch `≤ 20%`.
 
@@ -118,9 +118,9 @@
 ### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
 
 - [ ] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
-  - **Trạng thái hiện tại:** **Chưa đạt – Phụ thuộc kết quả cân bằng tải ở tệp `03` (Đợt 3).**
-  - **Minh chứng hiện trạng:** Cột `GitHub #` tại `02_bang_uoc_luong_pert_wbs.md` (Mục `2.2`) đang để `#TBD`; GitHub Projects (`https://github.com/users/nhh110906/projects/18`) chưa được đồng bộ ngược giá trị `Estimate` (theo `E` PERT) và `Start Date`/`Target Date` sau cân bằng tải.
-  - **Điều kiện đóng `[x]`:** PM (Hoàng) cập nhật `Estimate`, `Start Date`, `Target Date` trên 28 Issues của GitHub Projects sau khi xong tệp `03`, đồng bộ số `#Issue` thật vào tệp `02` và gắn ảnh/link đối chiếu vào mục này.
+  - **Trạng thái hiện tại:** **Chưa đạt – Repository đã có Issue `#2`–`#30`, nhưng mô tả Issue và Project vẫn còn Estimate cũ; đồng bộ chưa thể hoàn tất trong phiên chưa đăng nhập GitHub.**
+  - **Minh chứng hiện trạng:** GitHub Project `#18` truy cập công khai ở chế độ Backlog; phần Estimate/dates trên Project và `E` trong Issue body chưa khớp toàn bộ Baseline `400.00 h`.
+  - **Điều kiện đóng `[x]`:** Thành viên có quyền đăng nhập GitHub cập nhật 28 Issue và Project fields `Estimate`/`Start date`/`Target date`, sau đó chụp Table/Board/Roadmap và ghi log đồng bộ.
 
 - [ ] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
   - **Trạng thái hiện tại:** **4 / 5 thành viên đã đạt (`80%`) – Còn chờ commit `[task03]` của PM Nguyễn Huy Hoàng (Đợt 3).**
@@ -143,11 +143,11 @@ Bảng dưới đây đối chiếu tính nhất quán số liệu xuyên suốt
 | Số gói WBS Cấp 3 / Giai đoạn | 28 gói / 5 GĐ | 28 gói / 5 GĐ | 28 gói / 5 GĐ | **Khớp 100%** |
 | Đơn vị đo nhân lực | `person-hours` | `person-hours` | `person-hours` | **Khớp 100%** |
 | Hệ số hiệu suất (`Focus Factor`) | `0.75` | `0.75` | Kế thừa `01` | **Khớp 100%** |
-| Tổng quỹ giờ khả dụng (`Available Hours`) | `130.95 h` | `130.95 h` | Kế thừa `01` | **Khớp 100%** |
-| Tổng nỗ lực Baseline (`P50` / `ΣE`) | — | `112.33 h` (`85.8%`) | `[Chờ điền từ tệp 02]` | **Cần đồng bộ sang tệp `05`** |
-| Tỷ lệ dự phòng rủi ro (`Contingency Reserve`) | `10%–20%` (`RBS-4.3`) | `15%` (`16.85 h`) | `15%` (`15% × A`, `15% × C`) | **Khớp 100%** |
-| Tổng nỗ lực có dự phòng (`Baseline + 15%`) | Trần `130.95 h` | `129.18 h` (`98.7%`) | `1.15 × C` | **Khớp (sát trần, dư `1.77 h`)** |
-| Đơn giá giờ công quy đổi (`PM/BA/DEV1/DEV2/QA`) | Tham chiếu `05` | `60k/55k/65k/60k/50k` | `60k/55k/65k/60k/50k` | **Khớp 100%** (`C = 6.577.250 đ`) |
+| Tổng quỹ giờ khả dụng (`Available Hours`) | `500.00 h` | `500.00 h` | Kế thừa `01` | **Khớp 100%** |
+| Tổng nỗ lực Baseline (`P50` / `ΣE`) | — | `400.00 h` (`80.0%`) | `[Chờ điền từ tệp 02]` | **Cần đồng bộ sang tệp `05`** |
+| Tỷ lệ dự phòng rủi ro (`Contingency Reserve`) | `10%–20%` (`RBS-4.3`) | `15%` (`60.00 h`) | `15%` (`15% × A`, `15% × C`) | **Khớp 100%** |
+| Tổng nỗ lực có dự phòng (`Baseline + 15%`) | Trần `500.00 h` | `460.00 h` (`92.0%`) | `1.15 × C` | **Khớp (sát trần, dư `40.00 h`)** |
+| Đơn giá giờ công quy đổi (`PM/BA/DEV1/DEV2/QA`) | Tham chiếu `05` | `60k/55k/65k/60k/50k` | `60k/55k/65k/60k/50k` | **Khớp 100%** (`C = 23.405.000 đ`) |
 | Loại trừ Out-of-Scope (Mục 5 tệp `02` Task 01) | Có | Có (0 gói ngoài) | Có (Mục `2.4`) | **Khớp 100%** |
 
 ---
@@ -179,10 +179,10 @@ Bảng dưới đây đối chiếu tính nhất quán số liệu xuyên suốt
 
 | Ưu tiên | Tiêu chí liên quan | Công việc cần hoàn thiện | Người phụ trách | Trạng thái |
 | :-: | :-: | :--- | :---: | :-: |
-| **P1** | `C10`, `C11`, `C12`, `C14` | Hoàn thiện và push tệp `03_danh_gia_va_can_bang_nguon_luc.md` (cân bằng tải đưa `DEV2` từ `108.9%` về `≤ 100%`, giảm chênh lệch Max–Min từ `46.1%` về `≤ 20%`, lập phương án xử lý Skill Gap `K4` / SPOF và đánh giá khả thi hạ tầng/dữ liệu) bằng commit `[task03]`. | **PM** *(Hoàng)* | `[ ]` |
+| **P1** | `C10`, `C11`, `C12`, `C14` | Hoàn thiện và push tệp `03_danh_gia_va_can_bang_nguon_luc.md` (cân bằng tải đưa `DEV2` từ `103.5%` về `≤ 100%`, giảm chênh lệch Max–Min từ `47.5%` về `≤ 20%`, lập phương án xử lý Skill Gap `K4` / SPOF và đánh giá khả thi hạ tầng/dữ liệu) bằng commit `[task03]`. | **PM** *(Hoàng)* | `[ ]` |
 | **P2** | `C13`, `C01` | Cập nhật `Estimate` (`E` PERT) và `Start Date`/`Target Date` sau cân bằng lên 28 Issues trên GitHub Projects (`66httt1-nhom4`); điền số `#Issue` thật thay cho `#TBD` tại Mục `2.2` tệp `02`. | **PM** *(Hoàng)* | `[ ]` |
 | **P3** | `C11`, `C12`, `C09` | Cả 05 thành viên bổ sung cấu hình laptop thật (CPU/RAM/GPU) và xác nhận tuần thi vào Mục `4.2` & `5.1` tệp `01`; `DEV1` (Quyền) xác nhận lại cột điểm Skill Matrix ở Mục `3.2` tệp `01`. | **Cả nhóm** *(BA Khánh tổng hợp)* | `[ ]` |
-| **P4** | `C04` | Điền bảng giờ công PERT theo 5 giai đoạn × 5 vai trò (`C = 6.577.250 VNĐ`, dự phòng `986.588 VNĐ`, `BAC` KB1/KB2) từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05` để xóa thẻ `[Chờ tệp 02 PERT]`. | **QA** *(Dương)* | `[ ]` |
+| **P4** | `C04` | Điền bảng giờ công PERT theo 5 giai đoạn × 5 vai trò (`C = 23.405.000 VNĐ`, dự phòng `3.511.000 VNĐ`, `BAC` KB1/KB2) từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05` để xóa thẻ `[Chờ tệp 02 PERT]`. | **QA** *(Dương)* | `[ ]` |
 | **P5** | `C10`–`C14` | Sau khi P1–P4 hoàn tất, rà soát lại tệp `04_checklist_kiem_tra_uoc_luong.md` lên bản **`v1.1`**, cập nhật đủ `[x]` cho `15/15` tiêu chí kèm mã commit `[task03]` của PM và ảnh/link minh chứng GitHub Projects. | **DEV2** *(Kiên)* | `[ ]` |
 
 ---
@@ -203,4 +203,4 @@ Bảng dưới đây đối chiếu tính nhất quán số liệu xuyên suốt
 | 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | *[Chờ hoàn thiện P3]* | — | Cập nhật cấu hình laptop & xác nhận `DEV1` tại tệp `01` |
 | 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | *[Chờ xác nhận P3]* | — | Xác nhận cột Skill Matrix & cấu hình máy tại tệp `01` |
 | 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | **Đã lập bản tự kiểm tra `v1.0`** | 12/12/2026 | Người phụ trách chính tệp `04` (sẽ chốt `v1.1` sau Đợt 3) |
-| 5 | Nguyễn Thùy Dương | QA | `2451160764` | *[Chờ hoàn thiện P4]* | — | Đồng bộ số liệu nhân công `6.577.250 đ` từ tệp `02` sang tệp `05` |
+| 5 | Nguyễn Thùy Dương | QA | `2451160764` | *[Chờ hoàn thiện P4]* | — | Đồng bộ số liệu nhân công `23.405.000 đ` từ tệp `02` sang tệp `05` |

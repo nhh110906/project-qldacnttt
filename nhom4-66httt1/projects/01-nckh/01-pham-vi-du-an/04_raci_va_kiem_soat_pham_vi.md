@@ -317,6 +317,7 @@ Mọi yêu cầu thay đổi chính thức của dự án sau khi chốt Scope B
 | :-: | :-: | :--- | :--- | :--- |
 | `v1.0` | 07/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Khởi tạo tài liệu Ma trận trách nhiệm RACI (28 gói công việc WBS theo 5 giai đoạn) và Quy trình kiểm soát thay đổi phạm vi (Change Request 06 bước, phân tầng CCB, biểu mẫu CR và Change Log). | **Dự thảo (Draft)** |
 | `v1.1` | 07/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Đối chiếu và đồng bộ với `02_tuyen_bo_pham_vi.md` (`v1.1`): thống nhất ký hiệu phân hệ `F1`–`F9`, danh mục giả định `GĐ-01`–`GĐ-07`, tham chiếu quy trình CR 04 bước tại Mục 10.2 và tình huống minh họa chế độ mô phỏng `F6`. | **Dự thảo (Draft)** – *Chờ đồng bộ mã WBS với tệp 03 và cả nhóm xác nhận* |
+| `v1.2` | 21/12/2026 | Nhóm `nhom4-66httt1` | Đồng bộ Scope Baseline đề xuất: 28 gói WBS, E=400h, stack Python/FastAPI + React + PostgreSQL, Fingerprint Simulator và quy trình CR. | **Đề xuất chốt nội bộ – chờ xác nhận GVHD** |
 
 ### 8.2. Bảng xác nhận rà soát nội bộ nhóm `nhom4-66httt1`
 

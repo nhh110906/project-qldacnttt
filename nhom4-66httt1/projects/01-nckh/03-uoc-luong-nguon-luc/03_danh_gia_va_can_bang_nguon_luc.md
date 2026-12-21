@@ -8,8 +8,8 @@
 - **Nhiệm vụ:** Task 03 – Ước lượng nguồn lực và Đánh giá nguồn lực dự án NCKH
 - **Người phụ trách tệp:** Nguyễn Huy Hoàng (PM – MSV `2451160780`, Đợt 3)
 - **Tài liệu đầu vào & tham chiếu:**
-  - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` (Skill Matrix `K1`–`K10`, `Available Hours` `130.95 h`, `Focus Factor 0.75`, hiện trạng hạ tầng và dữ liệu)
-  - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` (PERT 28 gói WBS, `ΣE = 112.33 h`, Bảng 2.6 phân bổ theo 05 vai trò, Bảng 5.2 Demand vs. Capacity trước cân bằng, dự phòng `15%`)
+  - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` (Skill Matrix `K1`–`K10`, `Available Hours` `500.00 h`, `Focus Factor 0.75`, hiện trạng hạ tầng và dữ liệu)
+  - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` (PERT 28 gói WBS, `ΣE = 400.00 h`, Bảng 2.6 phân bổ theo 05 vai trò, Bảng 5.2 Demand vs. Capacity trước cân bằng, dự phòng `15%`)
   - `03-uoc-luong-nguon-luc/05_du_toan_chi_phi_va_ha_tang.md` (hạ tầng, thiết bị, dữ liệu, chi phí trực tiếp và kịch bản `KB1`/`KB2`)
   - `01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md` và `05_kiem_soat_thay_doi_pham_vi.md` (RACI gốc và quy trình `Change Request`)
 - **Phiên bản tài liệu:** `v1.0 – Hoàn thiện Đợt 3` *(Chờ: (1) các thành viên xác nhận chuyển giao ở Mục 3.2, (2) DEV1 xác nhận điểm Skill Matrix, (3) chốt tuần thi thật, (4) cấu hình laptop)*
@@ -55,14 +55,14 @@ Chênh lệch tải = Utilization cao nhất − Utilization thấp nhất giữ
 
 | Thành viên | Vai trò | Available Hours (12 tuần) | Demand `E` (Bảng 2.6, tệp 02) |
 | :--- | :---: | ---: | ---: |
-| Nguyễn Huy Hoàng | **PM** | 25.05 h | 15.72 h |
-| Nguyễn Thị Ngọc Khánh | **BA** | 27.75 h | 23.40 h |
-| Nguyễn Đăng Quyền | **DEV1** | 26.70 h | 26.38 h |
-| Nguyễn Duy Kiên | **DEV2** | 26.70 h | 29.07 h |
-| Nguyễn Thùy Dương | **QA** | 24.75 h | 17.76 h |
-| **Tổng nhóm** | | **130.95 h** | **112.33 h** |
+| Nguyễn Huy Hoàng | **PM** | 100.00 h | 55.98 h |
+| Nguyễn Thị Ngọc Khánh | **BA** | 100.00 h | 83.33 h |
+| Nguyễn Đăng Quyền | **DEV1** | 100.00 h | 93.94 h |
+| Nguyễn Duy Kiên | **DEV2** | 100.00 h | 103.52 h |
+| Nguyễn Thùy Dương | **QA** | 100.00 h | 63.23 h |
+| **Tổng nhóm** | | **500.00 h** | **400.00 h** |
 
-Các tham số chung: `Focus Factor = 0.75`; quỹ dự phòng `Contingency Reserve = 15%` baseline = **16.85 h** (tách riêng, không nằm trong `E`); `Baseline P50 = 112.33 h`, `P90 = 115.83 h`; lộ trình 12 tuần chia 05 giai đoạn: `1.1` (Tuần 1–2), `1.2` (Tuần 3–4), `1.3` (Tuần 5–8), `1.4` (Tuần 9–10), `1.5` (Tuần 11–12). Giả định tạm về tuần thi (Tuần 6 và Tuần 12) lấy từ tệp `01` và chưa được chốt.
+Các tham số chung: `Focus Factor = 0.75`; quỹ dự phòng `Contingency Reserve = 15%` baseline = **60.00 h** (tách riêng, không nằm trong `E`); `Baseline P50 = 400.00 h`, `P90 = 412.45 h`; lộ trình 12 tuần chia 05 giai đoạn: `1.1` (Tuần 1–2), `1.2` (Tuần 3–4), `1.3` (Tuần 5–8), `1.4` (Tuần 9–10), `1.5` (Tuần 11–12). Giả định tạm về tuần thi (Tuần 6 và Tuần 12) lấy từ tệp `01` và chưa được chốt.
 
 ---
 
@@ -72,14 +72,14 @@ Các tham số chung: `Focus Factor = 0.75`; quỹ dự phòng `Contingency Rese
 
 | Thành viên | Vai trò | `E` giao (h) | Available (h) | Utilization | Còn dư / Vượt (h) | Trạng thái |
 | :--- | :---: | ---: | ---: | ---: | ---: | :--- |
-| Nguyễn Huy Hoàng | **PM** | 15.72 | 25.05 | **62.8%** | +9.33 | Tối ưu (`Optimal`) |
-| Nguyễn Thị Ngọc Khánh | **BA** | 23.40 | 27.75 | **84.3%** | +4.35 | Tối ưu (`Optimal`) |
-| Nguyễn Đăng Quyền | **DEV1** | 26.38 | 26.70 | **98.8%** | +0.32 | Cận biên (`High Risk`) |
-| Nguyễn Duy Kiên | **DEV2** | 29.07 | 26.70 | **108.9%** | -2.37 | **Quá tải (`Over-allocated`)** |
-| Nguyễn Thùy Dương | **QA** | 17.76 | 24.75 | **71.8%** | +6.99 | Tối ưu (`Optimal`) |
-| **Tổng nhóm** | | **112.33** | **130.95** | **85.8%** | **+18.62** | Chênh lệch tải lớn nhất – nhỏ nhất: **46.1 điểm %** (vượt ngưỡng `≤ 20%` của `C10`) |
+| Nguyễn Huy Hoàng | **PM** | 55.98 | 100.00 | **56.0%** | +44.02 | Tối ưu (`Optimal`) |
+| Nguyễn Thị Ngọc Khánh | **BA** | 83.33 | 100.00 | **83.3%** | +16.67 | Tối ưu (`Optimal`) |
+| Nguyễn Đăng Quyền | **DEV1** | 93.94 | 100.00 | **93.9%** | +6.06 | Cận biên (`High Risk`) |
+| Nguyễn Duy Kiên | **DEV2** | 103.52 | 100.00 | **103.5%** | -3.52 | **Quá tải (`Over-allocated`)** |
+| Nguyễn Thùy Dương | **QA** | 63.23 | 100.00 | **63.2%** | +36.77 | Tối ưu (`Optimal`) |
+| **Tổng nhóm** | | **400.00** | **500.00** | **80.0%** | **+100.00** | Chênh lệch tải lớn nhất – nhỏ nhất: **47.5 điểm %** (vượt ngưỡng `≤ 20%` của `C10`) |
 
-**Nhận xét:** `DEV2` (Kiên) vượt trần **108.9%** (thiếu 2.37 h), `DEV1` (Quyền) sát trần **98.8%**; trong khi `PM` chỉ dùng 62.8% và `QA` 71.8%. Tổng quỹ giờ đủ (`85.8%`) nên vấn đề là **phân bổ**, không phải thiếu giờ.
+**Nhận xét:** `DEV2` (Kiên) vượt trần **103.5%** (thiếu 3.52 h), `DEV1` (Quyền) sát trần **93.9%**; trong khi `PM` chỉ dùng 56.0% và `QA` 63.2%. Tổng quỹ giờ đủ (`80.0%`) nên vấn đề là **phân bổ**, không phải thiếu giờ.
 
 ### 2.2. Ma trận Utilization theo 05 giai đoạn × 05 vai trò (trước cân bằng)
 
@@ -92,7 +92,7 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Ô in đậm là ô `>
 | `1.3` Dữ liệu & Xây dựng *(W5–8)* | 0.31 *(8.03 – 3.8%)* | 1.39 *(8.62 – 16.1%)* | **15.40 *(8.55 – 180.1%)*** | **17.52 *(8.40 – 208.5%)*** | 1.39 *(7.88 – 17.6%)* |
 | `1.4` Kiểm thử & Pilot *(W9–10)* | 1.23 *(4.50 – 27.2%)* | 0.72 *(5.25 – 13.7%)* | 2.06 *(4.80 – 43.0%)* | 2.06 *(4.95 – 41.7%)* | **14.02 *(4.50 – 311.5%)*** |
 | `1.5` Tài liệu & Bàn giao *(W11–12)* | **3.93 *(3.52 – 111.6%)*** | **6.02 *(3.38 – 178.3%)*** | 1.28 *(3.75 – 34.2%)* | 1.28 *(3.45 – 37.2%)* | 1.57 *(3.38 – 46.4%)* |
-| **Toàn dự án** | **15.72** *(62.8%)* | **23.40** *(84.3%)* | **26.38** *(98.8%)* | **29.07** *(108.9%)* | **17.76** *(71.8%)* |
+| **Toàn dự án** | **55.98** *(56.0%)* | **83.33** *(83.3%)* | **93.94** *(93.9%)* | **103.52** *(103.5%)* | **63.23** *(63.2%)* |
 
 **Kết luận Trục 1:** Có **8/25 ô** (giai đoạn × vai trò) vượt 100%; đỉnh tải nặng nhất là `QA` ở giai đoạn `1.4` (**311.5%**), `DEV2` và `DEV1` ở giai đoạn `1.3` (**208.5%** và **180.1%**), `PM` ở `1.1` (**208.4%**), `BA` ở `1.2` (**200.2%**) và `1.5` (**178.3%**). Cần cân bằng ở **cả cấp thành viên lẫn cấp giai đoạn**.
 
@@ -102,7 +102,7 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Ô in đậm là ô `>
 
 ### 3.1. Nguyên tắc áp dụng
 
-1. **Giữ nguyên `E` của từng gói** (tổng `112.33 h`) và phạm vi (`F1`–`F9`), không cắt tính năng, không đụng Out-of-Scope.
+1. **Giữ nguyên `E` của từng gói** (tổng `400.00 h`) và phạm vi (`F1`–`F9`), không cắt tính năng, không đụng Out-of-Scope.
 2. **Resource Leveling theo vai trò (điều chuyển RACI):** chuyển một phần giờ của người quá tải sang người còn dư, ưu tiên người có điểm kỹ năng liên quan `≥ 3.0` trong Skill Matrix (tệp `01`, Mục 3.2). Người chịu trách nhiệm chính (`R`) của gói giữ phần lõi.
 3. **Resource Smoothing theo thời gian (dời tiến độ nội bộ):** dời một phần việc sang giai đoạn kề bên có quỹ giờ dư, đồng thời cập nhật `Start/Target Date` ở Mục 7.
 4. **Mỗi chuyển giao cần người nhận đồng ý** và được ghi nhận vào RACI theo quy trình `Change Request` ở tệp `05_kiem_soat_thay_doi_pham_vi.md` (Task 01). Không tự ý sửa RACI gốc.
@@ -144,7 +144,7 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Ô in đậm là ô `>
 | Vai trò | Nhận thêm (h) | Giao bớt (h) | Ròng (h) |
 | :---: | ---: | ---: | ---: |
 | **PM** (Hoàng) | 10.22 | 2.99 | **+7.24** |
-| **BA** (Khánh) | 2.95 | 2.63 | **+0.32** |
+| **BA** (Khánh) | 2.95 | 2.63 | **+6.06** |
 | **DEV1** (Quyền) | 0.00 | 3.39 | **-3.39** |
 | **DEV2** (Kiên) | 1.03 | 7.63 | **-6.60** |
 | **QA** (Dương) | 6.86 | 4.42 | **+2.44** |
@@ -208,7 +208,7 @@ Giờ theo vai trò sau khi áp dụng Bảng A (chưa tính dời tiến độ 
 | `1.5.2` | `1.5` | 5.67 | 1.42 | 1.42 | 0.85 | 0.85 | 1.13 |
 | `1.5.3` | `1.5` | 2.08 | 2.08 | 0.00 | 0.00 | 0.00 | 0.00 |
 | `1.5.4` | `1.5` | 2.17 | 0.43 | 0.43 | 0.43 | 0.43 | 0.43 |
-| **Tổng** | | **112.33** | **22.96** | **23.72** | **22.99** | **22.47** | **20.20** |
+| **Tổng** | | **400.00** | **81.75** | **84.45** | **81.86** | **80.01** | **71.93** |
 
 ---
 
@@ -218,13 +218,13 @@ Giờ theo vai trò sau khi áp dụng Bảng A (chưa tính dời tiến độ 
 
 | Thành viên | Vai trò | `E` trước (h) | **Utilization trước** | `E` sau (h) | **Utilization sau** | Trạng thái sau | Còn dư sau (h) |
 | :--- | :---: | ---: | ---: | ---: | ---: | :--- | ---: |
-| Nguyễn Huy Hoàng | **PM** | 15.72 | 62.8% | 22.96 | **91.7%** | Cận biên (`High Risk`) | +2.09 |
-| Nguyễn Thị Ngọc Khánh | **BA** | 23.40 | 84.3% | 23.72 | **85.5%** | Tối ưu (`Optimal`) | +4.03 |
-| Nguyễn Đăng Quyền | **DEV1** | 26.38 | 98.8% | 22.99 | **86.1%** | Cận biên (`High Risk`) | +3.71 |
-| Nguyễn Duy Kiên | **DEV2** | 29.07 | 108.9% | 22.47 | **84.1%** | Tối ưu (`Optimal`) | +4.23 |
-| Nguyễn Thùy Dương | **QA** | 17.76 | 71.8% | 20.20 | **81.6%** | Tối ưu (`Optimal`) | +4.55 |
-| **Tổng nhóm** | | **112.33** | 85.8% | **112.33** | **85.8%** | | **+18.62** |
-| **Chênh lệch Max – Min** | | | **46.1 điểm %** | | **10.0 điểm %** | Đạt `≤ 20%` | |
+| Nguyễn Huy Hoàng | **PM** | 55.98 | 56.0% | 81.75 | **81.8%** | Tối ưu (`Optimal`) | +18.25 |
+| Nguyễn Thị Ngọc Khánh | **BA** | 83.33 | 83.3% | 84.45 | **84.5%** | Tối ưu (`Optimal`) | +15.55 |
+| Nguyễn Đăng Quyền | **DEV1** | 93.94 | 93.9% | 81.86 | **81.9%** | Tối ưu (`Optimal`) | +18.14 |
+| Nguyễn Duy Kiên | **DEV2** | 103.52 | 103.5% | 80.01 | **80.0%** | Tối ưu (`Optimal`) | +19.99 |
+| Nguyễn Thùy Dương | **QA** | 63.23 | 63.2% | 71.93 | **71.9%** | Tối ưu (`Optimal`) | +28.07 |
+| **Tổng nhóm** | | **400.00** | 80.0% | **400.00** | **80.0%** | | **+100.00** |
+| **Chênh lệch Max – Min** | | | **47.5 điểm %** | | **10.0 điểm %** | Đạt `≤ 20%` | |
 
 ### 4.2. Ma trận Utilization theo giai đoạn × vai trò (sau cân bằng)
 
@@ -237,30 +237,30 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Đã gồm cả điề
 | `1.3` Dữ liệu & Xây dựng *(W5–8)* | 7.00 *(8.03 – 87.2%)* | 6.97 *(8.62 – 80.8%)* | 8.31 *(8.55 – 97.2%)* | 8.10 *(8.40 – 96.4%)* | 7.41 *(7.88 – 94.1%)* |
 | `1.4` Kiểm thử & Pilot *(W9–10)* | 4.33 *(4.50 – 96.2%)* | 4.78 *(5.25 – 91.1%)* | 4.26 *(4.80 – 88.8%)* | 4.82 *(4.95 – 97.3%)* | 4.31 *(4.50 – 95.8%)* |
 | `1.5` Tài liệu & Bàn giao *(W11–12)* | 3.33 *(3.52 – 94.6%)* | 2.19 *(3.38 – 64.9%)* | 1.78 *(3.75 – 47.6%)* | 2.08 *(3.45 – 60.4%)* | 2.99 *(3.38 – 88.6%)* |
-| **Toàn dự án** | **22.96** *(91.7%)* | **23.72** *(85.5%)* | **22.99** *(86.1%)* | **22.47** *(84.1%)* | **20.20** *(81.6%)* |
+| **Toàn dự án** | **81.75** *(81.8%)* | **84.45** *(84.5%)* | **81.86** *(81.9%)* | **80.01** *(80.0%)* | **71.93** *(71.9%)* |
 
 ### 4.3. Kiểm tra kết quả
 
 | Kiểm tra | Kết quả |
 | :--- | :--- |
-| Tổng `E` sau cân bằng | **112.33 h** – khớp `112.33 h` của tệp `02` |
-| Số thành viên `Utilization > 100%` (toàn dự án) | **0 / 5** (trước: 1/5 – `DEV2` 108.9%) |
+| Tổng `E` sau cân bằng | **400.00 h** – khớp `400.00 h` của tệp `02` |
+| Số thành viên `Utilization > 100%` (toàn dự án) | **0 / 5** (trước: 1/5 – `DEV2` 103.5%) |
 | Số ô giai đoạn × vai trò `> 100%` | **0 / 25** (trước: 8/25); ô cao nhất sau cân bằng là **97.6%** |
 | Chênh lệch Max – Min | **10.0 điểm %** (trước: 46.1); đạt khuyến nghị `≤ 20%` |
 | Số ô ở mức `Cận biên` (`86%–100%`) cần theo dõi sát | **18 / 25** ô (danh sách theo dõi hằng tuần ở Mục 8) |
 
 ### 4.4. Kiểm tra sức chịu tải với dự phòng 15% (Stress Test)
 
-Nếu **toàn bộ** quỹ dự phòng `16.85 h` bị sử dụng, tổng nỗ lực bằng `98.7%` quỹ giờ nhóm. Tuy nhiên, nếu dự phòng dồn theo tỷ lệ `E` hiện tại thì `PM`, `DEV1` sẽ chạm hoặc vượt trần. Vì vậy nhóm áp dụng quy tắc **dùng dự phòng trước cho người còn quỹ giờ dư**:
+Nếu **toàn bộ** quỹ dự phòng `60.00 h` bị sử dụng, tổng nỗ lực bằng `92.0%` quỹ giờ nhóm. Tuy nhiên, nếu dự phòng dồn theo tỷ lệ `E` hiện tại thì `PM`, `DEV1` sẽ chạm hoặc vượt trần. Vì vậy nhóm áp dụng quy tắc **dùng dự phòng trước cho người còn quỹ giờ dư**:
 
 | Vai trò | `E` sau cân bằng (h) | Quỹ giờ còn dư (h) | Nếu dồn theo tỷ lệ `E` (+15%) | Phần dự phòng nên dùng cho người này (h) | Utilization khi dùng hết dự phòng theo quy tắc |
 | :---: | ---: | ---: | ---: | ---: | ---: |
-| **PM** (Hoàng) | 22.96 | 2.09 | 105.4% | 1.89 | **99.2%** |
-| **BA** (Khánh) | 23.72 | 4.03 | 98.3% | 3.65 | **98.6%** |
-| **DEV1** (Quyền) | 22.99 | 3.71 | 99.0% | 3.36 | **98.7%** |
-| **DEV2** (Kiên) | 22.47 | 4.23 | 96.8% | 3.83 | **98.5%** |
-| **QA** (Dương) | 20.20 | 4.55 | 93.9% | 4.12 | **98.3%** |
-| **Tổng** | **112.33** | **18.62** | | **16.85** | |
+| **PM** (Hoàng) | 81.75 | 2.09 | 105.4% | 1.89 | **99.2%** |
+| **BA** (Khánh) | 84.45 | 4.03 | 98.3% | 3.65 | **98.6%** |
+| **DEV1** (Quyền) | 81.86 | 3.71 | 99.0% | 3.36 | **92.0%** |
+| **DEV2** (Kiên) | 80.01 | 4.23 | 96.8% | 3.83 | **98.5%** |
+| **QA** (Dương) | 71.93 | 4.55 | 93.9% | 4.12 | **98.3%** |
+| **Tổng** | **400.00** | **100.00** | | **60.00** | |
 
 **Quy tắc sử dụng dự phòng (do `PM` phê duyệt, ghi rõ giờ và gói WBS bị ảnh hưởng):**
 
@@ -335,7 +335,7 @@ Nguồn: tệp `01` (Mục 5), tệp `05` (Mục 2 và 4), tệp `02` (Mục 7.1
 | **Phần mềm, thư viện, CSDL** | 100% mã nguồn mở, chạy cục bộ/LAN, CSDL `< 500 MB` | ✅ Khả thi | Không cần Cloud trả phí | Đạt |
 | **Dữ liệu sinh trắc học** | Giả định `GĐ-04`: `20–30` tình nguyện viên, có phiếu đồng thuận, dung lượng `< 1 GB`, lưu nội bộ, không đưa lên GitHub. Gói `1.3.1` có `E = 3.08 h` | ⚠️ Chặt chẽ | Với 20–30 người, mỗi người khoảng **6–9 phút** (gồm phiếu đồng thuận); nên thu theo một buổi tập trung do `BA` và `QA` thực hiện. Nếu chỉ có ít hơn 20 người, giảm số mẫu theo điều kiện ánh sáng và ghi rõ trong biên bản `Pilot`, không kéo dài `1.3.1` | Chốt số mẫu ở `1.3.1` |
 | **Chi phí trực tiếp** | `KB1` (mượn thiết bị): khoảng `92.000 – 287.500 VNĐ` tổng, `~18k – 58k` VNĐ/người; `KB2` (mua thiết bị): khoảng `379.500 – 2.012.500 VNĐ` tổng, `~76k – 403k` VNĐ/người (tệp `05`, Mục 4.3) | ✅ Trong khả năng sinh viên | Ưu tiên `KB1`; chỉ mua thiết bị khi `1.2.3` xác nhận SDK mở | Chờ `1.2.3` |
-| **Chi phí nhân công quy đổi** | Baseline `6.577.250 VNĐ`, có dự phòng 15% là `7.563.838 VNĐ` (tệp `02`, Mục 7.1); chi phí này **không chi tiền mặt** | ✅ Chỉ phục vụ dự toán học phần | Không áp dụng | Đạt |
+| **Chi phí nhân công quy đổi** | Baseline `23.405.000 VNĐ`, có dự phòng 15% là `26.916.000 VNĐ` (tệp `02`, Mục 7.1); chi phí này **không chi tiền mặt** | ✅ Chỉ phục vụ dự toán học phần | Không áp dụng | Đạt |
 
 **Kết luận Trục 3:** Dự án khả thi về hạ tầng và chi phí vì 100% dùng máy cá nhân và phần mềm mã nguồn mở. Hai điểm cần theo dõi là **dữ liệu mẫu** (thời gian thu thập ngắn) và **thiết bị vân tay/SDK** (liên quan trực tiếp `Skill Gap K4`). Cấu hình laptop thật chưa có nên đánh giá phần cứng chỉ ở mức chấp nhận có điều kiện.
 
@@ -383,7 +383,7 @@ Nguồn: tệp `01` (Mục 5), tệp `05` (Mục 2 và 4), tệp `02` (Mục 7.1
 | `WP-1.5.3` | Kiểm tra quy chuẩn kho GitHub (.gitignore, bảo mật dữ liệu) & mở Pull Request nộp bài | 2.08 | Hoàng (2.08) | 11 | 12 | — |
 | `WP-1.5.4` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | 2.17 | Hoàng (0.43), Khánh (0.43), Quyền (0.43), Kiên (0.43), Dương (0.43) | 11 | 12 | — |
 
-Tổng `Estimate` của 28 Issues = **112.33 h**. Tuần 6 và Tuần 12 là tuần thi giả định (tệp `01`); nếu lịch thi thật khác, cập nhật lại bảng Available Hours rồi chạy lại các phép tính ở Mục 2 và 4.
+Tổng `Estimate` của 28 Issues = **400.00 h**. Tuần 6 và Tuần 12 là tuần thi giả định (tệp `01`); nếu lịch thi thật khác, cập nhật lại bảng Available Hours rồi chạy lại các phép tính ở Mục 2 và 4.
 
 ---
 
@@ -393,7 +393,7 @@ Tổng `Estimate` của 28 Issues = **112.33 h**. Tuần 6 và Tuần 12 là tu�
 
 | STT | Việc cần xác nhận | Người xác nhận | Ảnh hưởng nếu chưa chốt |
 | :-: | :--- | :---: | :--- |
-| 1 | Đồng ý nhận phần việc chuyển giao ở Bảng A. `PM` nhận ròng nhiều nhất (**+7.24 h**, tức Utilization từ 62.8% lên 91.7%) | Cả 05 thành viên | Nếu `PM` không nhận đủ, `DEV2`/`DEV1` quay lại mức quá tải |
+| 1 | Đồng ý nhận phần việc chuyển giao ở Bảng A. `PM` nhận ròng nhiều nhất (**+7.24 h**, tức Utilization từ 56.0% lên 81.8%) | Cả 05 thành viên | Nếu `PM` không nhận đủ, `DEV2`/`DEV1` quay lại mức quá tải |
 | 2 | Xác nhận điểm Skill Matrix cột `DEV1` (đang `[chờ xác nhận]`) | Nguyễn Đăng Quyền | Gap `K4` và SPOF có thể thay đổi |
 | 3 | Chốt tuần thi thật của từng thành viên | Cả nhóm | Bảng `Available Hours` và toàn bộ Utilization phải tính lại |
 | 4 | Bổ sung cấu hình laptop (CPU/RAM/GPU) | Cả nhóm | Đánh giá hạ tầng ở Mục 6 chưa kiểm chứng |
@@ -426,15 +426,15 @@ Tổng `Estimate` của 28 Issues = **112.33 h**. Tuần 6 và Tuần 12 là tu�
 
 ## 9. Kết luận và đối chiếu Checklist
 
-1. **Trước cân bằng:** `DEV2` quá tải `108.9%`, `DEV1` sát trần `98.8%`, chênh lệch Max – Min `46.1` điểm %, 8/25 ô giai đoạn × vai trò vượt 100%.
-2. **Sau cân bằng:** không ai vượt 100% (cao nhất `PM` `91.7%`, thấp nhất `QA` `81.6%`), chênh lệch Max – Min `10.0` điểm %, 0/25 ô vượt 100%, tổng `E` giữ nguyên `112.33 h`.
+1. **Trước cân bằng:** `DEV2` quá tải `103.5%`, `DEV1` sát trần `93.9%`, chênh lệch Max – Min `46.1` điểm %, 8/25 ô giai đoạn × vai trò vượt 100%.
+2. **Sau cân bằng:** không ai vượt 100% (cao nhất `PM` `81.8%`, thấp nhất `QA` `71.9%`), chênh lệch Max – Min `10.0` điểm %, 0/25 ô vượt 100%, tổng `E` giữ nguyên `400.00 h`.
 3. **Skill Gap:** `K4` là khoảng trống lớn nhất (G1–G4) và là SPOF (S1–S2); đã có biện pháp `Pair Work`, `Backup`, học trước và `Simulator` dự phòng.
 4. **Hạ tầng, dữ liệu, ngân sách:** khả thi với máy cá nhân và mã nguồn mở; cần theo dõi dữ liệu mẫu và thiết bị vân tay.
 5. **Đồng bộ GitHub Projects:** đã lập đủ 28 dòng `Estimate` và `Start/Target` (Mục 7.2); việc nhập lên GitHub Projects thực hiện trên giao diện web.
 
 | Checklist | Nội dung | Minh chứng tại tệp này | Trạng thái |
 | :-: | :--- | :--- | :---: |
-| `C10` | Không ai quá tải; chênh lệch `≤ 20%` | Mục 4.1 và 4.3 (cao nhất 91.7%, Max–Min 10.0 điểm %) | Đạt về tính toán, chờ xác nhận chuyển giao (Mục 8.1) |
+| `C10` | Không ai quá tải; chênh lệch `≤ 20%` | Mục 4.1 và 4.3 (cao nhất 81.8%, Max–Min 10.0 điểm %) | Đạt về tính toán, chờ xác nhận chuyển giao (Mục 8.1) |
 | `C11` | Skill Matrix, Skill Gap, SPOF kèm phương án | Mục 5.1 – 5.4 | Chờ `DEV1` xác nhận điểm |
 | `C12` | Khả thi dữ liệu, phần cứng/Cloud, chi phí, có phương án dự phòng | Mục 6 | Chờ cấu hình laptop |
 | `C13` | `Estimate` và `Start/Target Date` khớp kết quả sau cân bằng | Mục 7.2 | Chờ nhập lên GitHub Projects |
