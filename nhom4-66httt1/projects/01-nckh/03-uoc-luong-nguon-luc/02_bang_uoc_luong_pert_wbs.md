@@ -379,13 +379,11 @@ Công thức áp dụng cho từng milestone: `ΣE`, `Σσ²`, `σ = sqrt(Σσ²
 | **Tổng** | **Toàn dự án** | **28 gói** | **400.00** | **94.3973** | **9.72** | **400.00** | **412.45** | **100%** |
 
 > *Tổng % hiển thị có thể là 99.9% do làm tròn; giá trị chính xác là 100%.*
-
 **Nhận xét:**
-
 - Giai đoạn `1.3` chiếm tỷ trọng lớn nhất (**32.0%** tổng nỗ lực) – phù hợp với đặc thù xây dựng và tích hợp hệ thống.
 - Giai đoạn `1.1` và `1.2` mỗi giai đoạn khoảng **18.7–18.8%**, chủ yếu là tài liệu và thiết kế.
 - Giai đoạn `1.5` chiếm **12.5%**, nhưng chứa nhiều việc ẩn (báo cáo, slide, tổng duyệt) nên cần theo dõi sát tiến độ.
-- `P90` của từng milestone chỉ cao hơn `P50` từ **1.19–2.25 h**, cho thấy baseline khá sát; dự phòng 15% ở cấp dự án sẽ bao phủ phần vượt này.
+- `P90` của từng milestone chỉ cao hơn `P50` từ **1.19–2.25 h**, cho thấy baseline khá sát; dự phòng 15% ở cấp dự án sẽ bao phủ phần vượt này
 
 ### 3.2. Cộng dồn toàn dự án
 
