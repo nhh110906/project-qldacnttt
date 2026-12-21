@@ -10,7 +10,7 @@
   - `01_tong_quan_va_muc_tieu.md` (Bối cảnh bài toán, mục tiêu SMART `MT1`–`MT5`, mốc tiến độ dự kiến, bên liên quan và rủi ro ban đầu)
   - `nhom4-66httt1/danhsachnhom.md` (Thông tin thành viên, vai trò và cấu trúc thư mục bàn giao)
   - `README.md` (Quy chuẩn quản lý nhánh Git và nộp bài của học phần)
-- **Trạng thái tài liệu:** `v1.1 – Dự thảo (Draft)` *(Chờ nhóm rà soát, chốt các giả định và trình giảng viên hướng dẫn phê duyệt)*
+- **Trạng thái tài liệu:** `v1.2 – Scope Baseline đề xuất` *(Đã đề xuất chốt nội bộ; chờ xác nhận đầy đủ của nhóm và giảng viên hướng dẫn)*
 
 > **Nguyên tắc biên soạn:** Tài liệu này **kế thừa trực tiếp** bối cảnh, phân tích vấn đề, bảng mục tiêu SMART, lộ trình dự kiến và danh sách bên liên quan đã thống nhất tại `01_tong_quan_va_muc_tieu.md` (không lặp lại nội dung của tệp `01`), tập trung xác lập ranh giới **Product Scope vs. Project Scope**, **In Scope vs. Out of Scope**, chi tiết hóa **Deliverables**, **Ràng buộc**, **Giả định**, **Tiêu chí nghiệm thu** và **Cơ chế kiểm soát thay đổi phạm vi**. Các thông số kỹ thuật hoặc nghiệp vụ chưa được nhóm chốt chính thức được đánh dấu rõ là **Đề xuất** hoặc **Giả định**.
 
@@ -172,12 +172,12 @@ Các yếu tố dưới đây được tạm giả định để thiết lập p
 
 | Mã | Nội dung giả định | Rủi ro / Tác động nếu giả định sai | Trạng thái |
 | :-: | :--- | :--- | :---: |
-| **GĐ-01** | **Nền tảng triển khai** là Web App chạy cục bộ/LAN hoặc Desktop App trên máy trạm phục vụ trình diễn lớp học (chưa triển khai Cloud diện rộng). | Nếu yêu cầu triển khai đa phòng học qua Internet, cần bổ sung hạ tầng server và xử lý kết nối thiết bị USB từ máy khách. | **Chưa xác nhận – DEV & PM cần chốt** |
-| **GĐ-02** | **Đầu đọc vân tay vật lý** được nhóm chuẩn bị kịp trong Giai đoạn 2–3 và có SDK tương thích hệ điều hành phát triển. | Nếu không kịp có thiết bị thật, nhóm phải dùng chế độ mô phỏng khi demo và ghi rõ giới hạn này trong biên bản nghiệm thu. | **Chưa xác nhận – Cần chốt sớm** |
+| **GĐ-01** | **Nền tảng triển khai**: Web App chạy cục bộ/LAN; stack chuẩn **Python/FastAPI + React + PostgreSQL**. | Nếu yêu cầu triển khai Cloud diện rộng hoặc Desktop App thay cho Web App, scope và hạ tầng phải mở CR. | **Đề xuất chốt nội bộ** |
+| **GĐ-02** | Dùng **Fingerprint Simulator** làm phương án dự phòng; thiết bị vân tay thật chỉ dùng để đo `MT2 ≥ 95%` nếu có thiết bị tương thích. | Nếu thiếu thiết bị thật, không dùng kết quả mô phỏng để ký đạt `MT2`; demo phải ghi rõ giới hạn. | **Chốt phương án Simulator, chờ thiết bị thật** |
 | **GĐ-03** | **Sinh viên không cần tài khoản đăng nhập hệ thống**, chỉ tham gia đăng ký mẫu sinh trắc học và điểm danh tại lớp. | Nếu GVHD yêu cầu có trang tra cứu riêng cho sinh viên, phạm vi sản phẩm và khối lượng code/test sẽ tăng. | **Chưa xác nhận – Đề xuất Out of Scope** |
 | **GĐ-04** | **Dữ liệu danh mục & mẫu sinh trắc học** do nhóm tự chuẩn bị từ tập sinh viên tình nguyện, không phụ thuộc API của nhà trường. | Nếu thiếu tình nguyện viên tham gia tạo tập mẫu, kết quả kiểm chứng độ chính xác (`MT1`, `MT2`, `MT5`) sẽ kém khách quan. | **Chưa xác nhận – Nhóm cần lên kế hoạch thu thập** |
 | **GĐ-05** | **Điểm danh thực hiện 01 lượt mỗi buổi học** (Check-in đầu/giữa buổi), không yêu cầu điểm danh lại lúc ra về (Check-out). | Nếu bổ sung Check-out để kiểm soát bỏ tiết, phải mở rộng luồng nghiệp vụ và logic tổng hợp trạng thái chuyên cần. | **Chưa xác nhận – Đề xuất giữ Check-in** |
-| **GĐ-06** | **Ngôn ngữ và CSDL lựa chọn** nằm trong vùng kỹ năng sẵn có của 02 thành viên DEV (ví dụ đề xuất: Python cho nhận diện/backend + MySQL hoặc PostgreSQL). | Nếu chọn stack hoàn toàn mới, thời gian nghiên cứu công nghệ có thể làm trễ mốc xây dựng Tuần 5–8. | **Chưa xác nhận – DEV cần chốt** |
+| **GĐ-06** | **Stack kỹ thuật đã chốt:** Python/FastAPI cho backend, React cho frontend, PostgreSQL cho CSDL; OpenCV/Face Embedding cho nhận diện khuôn mặt; Git/GitHub cho quản lý mã nguồn. | Thay đổi stack sau Scope Baseline phải đánh giá tác động và mở CR nếu làm lệch E/PERT, tiến độ hoặc kỹ năng. | **Đề xuất chốt nội bộ** |
 | **GĐ-07** | **Lịch học phần thực tế** đáp ứng khung dự kiến khoảng 12 tuần và các thành viên duy trì đầy đủ tiến độ đóng góp đã cam kết. | Nếu thời gian thực tế ngắn hơn, cần cắt giảm các chức năng *Đề xuất* (Audit Log, cảnh báo, nhập CSV...) để bảo toàn lõi. | **Chưa xác nhận – Theo lịch học phần** |
 
 ---
@@ -231,9 +231,9 @@ Mọi đề xuất thêm, bớt hoặc điều chỉnh chức năng, sản phẩ
 
 | Vai trò | Họ và tên | Trạng thái | Ghi chú |
 | :--- | :--- | :---: | :--- |
-| BA (Người soạn thảo) | Nguyễn Thị Ngọc Khánh | Dự thảo (`v1.1`) | Đề nghị nhóm họp chốt Mục 8 (Giả định) |
-| PM (Nhóm trưởng) | Nguyễn Huy Hoàng | *[Chờ rà soát]* | |
-| QA (Kiểm thử) | Nguyễn Thùy Dương | *[Chờ rà soát]* | |
-| DEV (Phát triển) | Nguyễn Duy Kiên | *[Chờ rà soát]* | |
-| DEV (Phát triển) | Nguyễn Đăng Quyền | *[Chờ rà soát]* | |
-| Giảng viên hướng dẫn | Đỗ Oanh Cường | *[Chờ góp ý/duyệt]* | |
+| BA (Người soạn thảo) | Nguyễn Thị Ngọc Khánh | Dự thảo (`v1.2`) | Đã đề xuất stack và baseline giả định; chờ xác nhận nội bộ |
+| PM (Nhóm trưởng) | Nguyễn Huy Hoàng | **Đề xuất Scope Baseline** | Chốt GĐ-01/GĐ-02/GĐ-06, WBS 28 gói và E=400h |
+| QA (Kiểm thử) | Nguyễn Thùy Dương | **Đề xuất chốt** | Giữ tiêu chí `MT1 >= 90%`, `MT2 >= 95%`/giới hạn mô phỏng |
+| DEV (Phát triển) | Nguyễn Duy Kiên | **Đề xuất chốt** | Xác nhận stack backend/frontend/CSDL |
+| DEV (Phát triển) | Nguyễn Đăng Quyền | **Cần xác nhận** | Xác nhận laptop/stack phát triển thực tế |
+| Giảng viên hướng dẫn | Đỗ Oanh Cường | *[Chờ góp ý/duyệt]* | Chưa tự động coi là đã được phê duyệt |
