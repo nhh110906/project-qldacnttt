@@ -158,15 +158,15 @@ Theo yêu cầu kiểm soát ước lượng — **trước khi tính tổng, b�
 
 | # | Nhóm công việc ẩn | Gói WBS phụ trách | Mã việc ẩn (PERT) | Giờ | Cách thể hiện trong Baseline |
 | :-: | :--- | :--- | :-: | ---: | :--- |
-| 1 | Họp định kỳ và họp xử lý rủi ro | `1.1.6`, `1.2.1`, `1.4.5` | `HW-1` | 8.0 | Cộng vào `M` theo 8–10 buổi họp (0.5–1.0 h/buổi); `1.1.6` giữ nhịp họp định kỳ hàng tuần và họp rà soát rủi ro |
-| 2 | Thu thập, làm sạch và gán nhãn dữ liệu | `1.3.1`, `1.4.3` | `HW-2` | 2.5 | Cộng vào `M` của khâu thu thập: loại ảnh mờ/trùng, gán nhãn danh tính – lớp – điều kiện chụp, chuẩn hóa mẫu |
-| 3 | Tích hợp các thành phần (Integration) | `1.3.7` *(cùng `1.3.2`–`1.3.6`)* | `HW-3` | 3.0 | Cộng vào `M` của các gói phát triển và gói tích hợp: cấu hình camera/SDK, glue code, nối module |
-| 4 | Kiểm thử, sửa lỗi (bug fixing) và chỉnh sửa tài liệu | `1.4.1`–`1.4.5` | `HW-4`, `HW-5` | 5.5 | `HW-4` (3.0 h) kiểm thử & test data; `HW-5` (2.5 h) sửa lỗi & rework; phần **chỉnh sửa tài liệu** dùng chung `HW-6` |
-| 5 | Viết báo cáo NCKH | `1.5.2` *(cùng `1.1.3`, `1.2.2`, `1.5.1`)* | `HW-6` | 2.0 | Cộng vào `M` của gói tổng hợp báo cáo: hợp nhất, format, kiểm tra chéo số liệu và minh chứng |
-| 6 | Chuẩn bị slide và kịch bản bảo vệ | `1.5.2`, `1.5.4` | `HW-7` | 1.5 | Cộng vào `M` của gói báo cáo và gói demo: thiết kế slide, kịch bản bảo vệ, tổng duyệt và Q&A |
-| | **Tổng 06 nhóm** | | **`HW-1`–`HW-7`** | **22.5** | **`≈ 20.0%` Baseline `400.00 h`** |
+| 1 | Họp định kỳ và họp xử lý rủi ro | `1.1.6`, `1.2.1`, `1.4.5` | `HW-1` | 28.49 | Cộng vào `M` theo 8–10 buổi họp định kỳ và họp rà soát rủi ro |
+| 2 | Thu thập, làm sạch và gán nhãn dữ liệu | `1.3.1`, `1.4.3` | `HW-2` | 8.90 | Cộng vào `M` của khâu thu thập: loại ảnh mờ/trùng, gán nhãn danh tính – lớp – điều kiện chụp, chuẩn hóa mẫu |
+| 3 | Tích hợp các thành phần (Integration) | `1.3.7` *(cùng `1.3.2`–`1.3.6`)* | `HW-3` | 10.68 | Cộng vào `M` của các gói phát triển và gói tích hợp: cấu hình camera/SDK, glue code, nối module |
+| 4 | Kiểm thử, sửa lỗi (bug fixing) và chỉnh sửa tài liệu | `1.4.1`–`1.4.5` | `HW-4`, `HW-5` | 19.58 | `HW-4` (10.68 h) kiểm thử & test data; `HW-5` (8.90 h) sửa lỗi & rework; phần **chỉnh sửa tài liệu** dùng chung `HW-6` |
+| 5 | Viết báo cáo NCKH | `1.5.2` *(cùng `1.1.3`, `1.2.2`, `1.5.1`)* | `HW-6` | 7.12 | Cộng vào `M` của gói tổng hợp báo cáo: hợp nhất, format, kiểm tra chéo số liệu và minh chứng |
+| 6 | Chuẩn bị slide và kịch bản bảo vệ | `1.5.2`, `1.5.4` | `HW-7` | 5.34 | Cộng vào `M` của gói báo cáo và gói demo: thiết kế slide, kịch bản bảo vệ, tổng duyệt và Q&A |
+| | **Tổng 06 nhóm** | | **`HW-1`–`HW-7`** | **80.11** | **`≈ 20.0%` Baseline `400.00 h`** |
 
-**Kết luận rà soát:** WBS đã bao gồm đủ **6/6 nhóm** công việc ẩn. Toàn bộ `22.5 h` đã **nhúng trong `M`** của Baseline PERT nên **không cộng thêm** vào tổng `400.00 h` (tránh cộng trùng). Tên và mã 28 gói được **giữ nguyên** để không lệch với Ma trận RACI (`04`) và 29 Issues `#2`–`#30` trên GitHub; nội dung việc ẩn được bổ sung trực tiếp vào mô tả của các gói liên quan (`1.1.6`, `1.3.1`, `1.4.4`, `1.5.2`, `1.5.4`). Riêng `HW-8` – Git/PR & quy chuẩn (`1.0 h`, gói `1.1.1`, `1.5.3`) đã có trong PERT nhưng **nằm ngoài phạm vi 06 nhóm trên**, chỉ ghi nhận để đối chiếu và không tính vào `22.5 h`.
+**Kết luận rà soát:** WBS đã bao gồm đủ **6/6 nhóm** công việc ẩn. Toàn bộ `80.11 h` đã **nhúng trong `M`** của Baseline PERT nên **không cộng thêm** vào tổng `400.00 h` (tránh cộng trùng). Tên và mã 28 gói được **giữ nguyên** để không lệch với Ma trận RACI (`04`) và 29 Issues `#2`–`#30` trên GitHub; nội dung việc ẩn được bổ sung trực tiếp vào mô tả của các gói liên quan (`1.1.6`, `1.3.1`, `1.4.4`, `1.5.2`, `1.5.4`). Riêng `HW-8` – Git/PR & quy chuẩn (`3.56 h`, gói `1.1.1`, `1.5.3`) đã có trong PERT (`80.11 + 3.56 = 83.67 h`) nhưng **nằm ngoài phạm vi 06 nhóm trên**, chỉ ghi nhận để đối chiếu và không tính vào `80.11 h`.
 
 ---
 

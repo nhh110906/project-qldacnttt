@@ -12,7 +12,7 @@
   - `02-github-projects/02_bang_anh_xa_wbs_issues.md` – ánh xạ WBS sang GitHub Issues.
   - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` – Available Hours và lịch tuần thi.
   - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` – Effort PERT và độ lệch chuẩn.
-  - `03-uoc-luong-nguon_luc/03_danh_gia_va_can_bang_nguon_luc.md` – phân công sau cân bằng tải.
+  - `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` – phân công sau cân bằng tải.
   - `04-lich-bieu-va-duong-gang/01_quan_he_phu_thuoc_va_thoi_luong.md` – quy đổi Effort → Duration và quan hệ PDM.
   - `04-lich-bieu-va-duong-gang/02_mang_cong_viec_va_duong_gang_cpm.md` – tính CPM, đường găng và PERT–CPM.
 - **Phiên bản tài liệu:** `v1.0 – Dự thảo tự kiểm tra`
@@ -134,7 +134,7 @@
 ### Nhóm E — Gantt, Baseline và đồng bộ quản lý
 
 - [ ] **S17.** Có biểu đồ Gantt thể hiện lịch bắt đầu/kết thúc của các gói, mốc giai đoạn và quan hệ công việc sau khi tối ưu.
-  - **Trạng thái:** Chưa có tệp `03_bieu_do_gantt_va_toi_uu_tien_do.md` trong bộ tài liệu được cung cấp để kiểm tra.
+  - **Trạng thái:** Đã có bản dự thảo `03_bieu_do_gantt_va_toi_uu_tien_do.md` trong thư mục Task 04; chờ rà soát chéo ngày tháng khớp lại sau khi xử lý đường găng `256 ngày` ở `S16`.
   - **Điều kiện đóng:** Biểu đồ Gantt bao phủ đủ 28 gói WBS, thể hiện các mốc 05 giai đoạn, thời gian thực hiện và các quan hệ gối đầu; ngày tháng phải khớp với CPM sau nén.
 
 - [ ] **S18.** Lịch biểu đã được đối chiếu với năng lực và tải công việc sau cân bằng nguồn lực Task 03.
@@ -168,7 +168,7 @@
 | Số nhánh đường găng | Task 04 tệp `02`, Mục 3.2 | 02 nhánh (`CP1`, `CP2`) | Đã xác định |
 | Tổng thời lượng CPM hiện tại | Task 04 tệp `02`, Mục 4.2 | `256 ngày` | Vượt hạn 84 ngày |
 | Xác suất đúng hạn hiện tại | Task 04 tệp `02`, Mục 4.2 | Xấp xỉ `0.00%` | Chưa khả thi |
-| Gantt sau tối ưu | Tệp Task 04 `03` | Chưa có trong hồ sơ được kiểm tra | Chờ bổ sung |
+| Gantt sau tối ưu | Tệp Task 04 `03` | Đã có bản dự thảo (`v1.0`), chờ rà soát khớp CPM sau nén | Chờ chốt `S16` |
 | Schedule Baseline cuối cùng | Tệp Task 04 `03` và GitHub Project | Chưa có bằng chứng | Chờ phê duyệt/đồng bộ |
 
 ---
@@ -179,7 +179,7 @@
 | :-: | :--- | :---: | :--- | :--- |
 | 1 | Tổng thời lượng hiện tại `256 ngày`, vượt hạn `84 ngày` | **Nghiêm trọng** | Xây dựng phương án Fast Tracking / Crashing có căn cứ; tính lại CPM và xác suất hoàn thành | PM, DEV1, DEV2 |
 | 2 | Các nhánh cận găng có thể trở thành đường găng sau khi nén | Cao | Rà soát lại `1.3.4`, `1.1.5`, `1.3.3`, `1.2.3 → 1.2.4`, `1.3.6` sau mỗi phương án nén | PM, DEV, QA |
-| 3 | Chưa có Gantt cuối cùng | Cao | Hoàn thiện tệp `03_bieu_do_gantt_va_toi_uu_tien_do.md`, thể hiện lịch trước/sau tối ưu và các mốc | PM |
+| 3 | Bản Gantt cuối cùng chưa khớp CPM sau nén | Cao | Rà soát và cập nhật `03_bieu_do_gantt_va_toi_uu_tien_do.md` đồng bộ lịch trước/sau tối ưu và các mốc | PM |
 | 4 | Nguy cơ lịch sau nén vượt năng lực thành viên | Cao | Đối chiếu tải theo tuần/giai đoạn với Task 03; không để `Utilization > 100%` | PM, BA, QA |
 | 5 | Tuần thi đang dựa trên giả định | Trung bình | Xác nhận lịch thi thực tế; nếu khác Tuần 6/Tuần 12 thì cập nhật Duration và CPM | Cả nhóm |
 | 6 | GitHub Projects chưa có minh chứng đồng bộ lịch sau tối ưu | Trung bình | Cập nhật Start Date, Target Date, Estimate, Milestone và kiểm tra lại Issue | PM, người phụ trách Issue |

@@ -87,14 +87,14 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Ô in đậm là ô `>
 
 | Giai đoạn | PM | BA | DEV1 | DEV2 | QA |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `1.1` Khởi tạo & Phạm vi *(W1–2)* | **9.38 *(4.50 – 208.4%)*** | 4.78 *(5.25 – 91.0%)* | 4.32 *(4.80 – 90.0%)* | 1.90 *(4.95 – 38.4%)* | 0.79 *(4.50 – 17.6%)* |
-| `1.2` Khảo sát & Thiết kế *(W3–4)* | 0.88 *(4.50 – 19.4%)* | **10.51 *(5.25 – 200.2%)*** | 3.31 *(4.80 – 69.0%)* | **6.30 *(4.95 – 127.4%)*** | 0.00 *(4.50 – 0.0%)* |
-| `1.3` Dữ liệu & Xây dựng *(W5–8)* | 0.31 *(8.03 – 3.8%)* | 1.39 *(8.62 – 16.1%)* | **15.40 *(8.55 – 180.1%)*** | **17.52 *(8.40 – 208.5%)*** | 1.39 *(7.88 – 17.6%)* |
-| `1.4` Kiểm thử & Pilot *(W9–10)* | 1.23 *(4.50 – 27.2%)* | 0.72 *(5.25 – 13.7%)* | 2.06 *(4.80 – 43.0%)* | 2.06 *(4.95 – 41.7%)* | **14.02 *(4.50 – 311.5%)*** |
-| `1.5` Tài liệu & Bàn giao *(W11–12)* | **3.93 *(3.52 – 111.6%)*** | **6.02 *(3.38 – 178.3%)*** | 1.28 *(3.75 – 34.2%)* | 1.28 *(3.45 – 37.2%)* | 1.57 *(3.38 – 46.4%)* |
+| `1.1` Khởi tạo & Phạm vi *(W1–2)* | **33.41 *(20.00 – 167.1%)*** | 16.99 *(20.00 – 85.0%)* | 15.38 *(20.00 – 76.9%)* | 6.77 *(20.00 – 33.9%)* | 2.81 *(20.00 – 14.1%)* |
+| `1.2` Khảo sát & Thiết kế *(W3–4)* | 3.13 *(20.00 – 15.7%)* | **37.39 *(20.00 – 187.0%)*** | 11.78 *(20.00 – 58.9%)* | **22.47 *(20.00 – 112.4%)*** | 0.00 *(20.00 – 0.0%)* |
+| `1.3` Dữ liệu & Xây dựng *(W5–8)* | 1.10 *(40.00 – 2.8%)* | 4.95 *(40.00 – 12.4%)* | **54.87 *(40.00 – 137.2%)*** | **62.39 *(40.00 – 156.0%)*** | 4.95 *(40.00 – 12.4%)* |
+| `1.4` Kiểm thử & Pilot *(W9–10)* | 4.38 *(20.00 – 21.9%)* | 2.56 *(20.00 – 12.8%)* | 7.37 *(20.00 – 36.9%)* | 7.37 *(20.00 – 36.9%)* | **49.97 *(20.00 – 249.9%)*** |
+| `1.5` Tài liệu & Bàn giao *(W11–12)* | 14.00 *(20.00 – 70.0%)* | **21.44 *(20.00 – 107.2%)*** | 4.56 *(20.00 – 22.8%)* | 4.56 *(20.00 – 22.8%)* | 5.55 *(20.00 – 27.8%)* |
 | **Toàn dự án** | **55.98** *(56.0%)* | **83.33** *(83.3%)* | **93.94** *(93.9%)* | **103.52** *(103.5%)* | **63.23** *(63.2%)* |
 
-**Kết luận Trục 1:** Có **8/25 ô** (giai đoạn × vai trò) vượt 100%; đỉnh tải nặng nhất là `QA` ở giai đoạn `1.4` (**311.5%**), `DEV2` và `DEV1` ở giai đoạn `1.3` (**208.5%** và **180.1%**), `PM` ở `1.1` (**208.4%**), `BA` ở `1.2` (**200.2%**) và `1.5` (**178.3%**). Cần cân bằng ở **cả cấp thành viên lẫn cấp giai đoạn**.
+**Kết luận Trục 1:** Có **7/25 ô** (giai đoạn × vai trò) vượt 100%; đỉnh tải nặng nhất là `QA` ở giai đoạn `1.4` (**249.9%**), `BA` ở giai đoạn `1.2` (**187.0%**) và `1.5` (**107.2%**), `PM` ở `1.1` (**167.1%**), `DEV2` và `DEV1` ở giai đoạn `1.3` (**156.0%** và **137.2%**). Cần cân bằng ở **cả cấp thành viên lẫn cấp giai đoạn**.
 
 ---
 
@@ -112,65 +112,65 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Ô in đậm là ô `>
 
 | Mã | Gói WBS | Từ → Đến | Tỷ lệ `E` | Giờ chuyển (h) | Phần việc chuyển và căn cứ kỹ năng |
 | :-: | :-: | :---: | :---: | ---: | :--- |
-| **A01** | `1.1.1` | PM → DEV2 | 30% | 0.78 | Hỗ trợ cấu hình kho Fork, quy ước Git cho nhóm (`K1` DEV2 = 3.0) |
-| **A02** | `1.1.1` | PM → QA | 20% | 0.52 | Kiểm tra quyền Collaborator, quy ước commit (`K1` QA = 3.5) |
-| **A03** | `1.1.2` | PM → QA | 25% | 0.77 | Rà soát bối cảnh, mục tiêu SMART (`K10` QA = 4.0, `K2` = 3.5) |
-| **A04** | `1.1.6` | PM → QA | 30% | 0.93 | Lập Sổ đăng ký rủi ro (`K1` QA = 3.5) |
-| **A05** | `1.2.1` | BA → QA | 25% | 0.79 | Tham gia khảo sát, ghi nhận quy trình điểm danh (`K2` QA = 3.5) |
-| **A06** | `1.2.2` | BA → QA | 20% | 1.22 | Viết Use Case chi tiết và tiêu chí chấp nhận làm nền cho Test Cases (`K2` QA = 3.5) |
-| **A07** | `1.2.5` | DEV2 → PM | 20% | 0.63 | Rà soát ERD và từ điển dữ liệu (`K5` PM = 3.5) |
-| **A08** | `1.2.5` | DEV2 → QA | 15% | 0.47 | Kiểm tra chuẩn hóa lược đồ, dữ liệu mẫu (`K5` QA = 3.5) |
-| **A09** | `1.2.6` | DEV2 → PM | 15% | 0.40 | Dựng một số Wireframe (`K7` PM = 3.0) |
-| **A10** | `1.3.2` | DEV2 → PM | 45% | 1.16 | Thiết lập môi trường, tạo dữ liệu danh mục mẫu (Seed Data) (`K5` = 3.5, `K6` = 3.5 của PM) |
-| **A11** | `1.3.3` | DEV1 → QA | 15% | 1.07 | Xây tập dữ liệu đánh giá và script đo độ chính xác (`K3` QA = 4.0, cao nhất nhóm) |
-| **A12** | `1.3.3` | DEV1 → BA | 10% | 0.72 | Chuẩn hóa và gán nhãn ảnh mẫu (`K8` BA = 3.0) |
-| **A13** | `1.3.4` | DEV1 → PM | 20% | 1.13 | Đọc tài liệu SDK, đồng hành viết Simulator (`K4` PM = 3.0, cao nhất nhóm; DEV1 chỉ 2.0) |
-| **A14** | `1.3.5` | DEV2 → PM | 35% | 2.51 | API báo cáo, xuất file và rà soát code (`K6` PM = 3.5) |
-| **A15** | `1.3.6` | DEV2 → PM | 25% | 1.42 | Dựng một số màn hình báo cáo (`K7` PM = 3.0) |
-| **A16** | `1.3.6` | DEV2 → BA | 10% | 0.57 | Đối chiếu Wireframe và nội dung hiển thị, **không lập trình** (`K2` BA = 4.0; `K7` BA chỉ 2.5) |
-| **A17** | `1.3.7` | DEV1 → QA | 10% | 0.47 | Chạy smoke test tích hợp (`K9` QA = 3.0) |
-| **A18** | `1.3.7` | DEV2 → PM | 10% | 0.47 | Lập checklist Code Review (`K6` PM = 3.5) |
-| **A19** | `1.4.2` | QA → BA | 25% | 1.04 | Kiểm thử luồng nghiệp vụ theo Use Case (`K2` BA = 4.0, `K9` = 3.0) |
-| **A20** | `1.4.2` | QA → PM | 10% | 0.42 | Thực thi một phần Test Cases (`K9` PM = 3.0) |
-| **A21** | `1.4.3` | QA → BA | 15% | 0.63 | Ghi nhận và nhập số liệu thử nghiệm (`K9` BA = 3.0) |
-| **A22** | `1.4.3` | QA → PM | 25% | 1.04 | Tổng hợp số liệu độ chính xác (`K9` PM = 3.0, `K1` = 4.0) |
-| **A23** | `1.4.4` | QA → PM | 10% | 0.51 | Phân loại lỗi và theo dõi tiến độ sửa (`K9` PM = 3.0) |
-| **A24** | `1.4.4` | QA → DEV2 | 5% | 0.25 | Hỗ trợ sửa lỗi hồi quy (DEV2 là `R` của Backend/UI, `K6` = 4.0) |
-| **A25** | `1.4.5` | QA → PM | 15% | 0.54 | Điều phối và ghi biên bản Pilot (`K1` PM = 4.0) |
-| **A26** | `1.5.1` | BA → QA | 15% | 0.63 | Chụp ảnh minh họa, kiểm tra HDSD từng bước (`K2` QA = 3.5) |
+| **A01** | `1.1.1` | PM → DEV2 | 30% | 2.78 | Hỗ trợ cấu hình kho Fork, quy ước Git cho nhóm (`K1` DEV2 = 3.0) |
+| **A02** | `1.1.1` | PM → QA | 20% | 1.85 | Kiểm tra quyền Collaborator, quy ước commit (`K1` QA = 3.5) |
+| **A03** | `1.1.2` | PM → QA | 25% | 2.74 | Rà soát bối cảnh, mục tiêu SMART (`K10` QA = 4.0, `K2` = 3.5) |
+| **A04** | `1.1.6` | PM → QA | 30% | 3.31 | Lập Sổ đăng ký rủi ro (`K1` QA = 3.5) |
+| **A05** | `1.2.1` | BA → QA | 25% | 2.81 | Tham gia khảo sát, ghi nhận quy trình điểm danh (`K2` QA = 3.5) |
+| **A06** | `1.2.2` | BA → QA | 20% | 4.34 | Viết Use Case chi tiết và tiêu chí chấp nhận làm nền cho Test Cases (`K2` QA = 3.5) |
+| **A07** | `1.2.5` | DEV2 → PM | 20% | 2.24 | Rà soát ERD và từ điển dữ liệu (`K5` PM = 3.5) |
+| **A08** | `1.2.5` | DEV2 → QA | 15% | 1.67 | Kiểm tra chuẩn hóa lược đồ, dữ liệu mẫu (`K5` QA = 3.5) |
+| **A09** | `1.2.6` | DEV2 → PM | 15% | 1.42 | Dựng một số Wireframe (`K7` PM = 3.0) |
+| **A10** | `1.3.2` | DEV2 → PM | 45% | 4.13 | Thiết lập môi trường, tạo dữ liệu danh mục mẫu (Seed Data) (`K5` = 3.5, `K6` = 3.5 của PM) |
+| **A11** | `1.3.3` | DEV1 → QA | 15% | 3.81 | Xây tập dữ liệu đánh giá và script đo độ chính xác (`K3` QA = 4.0, cao nhất nhóm) |
+| **A12** | `1.3.3` | DEV1 → BA | 10% | 2.56 | Chuẩn hóa và gán nhãn ảnh mẫu (`K8` BA = 3.0) |
+| **A13** | `1.3.4` | DEV1 → PM | 20% | 4.02 | Đọc tài liệu SDK, đồng hành viết Simulator (`K4` PM = 3.0, cao nhất nhóm; DEV1 chỉ 2.0) |
+| **A14** | `1.3.5` | DEV2 → PM | 35% | 8.94 | API báo cáo, xuất file và rà soát code (`K6` PM = 3.5) |
+| **A15** | `1.3.6` | DEV2 → PM | 25% | 5.06 | Dựng một số màn hình báo cáo (`K7` PM = 3.0) |
+| **A16** | `1.3.6` | DEV2 → BA | 10% | 2.03 | Đối chiếu Wireframe và nội dung hiển thị, **không lập trình** (`K2` BA = 4.0; `K7` BA chỉ 2.5) |
+| **A17** | `1.3.7` | DEV1 → QA | 10% | 1.67 | Chạy smoke test tích hợp (`K9` QA = 3.0) |
+| **A18** | `1.3.7` | DEV2 → PM | 10% | 1.67 | Lập checklist Code Review (`K6` PM = 3.5) |
+| **A19** | `1.4.2` | QA → BA | 25% | 3.70 | Kiểm thử luồng nghiệp vụ theo Use Case (`K2` BA = 4.0, `K9` = 3.0) |
+| **A20** | `1.4.2` | QA → PM | 10% | 1.50 | Thực thi một phần Test Cases (`K9` PM = 3.0) |
+| **A21** | `1.4.3` | QA → BA | 15% | 2.24 | Ghi nhận và nhập số liệu thử nghiệm (`K9` BA = 3.0) |
+| **A22** | `1.4.3` | QA → PM | 25% | 3.70 | Tổng hợp số liệu độ chính xác (`K9` PM = 3.0, `K1` = 4.0) |
+| **A23** | `1.4.4` | QA → PM | 10% | 1.82 | Phân loại lỗi và theo dõi tiến độ sửa (`K9` PM = 3.0) |
+| **A24** | `1.4.4` | QA → DEV2 | 5% | 0.89 | Hỗ trợ sửa lỗi hồi quy (DEV2 là `R` của Backend/UI, `K6` = 4.0) |
+| **A25** | `1.4.5` | QA → PM | 15% | 1.92 | Điều phối và ghi biên bản Pilot (`K1` PM = 4.0) |
+| **A26** | `1.5.1` | BA → QA | 15% | 2.24 | Chụp ảnh minh họa, kiểm tra HDSD từng bước (`K2` QA = 3.5) |
 
 **Tổng hợp chuyển giao theo vai trò (đã cộng tất cả dòng A01–A26):**
 
 | Vai trò | Nhận thêm (h) | Giao bớt (h) | Ròng (h) |
 | :---: | ---: | ---: | ---: |
-| **PM** (Hoàng) | 10.22 | 2.99 | **+7.24** |
-| **BA** (Khánh) | 2.95 | 2.63 | **+6.06** |
-| **DEV1** (Quyền) | 0.00 | 3.39 | **-3.39** |
-| **DEV2** (Kiên) | 1.03 | 7.63 | **-6.60** |
-| **QA** (Dương) | 6.86 | 4.42 | **+2.44** |
+| **PM** (Hoàng) | 36.43 | 10.68 | **+25.74** |
+| **BA** (Khánh) | 10.54 | 9.40 | **+1.14** |
+| **DEV1** (Quyền) | 0.00 | 12.07 | **−12.07** |
+| **DEV2** (Kiên) | 3.67 | 27.17 | **−23.50** |
+| **QA** (Dương) | 24.46 | 15.77 | **+8.69** |
 
 ### 3.3. Bảng B – Dời tiến độ nội bộ giữa các giai đoạn (`Resource Smoothing`)
 
 | Mã | Gói WBS | Vai trò | Từ GĐ → Đến GĐ | Giờ dời (h) | Thời điểm thực hiện phần được dời | Lý do |
 | :-: | :-: | :---: | :---: | ---: | :--- | :--- |
-| **B01** | `1.1.2` | PM | `1.1` → `1.2` | 1.20 | Tuần 3 | Hoàn thiện phần còn lại của Tổng quan sau khi tài liệu phạm vi ổn định; `PM` ở GĐ `1.2` còn dư |
-| **B02** | `1.1.6` | PM | `1.1` → `1.2` | 0.80 | Tuần 3 | Chốt Gantt và Sổ rủi ro sau cuộc họp đầu GĐ `1.2`; `PM` ở GĐ `1.1` đang quá tải |
-| **B03** | `1.2.2` | BA | `1.2` → `1.3` | 3.00 | Tuần 5 | Hoàn thiện Use Case chi tiết khi `BA` còn dư ở GĐ `1.3`; SRS bản đầu vẫn chốt ở Tuần 4 |
-| **B04** | `1.2.6` | BA | `1.2` → `1.3` | 0.50 | Tuần 5 | Hoàn thiện Wireframe các màn hình phụ khi `BA` còn dư |
-| **B05** | `1.3.4` | DEV1 | `1.3` → `1.2` | 1.00 | Tuần 4 | Nghiên cứu SDK vân tay sớm, ngay sau khi chốt công nghệ ở `1.2.3` (xử lý `Skill Gap K4`) |
-| **B06** | `1.3.3` | DEV1 | `1.3` → `1.4` | 1.20 | Tuần 9 | Tinh chỉnh ngưỡng so khớp, hoàn thiện sau khi tính năng đã chạy |
-| **B07** | `1.3.7` | DEV1 | `1.3` → `1.4` | 1.50 | Tuần 9 | Code Review và tối ưu sau khi tích hợp xong ở Tuần 8 |
-| **B08** | `1.3.5` | DEV2 | `1.3` → `1.4` | 1.50 | Tuần 9 | Hoàn thiện, tối ưu Backend/API sau khi đóng tính năng |
-| **B09** | `1.3.6` | DEV2 | `1.3` → `1.4` | 1.80 | Tuần 9 | Hoàn thiện giao diện sau khi đóng tính năng |
-| **B10** | `1.4.1` | QA | `1.4` → `1.3` | 3.08 | Tuần 7–8 | Viết Test Plan và Test Cases song song giai đoạn xây dựng, khi `QA` còn dư |
-| **B11** | `1.4.2` | QA | `1.4` → `1.3` | 1.40 | Tuần 8 | Kiểm thử tăng dần các phân hệ Backend đã hoàn thành |
-| **B12** | `1.4.3` | QA | `1.4` → `1.5` | 0.80 | Tuần 11 | Tổng hợp số liệu độ chính xác sau khi chạy đo xong ở Tuần 9–10 |
-| **B13** | `1.4.4` | DEV1 | `1.4` → `1.5` | 0.50 | Tuần 11 | Sửa lỗi tồn đọng trước khi chốt bản demo; `DEV1` ở GĐ `1.5` còn dư |
-| **B14** | `1.4.4` | DEV2 | `1.4` → `1.5` | 0.80 | Tuần 11 | Sửa lỗi tồn đọng trước khi chốt bản demo; `DEV2` ở GĐ `1.5` còn dư |
-| **B15** | `1.5.1` | BA | `1.5` → `1.4` | 1.70 | Tuần 9–10 | Soạn khung và chương đầu HDSD song song kiểm thử; `BA` ở GĐ `1.4` còn dư |
-| **B16** | `1.5.1` | BA | `1.5` → `1.3` | 0.80 | Tuần 8 | Soạn mục lục và chương giới thiệu HDSD khi `BA` còn dư ở GĐ `1.3` |
-| **B17** | `1.5.2` | BA | `1.5` → `1.4` | 0.70 | Tuần 9–10 | Soạn khung Báo cáo tổng kết và Slide song song kiểm thử |
-| **B18** | `1.5.2` | PM | `1.5` → `1.4` | 0.60 | Tuần 9–10 | Soạn khung Báo cáo tổng kết và Slide song song kiểm thử |
+| **B01** | `1.1.2` | PM | `1.1` → `1.2` | 4.27 | Tuần 3 | Hoàn thiện phần còn lại của Tổng quan sau khi tài liệu phạm vi ổn định; `PM` ở GĐ `1.2` còn dư |
+| **B02** | `1.1.6` | PM | `1.1` → `1.2` | 2.85 | Tuần 3 | Chốt Gantt và Sổ rủi ro sau cuộc họp đầu GĐ `1.2`; `PM` ở GĐ `1.1` đang quá tải |
+| **B03** | `1.2.2` | BA | `1.2` → `1.3` | 10.68 | Tuần 5 | Hoàn thiện Use Case chi tiết khi `BA` còn dư ở GĐ `1.3`; SRS bản đầu vẫn chốt ở Tuần 4 |
+| **B04** | `1.2.6` | BA | `1.2` → `1.3` | 1.78 | Tuần 5 | Hoàn thiện Wireframe các màn hình phụ khi `BA` còn dư |
+| **B05** | `1.3.4` | DEV1 | `1.3` → `1.2` | 3.56 | Tuần 4 | Nghiên cứu SDK vân tay sớm, ngay sau khi chốt công nghệ ở `1.2.3` (xử lý `Skill Gap K4`) |
+| **B06** | `1.3.3` | DEV1 | `1.3` → `1.4` | 4.27 | Tuần 9 | Tinh chỉnh ngưỡng so khớp, hoàn thiện sau khi tính năng đã chạy |
+| **B07** | `1.3.7` | DEV1 | `1.3` → `1.4` | 5.34 | Tuần 9 | Code Review và tối ưu sau khi tích hợp xong ở Tuần 8 |
+| **B08** | `1.3.5` | DEV2 | `1.3` → `1.4` | 5.34 | Tuần 9 | Hoàn thiện, tối ưu Backend/API sau khi đóng tính năng |
+| **B09** | `1.3.6` | DEV2 | `1.3` → `1.4` | 6.41 | Tuần 9 | Hoàn thiện giao diện sau khi đóng tính năng |
+| **B10** | `1.4.1` | QA | `1.4` → `1.3` | 10.97 | Tuần 7–8 | Viết Test Plan và Test Cases song song giai đoạn xây dựng, khi `QA` còn dư |
+| **B11** | `1.4.2` | QA | `1.4` → `1.3` | 4.99 | Tuần 8 | Kiểm thử tăng dần các phân hệ Backend đã hoàn thành |
+| **B12** | `1.4.3` | QA | `1.4` → `1.5` | 2.85 | Tuần 11 | Tổng hợp số liệu độ chính xác sau khi chạy đo xong ở Tuần 9–10 |
+| **B13** | `1.4.4` | DEV1 | `1.4` → `1.5` | 1.78 | Tuần 11 | Sửa lỗi tồn đọng trước khi chốt bản demo; `DEV1` ở GĐ `1.5` còn dư |
+| **B14** | `1.4.4` | DEV2 | `1.4` → `1.5` | 2.85 | Tuần 11 | Sửa lỗi tồn đọng trước khi chốt bản demo; `DEV2` ở GĐ `1.5` còn dư |
+| **B15** | `1.5.1` | BA | `1.5` → `1.4` | 6.05 | Tuần 9–10 | Soạn khung và chương đầu HDSD song song kiểm thử; `BA` ở GĐ `1.4` còn dư |
+| **B16** | `1.5.1` | BA | `1.5` → `1.3` | 2.85 | Tuần 8 | Soạn mục lục và chương giới thiệu HDSD khi `BA` còn dư ở GĐ `1.3` |
+| **B17** | `1.5.2` | BA | `1.5` → `1.4` | 2.49 | Tuần 9–10 | Soạn khung Báo cáo tổng kết và Slide song song kiểm thử |
+| **B18** | `1.5.2` | PM | `1.5` → `1.4` | 2.14 | Tuần 9–10 | Soạn khung Báo cáo tổng kết và Slide song song kiểm thử |
 
 **Điều chỉnh so với khuyến nghị ở tệp 02 (Mục 5.4):** tệp `02` đề xuất giữ `Code Freeze` cuối Tuần 8. Với quỹ giờ chỉ `~3 h/tuần/người`, nhóm chuyển thành **`Feature Freeze` cuối Tuần 8** (không nhận thêm tính năng mới, mọi tính năng `F1`–`F9` đã chạy được) và **`Code Freeze` cuối Tuần 9** (Tuần 9 chỉ dành cho hoàn thiện, tối ưu và sửa lỗi theo các dòng B05–B08). Không phát sinh tính năng nào ngoài phạm vi.
 
@@ -180,34 +180,34 @@ Giờ theo vai trò sau khi áp dụng Bảng A (chưa tính dời tiến độ 
 
 | Mã WBS | Giai đoạn | `E` (h) | PM | BA | DEV1 | DEV2 | QA |
 | :-: | :-: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `1.1.1` | `1.1` | 2.58 | 1.29 | 0.00 | 0.00 | 0.78 | 0.52 |
-| `1.1.2` | `1.1` | 3.08 | 2.31 | 0.00 | 0.00 | 0.00 | 0.77 |
-| `1.1.3` | `1.1` | 4.17 | 0.63 | 3.54 | 0.00 | 0.00 | 0.00 |
-| `1.1.4` | `1.1` | 5.08 | 0.76 | 0.00 | 4.32 | 0.00 | 0.00 |
-| `1.1.5` | `1.1` | 3.17 | 0.47 | 0.00 | 0.00 | 1.90 | 0.79 |
-| `1.1.6` | `1.1` | 3.08 | 0.93 | 1.23 | 0.00 | 0.00 | 0.93 |
-| `1.2.1` | `1.2` | 3.17 | 0.47 | 1.90 | 0.00 | 0.00 | 0.79 |
-| `1.2.2` | `1.2` | 6.08 | 0.00 | 4.87 | 0.00 | 0.00 | 1.22 |
-| `1.2.3` | `1.2` | 2.67 | 0.40 | 0.00 | 1.20 | 1.07 | 0.00 |
-| `1.2.4` | `1.2` | 3.25 | 0.00 | 0.00 | 2.11 | 1.14 | 0.00 |
-| `1.2.5` | `1.2` | 3.17 | 0.63 | 0.00 | 0.00 | 2.06 | 0.47 |
-| `1.2.6` | `1.2` | 2.67 | 0.40 | 1.73 | 0.00 | 0.53 | 0.00 |
-| `1.3.1` | `1.3` | 3.08 | 0.31 | 1.39 | 0.00 | 0.00 | 1.39 |
-| `1.3.2` | `1.3` | 2.58 | 1.16 | 0.00 | 0.00 | 1.42 | 0.00 |
-| `1.3.3` | `1.3` | 7.17 | 0.00 | 0.72 | 5.38 | 0.00 | 1.07 |
-| `1.3.4` | `1.3` | 5.67 | 1.13 | 0.00 | 4.53 | 0.00 | 0.00 |
-| `1.3.5` | `1.3` | 7.17 | 2.51 | 0.00 | 0.00 | 4.66 | 0.00 |
-| `1.3.6` | `1.3` | 5.67 | 1.42 | 0.57 | 0.00 | 3.68 | 0.00 |
-| `1.3.7` | `1.3` | 4.67 | 0.47 | 0.00 | 2.10 | 1.63 | 0.47 |
-| `1.4.1` | `1.4` | 3.08 | 0.00 | 0.00 | 0.00 | 0.00 | 3.08 |
-| `1.4.2` | `1.4` | 4.17 | 0.42 | 1.04 | 0.00 | 0.00 | 2.71 |
-| `1.4.3` | `1.4` | 4.17 | 1.04 | 0.63 | 0.00 | 0.00 | 2.50 |
-| `1.4.4` | `1.4` | 5.08 | 1.02 | 0.00 | 1.52 | 1.78 | 0.76 |
-| `1.4.5` | `1.4` | 3.58 | 1.25 | 0.72 | 0.54 | 0.54 | 0.54 |
-| `1.5.1` | `1.5` | 4.17 | 0.00 | 3.54 | 0.00 | 0.00 | 0.63 |
-| `1.5.2` | `1.5` | 5.67 | 1.42 | 1.42 | 0.85 | 0.85 | 1.13 |
-| `1.5.3` | `1.5` | 2.08 | 2.08 | 0.00 | 0.00 | 0.00 | 0.00 |
-| `1.5.4` | `1.5` | 2.17 | 0.43 | 0.43 | 0.43 | 0.43 | 0.43 |
+| `1.1.1` | `1.1` | 9.19 | 4.59 | 0.00 | 0.00 | 2.78 | 1.85 |
+| `1.1.2` | `1.1` | 10.97 | 8.23 | 0.00 | 0.00 | 0.00 | 2.74 |
+| `1.1.3` | `1.1` | 14.85 | 2.24 | 12.61 | 0.00 | 0.00 | 0.00 |
+| `1.1.4` | `1.1` | 18.09 | 2.71 | 0.00 | 15.38 | 0.00 | 0.00 |
+| `1.1.5` | `1.1` | 11.29 | 1.67 | 0.00 | 0.00 | 6.77 | 2.81 |
+| `1.1.6` | `1.1` | 10.97 | 3.31 | 4.38 | 0.00 | 0.00 | 3.31 |
+| `1.2.1` | `1.2` | 11.29 | 1.67 | 6.77 | 0.00 | 0.00 | 2.81 |
+| `1.2.2` | `1.2` | 21.65 | 0.00 | 17.34 | 0.00 | 0.00 | 4.34 |
+| `1.2.3` | `1.2` | 9.51 | 1.42 | 0.00 | 4.27 | 3.81 | 0.00 |
+| `1.2.4` | `1.2` | 11.57 | 0.00 | 0.00 | 7.51 | 4.06 | 0.00 |
+| `1.2.5` | `1.2` | 11.29 | 2.24 | 0.00 | 0.00 | 7.34 | 1.67 |
+| `1.2.6` | `1.2` | 9.51 | 1.42 | 6.16 | 0.00 | 1.89 | 0.00 |
+| `1.3.1` | `1.3` | 10.97 | 1.10 | 4.95 | 0.00 | 0.00 | 4.95 |
+| `1.3.2` | `1.3` | 9.19 | 4.13 | 0.00 | 0.00 | 5.06 | 0.00 |
+| `1.3.3` | `1.3` | 25.53 | 0.00 | 2.56 | 19.16 | 0.00 | 3.81 |
+| `1.3.4` | `1.3` | 20.19 | 4.02 | 0.00 | 16.13 | 0.00 | 0.00 |
+| `1.3.5` | `1.3` | 25.53 | 8.94 | 0.00 | 0.00 | 16.59 | 0.00 |
+| `1.3.6` | `1.3` | 20.19 | 5.06 | 2.03 | 0.00 | 13.10 | 0.00 |
+| `1.3.7` | `1.3` | 16.63 | 1.67 | 0.00 | 7.48 | 5.80 | 1.67 |
+| `1.4.1` | `1.4` | 10.97 | 0.00 | 0.00 | 0.00 | 0.00 | 10.97 |
+| `1.4.2` | `1.4` | 14.85 | 1.50 | 3.70 | 0.00 | 0.00 | 9.65 |
+| `1.4.3` | `1.4` | 14.85 | 3.70 | 2.24 | 0.00 | 0.00 | 8.90 |
+| `1.4.4` | `1.4` | 18.09 | 3.63 | 0.00 | 5.41 | 6.34 | 2.71 |
+| `1.4.5` | `1.4` | 12.75 | 4.45 | 2.56 | 1.92 | 1.92 | 1.92 |
+| `1.5.1` | `1.5` | 14.85 | 0.00 | 12.61 | 0.00 | 0.00 | 2.24 |
+| `1.5.2` | `1.5` | 20.19 | 5.06 | 5.06 | 3.03 | 3.03 | 4.02 |
+| `1.5.3` | `1.5` | 7.41 | 7.41 | 0.00 | 0.00 | 0.00 | 0.00 |
+| `1.5.4` | `1.5` | 7.73 | 1.53 | 1.53 | 1.53 | 1.53 | 1.53 |
 | **Tổng** | | **400.00** | **81.75** | **84.45** | **81.86** | **80.01** | **71.93** |
 
 ---
@@ -232,11 +232,11 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Đã gồm cả điề
 
 | Giai đoạn | PM | BA | DEV1 | DEV2 | QA |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `1.1` Khởi tạo & Phạm vi *(W1–2)* | 4.39 *(4.50 – 97.6%)* | 4.78 *(5.25 – 91.0%)* | 4.32 *(4.80 – 90.0%)* | 2.67 *(4.95 – 54.0%)* | 3.00 *(4.50 – 66.8%)* |
-| `1.2` Khảo sát & Thiết kế *(W3–4)* | 3.91 *(4.50 – 86.9%)* | 5.00 *(5.25 – 95.2%)* | 4.31 *(4.80 – 89.8%)* | 4.80 *(4.95 – 96.9%)* | 2.48 *(4.50 – 55.2%)* |
-| `1.3` Dữ liệu & Xây dựng *(W5–8)* | 7.00 *(8.03 – 87.2%)* | 6.97 *(8.62 – 80.8%)* | 8.31 *(8.55 – 97.2%)* | 8.10 *(8.40 – 96.4%)* | 7.41 *(7.88 – 94.1%)* |
-| `1.4` Kiểm thử & Pilot *(W9–10)* | 4.33 *(4.50 – 96.2%)* | 4.78 *(5.25 – 91.1%)* | 4.26 *(4.80 – 88.8%)* | 4.82 *(4.95 – 97.3%)* | 4.31 *(4.50 – 95.8%)* |
-| `1.5` Tài liệu & Bàn giao *(W11–12)* | 3.33 *(3.52 – 94.6%)* | 2.19 *(3.38 – 64.9%)* | 1.78 *(3.75 – 47.6%)* | 2.08 *(3.45 – 60.4%)* | 2.99 *(3.38 – 88.6%)* |
+| `1.1` Khởi tạo & Phạm vi *(W1–2)* | 15.63 *(20.00 – 78.2%)* | 17.02 *(20.00 – 85.1%)* | 15.38 *(20.00 – 76.9%)* | 9.51 *(20.00 – 47.5%)* | 10.68 *(20.00 – 53.4%)* |
+| `1.2` Khảo sát & Thiết kế *(W3–4)* | 13.92 *(20.00 – 69.6%)* | 17.80 *(20.00 – 89.0%)* | 15.35 *(20.00 – 76.7%)* | 17.09 *(20.00 – 85.5%)* | 8.83 *(20.00 – 44.2%)* |
+| `1.3` Dữ liệu & Xây dựng *(W5–8)* | 24.93 *(40.00 – 62.3%)* | 24.82 *(40.00 – 62.0%)* | 29.59 *(40.00 – 74.0%)* | 28.84 *(40.00 – 72.1%)* | 26.39 *(40.00 – 66.0%)* |
+| `1.4` Kiểm thử & Pilot *(W9–10)* | 15.42 *(20.00 – 77.1%)* | 17.02 *(20.00 – 85.1%)* | 15.17 *(20.00 – 75.8%)* | 17.16 *(20.00 – 85.8%)* | 15.35 *(20.00 – 76.7%)* |
+| `1.5` Tài liệu & Bàn giao *(W11–12)* | 11.86 *(20.00 – 59.3%)* | 7.80 *(20.00 – 39.0%)* | 6.34 *(20.00 – 31.7%)* | 7.41 *(20.00 – 37.0%)* | 10.65 *(20.00 – 53.2%)* |
 | **Toàn dự án** | **81.75** *(81.8%)* | **84.45** *(84.5%)* | **81.86** *(81.9%)* | **80.01** *(80.0%)* | **71.93** *(71.9%)* |
 
 ### 4.3. Kiểm tra kết quả
@@ -245,21 +245,21 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Đã gồm cả điề
 | :--- | :--- |
 | Tổng `E` sau cân bằng | **400.00 h** – khớp `400.00 h` của tệp `02` |
 | Số thành viên `Utilization > 100%` (toàn dự án) | **0 / 5** (trước: 1/5 – `DEV2` 103.5%) |
-| Số ô giai đoạn × vai trò `> 100%` | **0 / 25** (trước: 8/25); ô cao nhất sau cân bằng là **97.6%** |
-| Chênh lệch Max – Min | **10.0 điểm %** (trước: 46.1); đạt khuyến nghị `≤ 20%` |
-| Số ô ở mức `Cận biên` (`86%–100%`) cần theo dõi sát | **18 / 25** ô (danh sách theo dõi hằng tuần ở Mục 8) |
+| Số ô giai đoạn × vai trò `> 100%` | **0 / 25** (trước: 7/25); ô cao nhất sau cân bằng là **89.0%** |
+| Chênh lệch Max – Min | **12.5 điểm %** (BA `84.5%` − QA `71.9%`, trước: 47.5); đạt khuyến nghị `≤ 20%` |
+| Số ô ở mức `Cận biên` (`86%–100%`) cần theo dõi sát | **1 / 25** ô (`1.2 – BA: 89.0%`) |
 
 ### 4.4. Kiểm tra sức chịu tải với dự phòng 15% (Stress Test)
 
-Nếu **toàn bộ** quỹ dự phòng `60.00 h` bị sử dụng, tổng nỗ lực bằng `92.0%` quỹ giờ nhóm. Tuy nhiên, nếu dự phòng dồn theo tỷ lệ `E` hiện tại thì `PM`, `DEV1` sẽ chạm hoặc vượt trần. Vì vậy nhóm áp dụng quy tắc **dùng dự phòng trước cho người còn quỹ giờ dư**:
+Nếu **toàn bộ** quỹ dự phòng `60.00 h` bị sử dụng, tổng nỗ lực bằng `92.0%` quỹ giờ nhóm (`460.00 / 500.00 h`). Để tránh dồn dự phòng vào người còn ít dư địa, nhóm áp dụng quy tắc **dùng dự phòng trước theo tỷ lệ quỹ giờ còn dư**:
 
 | Vai trò | `E` sau cân bằng (h) | Quỹ giờ còn dư (h) | Nếu dồn theo tỷ lệ `E` (+15%) | Phần dự phòng nên dùng cho người này (h) | Utilization khi dùng hết dự phòng theo quy tắc |
 | :---: | ---: | ---: | ---: | ---: | ---: |
-| **PM** (Hoàng) | 81.75 | 2.09 | 105.4% | 1.89 | **99.2%** |
-| **BA** (Khánh) | 84.45 | 4.03 | 98.3% | 3.65 | **98.6%** |
-| **DEV1** (Quyền) | 81.86 | 3.71 | 99.0% | 3.36 | **92.0%** |
-| **DEV2** (Kiên) | 80.01 | 4.23 | 96.8% | 3.83 | **98.5%** |
-| **QA** (Dương) | 71.93 | 4.55 | 93.9% | 4.12 | **98.3%** |
+| **PM** (Hoàng) | 81.75 | 18.25 | 94.0% | 10.95 | **92.7%** |
+| **BA** (Khánh) | 84.45 | 15.55 | 97.1% | 9.33 | **93.8%** |
+| **DEV1** (Quyền) | 81.86 | 18.14 | 94.1% | 10.88 | **92.7%** |
+| **DEV2** (Kiên) | 80.01 | 19.99 | 92.0% | 11.99 | **92.0%** |
+| **QA** (Dương) | 71.93 | 28.07 | 82.7% | 16.84 | **88.8%** |
 | **Tổng** | **400.00** | **100.00** | | **60.00** | |
 
 **Quy tắc sử dụng dự phòng (do `PM` phê duyệt, ghi rõ giờ và gói WBS bị ảnh hưởng):**
@@ -335,7 +335,7 @@ Nguồn: tệp `01` (Mục 5), tệp `05` (Mục 2 và 4), tệp `02` (Mục 7.1
 | **Phần mềm, thư viện, CSDL** | 100% mã nguồn mở, chạy cục bộ/LAN, CSDL `< 500 MB` | ✅ Khả thi | Không cần Cloud trả phí | Đạt |
 | **Dữ liệu sinh trắc học** | Giả định `GĐ-04`: `20–30` tình nguyện viên, có phiếu đồng thuận, dung lượng `< 1 GB`, lưu nội bộ, không đưa lên GitHub. Gói `1.3.1` có `E = 3.08 h` | ⚠️ Chặt chẽ | Với 20–30 người, mỗi người khoảng **6–9 phút** (gồm phiếu đồng thuận); nên thu theo một buổi tập trung do `BA` và `QA` thực hiện. Nếu chỉ có ít hơn 20 người, giảm số mẫu theo điều kiện ánh sáng và ghi rõ trong biên bản `Pilot`, không kéo dài `1.3.1` | Chốt số mẫu ở `1.3.1` |
 | **Chi phí trực tiếp** | `KB1` (mượn thiết bị): khoảng `92.000 – 287.500 VNĐ` tổng, `~18k – 58k` VNĐ/người; `KB2` (mua thiết bị): khoảng `379.500 – 2.012.500 VNĐ` tổng, `~76k – 403k` VNĐ/người (tệp `05`, Mục 4.3) | ✅ Trong khả năng sinh viên | Ưu tiên `KB1`; chỉ mua thiết bị khi `1.2.3` xác nhận SDK mở | Chờ `1.2.3` |
-| **Chi phí nhân công quy đổi** | Baseline `23.405.000 VNĐ`, có dự phòng 15% là `26.916.000 VNĐ` (tệp `02`, Mục 7.1); chi phí này **không chi tiền mặt** | ✅ Chỉ phục vụ dự toán học phần | Không áp dụng | Đạt |
+| **Chi phí nhân công quy đổi** | Baseline `23.429.350 VNĐ`, có dự phòng 15% là `26.943.753 VNĐ` (tệp `02`, Mục 6.2–6.3 & 7.1); chi phí này **không chi tiền mặt** | ✅ Chỉ phục vụ dự toán học phần | Không áp dụng | Đạt |
 
 **Kết luận Trục 3:** Dự án khả thi về hạ tầng và chi phí vì 100% dùng máy cá nhân và phần mềm mã nguồn mở. Hai điểm cần theo dõi là **dữ liệu mẫu** (thời gian thu thập ngắn) và **thiết bị vân tay/SDK** (liên quan trực tiếp `Skill Gap K4`). Cấu hình laptop thật chưa có nên đánh giá phần cứng chỉ ở mức chấp nhận có điều kiện.
 
@@ -348,40 +348,40 @@ Nguồn: tệp `01` (Mục 5), tệp `05` (Mục 2 và 4), tệp `02` (Mục 7.1
 - **`Estimate`** = `E` của PERT (đơn vị: giờ), giữ nguyên sau cân bằng tải.
 - **`Start Date` / `Target Date`**: quy đổi từ tuần theo công thức `Ngày = Ngày thứ Hai của Tuần 1 + (Số tuần − 1) × 7` (Start lấy thứ Hai của tuần bắt đầu, Target lấy Chủ nhật của tuần kết thúc). Ngày thứ Hai của Tuần 1 do nhóm chốt theo lịch học thật.
 - **Assignees**: gồm `R` chính và các vai trò hỗ trợ ở Bảng 3.4 có `≥ 0.3 h`.
-- Cột `GitHub #` ở tệp `02` (Mục 2.2) đang là `#TBD`; điền số Issue thật sau khi cập nhật xong.
+- Cột `GitHub #` ở tệp `02` (Mục 2.2) đã được cập nhật số Issue thật (`#2`–`#30`) và đồng bộ `400.00 h` lên Project `#18`.
 
 ### 7.2. Bảng dữ liệu để nhập lên 28 Issues
 
 | Issue | Gói WBS | `Estimate` (h) | Assignees (giờ sau cân bằng) | Start (Tuần) | Target (Tuần) | Ghi chú dời tiến độ |
 | :-: | :--- | ---: | :--- | :-: | :-: | :--- |
-| `WP-1.1.1` | Thành lập nhóm, phân vai, thiết lập kho Fork và nhánh | 2.58 | Hoàng (1.29), Kiên (0.78), Dương (0.52) | 1 | 2 | — |
-| `WP-1.1.2` | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | 3.08 | Hoàng (2.31), Dương (0.77) | 1 | 3 | B01 |
-| `WP-1.1.3` | Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Tiêu chí nghiệm thu) | 4.17 | Khánh (3.54), Hoàng (0.63) | 1 | 2 | — |
-| `WP-1.1.4` | Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | 5.08 | Quyền (4.32), Hoàng (0.76) | 1 | 2 | — |
-| `WP-1.1.5` | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | 3.17 | Kiên (1.90), Dương (0.79), Hoàng (0.47) | 1 | 2 | — |
-| `WP-1.1.6` | Lập kế hoạch tiến độ (Gantt), Sổ đăng ký rủi ro & Chốt Scope Baseline | 3.08 | Khánh (1.23), Hoàng (0.93), Dương (0.93) | 1 | 3 | B02 |
-| `WP-1.2.1` | Khảo sát quy trình điểm danh thực tế & xác nhận giả định GĐ-01–GĐ-07 | 3.17 | Khánh (1.90), Dương (0.79), Hoàng (0.47) | 3 | 4 | — |
-| `WP-1.2.2` | Soạn thảo SRS, Use Case & luồng nghiệp vụ F1–F9 | 6.08 | Khánh (4.87), Dương (1.22) | 3 | 5 | B03 |
-| `WP-1.2.3` | Đánh giá & chốt công nghệ (AI/CV, Backend, Frontend, CSDL) và thiết bị/SDK vân tay | 2.67 | Quyền (1.20), Kiên (1.07), Hoàng (0.40) | 3 | 4 | — |
-| `WP-1.2.4` | Thiết kế kiến trúc tổng thể & giải pháp bảo mật dữ liệu sinh trắc học | 3.25 | Quyền (2.11), Kiên (1.14) | 3 | 4 | — |
-| `WP-1.2.5` | Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | 3.17 | Kiên (2.06), Hoàng (0.63), Dương (0.47) | 3 | 4 | — |
-| `WP-1.2.6` | Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | 2.67 | Khánh (1.73), Kiên (0.53), Hoàng (0.40) | 3 | 5 | B04 |
-| `WP-1.3.1` | Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm (có đồng thuận, lưu nội bộ) | 3.08 | Khánh (1.39), Dương (1.39), Hoàng (0.31) | 5 | 8 | — |
-| `WP-1.3.2` | Thiết lập môi trường phát triển, khởi tạo lược đồ CSDL & dữ liệu danh mục mẫu | 2.58 | Kiên (1.42), Hoàng (1.16) | 5 | 8 | — |
-| `WP-1.3.3` | Phát triển Module nhận diện khuôn mặt (F5: đăng ký mẫu, trích xuất đặc trưng, check-in) | 7.17 | Quyền (5.38), Dương (1.07), Khánh (0.72) | 5 | 9 | B06 |
-| `WP-1.3.4` | Phát triển Module xác thực vân tay & chế độ mô phỏng dự phòng (F6: tích hợp SDK) | 5.67 | Quyền (4.53), Hoàng (1.13) | 4 | 8 | B05 |
-| `WP-1.3.5` | Phát triển Backend/API nghiệp vụ (F1–F4, F7–F9: sinh viên, lớp, RBAC, buổi học, báo cáo) | 7.17 | Kiên (4.66), Hoàng (2.51) | 5 | 9 | B08 |
-| `WP-1.3.6` | Phát triển Giao diện người dùng cho Giảng viên & Quản trị viên (F1–F9) | 5.67 | Kiên (3.68), Hoàng (1.42), Khánh (0.57) | 5 | 9 | B09 |
-| `WP-1.3.7` | Tích hợp toàn hệ thống (Camera + Vân tay + Backend + Frontend + CSDL), Code Review & tối ưu | 4.67 | Quyền (2.10), Kiên (1.63), Hoàng (0.47), Dương (0.47) | 5 | 9 | B07 |
-| `WP-1.4.1` | Lập Kế hoạch kiểm thử (Test Plan), kịch bản kiểm thử (Test Cases) & dữ liệu test | 3.08 | Dương (3.08) | 7 | 8 | B10 |
-| `WP-1.4.2` | Kiểm thử chức năng các phân hệ nghiệp vụ (F1–F4, F7–F9) & phân quyền RBAC | 4.17 | Dương (2.71), Khánh (1.04), Hoàng (0.42) | 8 | 10 | B11 |
-| `WP-1.4.3` | Kiểm thử đo độ chính xác khuôn mặt (F5, MT1 ≥ 90%) & tỷ lệ xác thực vân tay (F6, MT2 ≥ 95%) | 4.17 | Dương (2.50), Hoàng (1.04), Khánh (0.63) | 9 | 11 | B12 |
-| `WP-1.4.4` | Sửa lỗi (Bug Fixing), tối ưu hiệu năng và kiểm thử hồi quy (Regression Testing) | 5.08 | Kiên (1.78), Quyền (1.52), Hoàng (1.02), Dương (0.76) | 9 | 11 | B13, B14 |
-| `WP-1.4.5` | Chạy thử nghiệm thực tế (Pilot Test) với tối thiểu 01 lớp/nhóm SV mẫu & lập biên bản | 3.58 | Hoàng (1.25), Khánh (0.72), Quyền (0.54), Kiên (0.54), Dương (0.54) | 9 | 10 | — |
-| `WP-1.5.1` | Biên soạn Tài liệu hướng dẫn cài đặt & Hướng dẫn sử dụng (HDSD cho GV, QTV, SV) | 4.17 | Khánh (3.54), Dương (0.63) | 8 | 12 | B15, B16 |
-| `WP-1.5.2` | Tổng hợp Báo cáo kiểm thử, Báo cáo tổng kết đồ án & Slide thuyết trình | 5.67 | Hoàng (1.42), Khánh (1.42), Dương (1.13), Quyền (0.85), Kiên (0.85) | 9 | 12 | B17, B18 |
-| `WP-1.5.3` | Kiểm tra quy chuẩn kho GitHub (.gitignore, bảo mật dữ liệu) & mở Pull Request nộp bài | 2.08 | Hoàng (2.08) | 11 | 12 | — |
-| `WP-1.5.4` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | 2.17 | Hoàng (0.43), Khánh (0.43), Quyền (0.43), Kiên (0.43), Dương (0.43) | 11 | 12 | — |
+| `WP-1.1.1` | Thành lập nhóm, phân vai, thiết lập kho Fork và nhánh | 9.20 | Hoàng (4.59), Kiên (2.78), Dương (1.85) | 1 | 2 | — |
+| `WP-1.1.2` | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | 10.98 | Hoàng (8.23), Dương (2.74) | 1 | 3 | B01 |
+| `WP-1.1.3` | Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Tiêu chí nghiệm thu) | 14.84 | Khánh (12.61), Hoàng (2.24) | 1 | 2 | — |
+| `WP-1.1.4` | Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | 18.10 | Quyền (15.38), Hoàng (2.71) | 1 | 2 | — |
+| `WP-1.1.5` | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | 11.28 | Kiên (6.77), Dương (2.81), Hoàng (1.67) | 1 | 2 | — |
+| `WP-1.1.6` | Lập kế hoạch tiến độ (Gantt), Sổ đăng ký rủi ro & Chốt Scope Baseline | 10.98 | Khánh (4.38), Hoàng (3.31), Dương (3.31) | 1 | 3 | B02 |
+| `WP-1.2.1` | Khảo sát quy trình điểm danh thực tế & xác nhận giả định GĐ-01–GĐ-07 | 11.28 | Khánh (6.77), Dương (2.81), Hoàng (1.67) | 3 | 4 | — |
+| `WP-1.2.2` | Soạn thảo SRS, Use Case & luồng nghiệp vụ F1–F9 | 21.66 | Khánh (17.34), Dương (4.34) | 3 | 5 | B03 |
+| `WP-1.2.3` | Đánh giá & chốt công nghệ (AI/CV, Backend, Frontend, CSDL) và thiết bị/SDK vân tay | 9.50 | Quyền (4.27), Kiên (3.81), Hoàng (1.42) | 3 | 4 | — |
+| `WP-1.2.4` | Thiết kế kiến trúc tổng thể & giải pháp bảo mật dữ liệu sinh trắc học | 11.57 | Quyền (7.51), Kiên (4.06) | 3 | 4 | — |
+| `WP-1.2.5` | Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | 11.28 | Kiên (7.34), Hoàng (2.24), Dương (1.67) | 3 | 4 | — |
+| `WP-1.2.6` | Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | 9.50 | Khánh (6.16), Kiên (1.89), Hoàng (1.42) | 3 | 5 | B04 |
+| `WP-1.3.1` | Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm (có đồng thuận, lưu nội bộ) | 10.98 | Khánh (4.95), Dương (4.95), Hoàng (1.10) | 5 | 8 | — |
+| `WP-1.3.2` | Thiết lập môi trường phát triển, khởi tạo lược đồ CSDL & dữ liệu danh mục mẫu | 9.20 | Kiên (5.06), Hoàng (4.13) | 5 | 8 | — |
+| `WP-1.3.3` | Phát triển Module nhận diện khuôn mặt (F5: đăng ký mẫu, trích xuất đặc trưng, check-in) | 25.52 | Quyền (19.16), Dương (3.81), Khánh (2.56) | 5 | 9 | B06 |
+| `WP-1.3.4` | Phát triển Module xác thực vân tay & chế độ mô phỏng dự phòng (F6: tích hợp SDK) | 20.18 | Quyền (16.13), Hoàng (4.02) | 4 | 8 | B05 |
+| `WP-1.3.5` | Phát triển Backend/API nghiệp vụ (F1–F4, F7–F9: sinh viên, lớp, RBAC, buổi học, báo cáo) | 25.52 | Kiên (16.59), Hoàng (8.94) | 5 | 9 | B08 |
+| `WP-1.3.6` | Phát triển Giao diện người dùng cho Giảng viên & Quản trị viên (F1–F9) | 20.18 | Kiên (13.10), Hoàng (5.06), Khánh (2.03) | 5 | 9 | B09 |
+| `WP-1.3.7` | Tích hợp toàn hệ thống (Camera + Vân tay + Backend + Frontend + CSDL), Code Review & tối ưu | 16.62 | Quyền (7.48), Kiên (5.80), Hoàng (1.67), Dương (1.67) | 5 | 9 | B07 |
+| `WP-1.4.1` | Lập Kế hoạch kiểm thử (Test Plan), kịch bản kiểm thử (Test Cases) & dữ liệu test | 10.98 | Dương (10.97) | 7 | 8 | B10 |
+| `WP-1.4.2` | Kiểm thử chức năng các phân hệ nghiệp vụ (F1–F4, F7–F9) & phân quyền RBAC | 14.84 | Dương (9.65), Khánh (3.70), Hoàng (1.50) | 8 | 10 | B11 |
+| `WP-1.4.3` | Kiểm thử đo độ chính xác khuôn mặt (F5, MT1 ≥ 90%) & tỷ lệ xác thực vân tay (F6, MT2 ≥ 95%) | 14.84 | Dương (8.90), Hoàng (3.70), Khánh (2.24) | 9 | 11 | B12 |
+| `WP-1.4.4` | Sửa lỗi (Bug Fixing), tối ưu hiệu năng và kiểm thử hồi quy (Regression Testing) | 18.10 | Kiên (6.34), Quyền (5.41), Hoàng (3.63), Dương (2.71) | 9 | 11 | B13, B14 |
+| `WP-1.4.5` | Chạy thử nghiệm thực tế (Pilot Test) với tối thiểu 01 lớp/nhóm SV mẫu & lập biên bản | 12.76 | Hoàng (4.45), Khánh (2.56), Quyền (1.92), Kiên (1.92), Dương (1.92) | 9 | 10 | — |
+| `WP-1.5.1` | Biên soạn Tài liệu hướng dẫn cài đặt & Hướng dẫn sử dụng (HDSD cho GV, QTV, SV) | 14.84 | Khánh (12.61), Dương (2.24) | 8 | 12 | B15, B16 |
+| `WP-1.5.2` | Tổng hợp Báo cáo kiểm thử, Báo cáo tổng kết đồ án & Slide thuyết trình | 20.18 | Hoàng (5.06), Khánh (5.06), Dương (4.02), Quyền (3.03), Kiên (3.03) | 9 | 12 | B17, B18 |
+| `WP-1.5.3` | Kiểm tra quy chuẩn kho GitHub (.gitignore, bảo mật dữ liệu) & mở Pull Request nộp bài | 7.42 | Hoàng (7.41) | 11 | 12 | — |
+| `WP-1.5.4` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | 7.67 | Hoàng (1.53), Khánh (1.53), Quyền (1.53), Kiên (1.53), Dương (1.53) | 11 | 12 | — |
 
 Tổng `Estimate` của 28 Issues = **400.00 h**. Tuần 6 và Tuần 12 là tuần thi giả định (tệp `01`); nếu lịch thi thật khác, cập nhật lại bảng Available Hours rồi chạy lại các phép tính ở Mục 2 và 4.
 
@@ -393,7 +393,7 @@ Tổng `Estimate` của 28 Issues = **400.00 h**. Tuần 6 và Tuần 12 là tu�
 
 | STT | Việc cần xác nhận | Người xác nhận | Ảnh hưởng nếu chưa chốt |
 | :-: | :--- | :---: | :--- |
-| 1 | Đồng ý nhận phần việc chuyển giao ở Bảng A. `PM` nhận ròng nhiều nhất (**+7.24 h**, tức Utilization từ 56.0% lên 81.8%) | Cả 05 thành viên | Nếu `PM` không nhận đủ, `DEV2`/`DEV1` quay lại mức quá tải |
+| 1 | Đồng ý nhận phần việc chuyển giao ở Bảng A. `PM` nhận ròng nhiều nhất (**+25.74 h**, tức Utilization từ 56.0% lên 81.8%) | Cả 05 thành viên | Nếu `PM` không nhận đủ, `DEV2`/`DEV1` quay lại mức quá tải |
 | 2 | Xác nhận điểm Skill Matrix cột `DEV1` (đang `[chờ xác nhận]`) | Nguyễn Đăng Quyền | Gap `K4` và SPOF có thể thay đổi |
 | 3 | Chốt tuần thi thật của từng thành viên | Cả nhóm | Bảng `Available Hours` và toàn bộ Utilization phải tính lại |
 | 4 | Bổ sung cấu hình laptop (CPU/RAM/GPU) | Cả nhóm | Đánh giá hạ tầng ở Mục 6 chưa kiểm chứng |

@@ -21,7 +21,7 @@
 3. [Kịch bản trễ 7 ngày](#3-kịch-bản-trễ-7-ngày)
 4. [Cách nén tiến độ](#4-cách-nén-tiến-độ)
 5. [Đường tiến độ sau nén](#5-đường-tiến-độ-sau-nén)
-6. [ ảnh GitHub Roadmap](#6-chụp-ảnh-github-roadmap)
+6. [Ảnh minh chứng GitHub Roadmap](#6-ảnh-minh-chứng-github-roadmap)
 7. [Phiếu phê duyệt và kiểm tra hoàn thiện](#7-phiếu-phê-duyệt-và-kiểm-tra-hoàn-thiện)
 
 ---
@@ -167,7 +167,7 @@ gantt
 | Cặp gói | Cách chồng lịch | Thời gian dự kiến rút ngắn |
 | :--- | :--- | ---: |
 | `1.3.5` (`#19`) ↔ `1.3.6` (`#20`) | Backend cung cấp API stub và contract trước; UI mock dữ liệu khi API chưa hoàn tất | `4 ngày` |
-| `1.3.5` (`#19`) ↔ `1.3.7` (`#21`) | Tích hợp từng module qua interface cố định; không chờ tồn bộ backend hoàn thành | `3 ngày` |
+| `1.3.5` (`#19`) ↔ `1.3.7` (`#21`) | Tích hợp từng module qua interface cố định; không chờ toàn bộ backend hoàn thành | `3 ngày` |
 | `1.4.1` (`#22`) ↔ `1.4.2, 1.4.3` (`#23, #24`) | Soạn test case và chuẩn bị dữ liệu test trong lúc backend đang ổn định | `3–5 ngày` |
 | `1.5.1, 1.5.2` (`#27, #28`) | Làm HDSD và báo cáo từ mô tả gói đã chốt, cập nhật kết quả sau pilot | `2 ngày` |
 
@@ -214,12 +214,11 @@ Tổng mức rút ước tính: `10–14 ngày`, đủ để bảo toàn deadlin
 
 
 
-### 6.Ảnh minh chứng 
+## 6. Ảnh minh chứng GitHub Roadmap
 
-Sau khi chụp, chèn bằng cú pháp:
+Ảnh chụp màn hình Roadmap trên GitHub Project `#18` (`66httt1-nhom4`):
 
-md
-![GitHub Roadmap - Schedule Baseline](images/roadmap_schedule.png)
+![GitHub Roadmap - Schedule Baseline](images/roadmap.png)
 
 
 ## 7. Phiếu phê duyệt và kiểm tra hoàn thiện

@@ -19,11 +19,11 @@ Tổng nỗ lực của **28 gói WBS Cấp 3** (`29` Issues `#2`–`#30`, khôn
 
 | STT | Thành viên | Vai trò | GitHub Username | Số Issue tham gia (`Assignees`) | `Estimate` chia đều theo Assignees (h) | `Estimate` theo tỷ trọng RACI gốc (h) | Quỹ giờ khả dụng (h) | Tải trước cân bằng (`Utilization`) | Tải sau cân bằng (`Task 03`) | Đánh giá cân bằng tải |
 | :-: | :--- | :-: | :--- | :-: | ---: | ---: | ---: | ---: | ---: | :--- |
-| 1 | Nguyễn Huy Hoàng | **PM** | `@nhh110906` | **7** (`#2,#7,#8,#26,#28,#29,#30`) | 11.56 | 55.98 | 100.00 | 56.0% *(Dư tải nhẹ)* | **81.8%** *(81.75 h)* | Nhận thêm phần việc điều phối, CSDL/API báo cáo & Pair Work SDK |
-| 2 | Nguyễn Thị Ngọc Khánh | **BA** | `@ngockyanh206` | **10** (`#3,#8,#9,#10,#14,#15,#26,#27,#28,#30`) | 24.29 | 83.33 | 100.00 | 83.3% *(Tối ưu)* | **84.5%** *(84.45 h)* | Ổn định, hỗ trợ test nghiệp vụ & chuẩn hóa dữ liệu mẫu |
-| 3 | Nguyễn Đăng Quyền | **DEV1** | `@dquyen14` | **10** (`#4,#11,#12,#17,#18,#21,#25,#26,#28,#30`) | 27.19 | 93.94 | 100.00 | **93.9%** *(Cận biên)* | **81.9%** *(81.86 h)* | Giảm áp lực nhờ QA/PM hỗ trợ đánh giá AI & SDK vân tay |
-| 4 | Nguyễn Duy Kiên | **DEV2** | `@Duy-Kien1706` | **13** (`#5,#11,#12,#13,#14,#16,#19,#20,#21,#25,#26,#28,#30`) | 31.58 | 103.52 | 100.00 | **103.5%** *(Quá tải)* | **80.0%** *(80.01 h)* | Đã xử lý triệt để quá tải (`−6.60 h` ròng sang PM/BA/QA) |
-| 5 | Nguyễn Thùy Dương | **QA** | `@ThuyDuong856` | **9** (`#6,#15,#22,#23,#24,#25,#26,#28,#30`) | 17.73 | 63.23 | 100.00 | 63.2% *(Tối ưu)* | **71.9%** *(71.93 h)* | Nhận thêm viết Test Cases sớm (Tuần 7–8) & đánh giá mô hình |
+| 1 | Nguyễn Huy Hoàng | **PM** | `@nhh110906` | **7** (`#2,#7,#8,#26,#28,#29,#30`) | 41.21 | 55.98 | 100.00 | 56.0% *(Dư tải nhẹ)* | **81.8%** *(81.75 h)* | Nhận thêm phần việc điều phối, CSDL/API báo cáo & Pair Work SDK |
+| 2 | Nguyễn Thị Ngọc Khánh | **BA** | `@ngockyanh206` | **10** (`#3,#8,#9,#10,#14,#15,#26,#27,#28,#30`) | 86.47 | 83.33 | 100.00 | 83.3% *(Tối ưu)* | **84.5%** *(84.45 h)* | Ổn định, hỗ trợ test nghiệp vụ & chuẩn hóa dữ liệu mẫu |
+| 3 | Nguyễn Đăng Quyền | **DEV1** | `@dquyen14` | **10** (`#4,#11,#12,#17,#18,#21,#25,#26,#28,#30`) | 96.80 | 93.94 | 100.00 | **93.9%** *(Cận biên)* | **81.9%** *(81.86 h)* | Giảm áp lực nhờ QA/PM hỗ trợ đánh giá AI & SDK vân tay |
+| 4 | Nguyễn Duy Kiên | **DEV2** | `@Duy-Kien1706` | **13** (`#5,#11,#12,#13,#14,#16,#19,#20,#21,#25,#26,#28,#30`) | 112.39 | 103.52 | 100.00 | **103.5%** *(Quá tải)* | **80.0%** *(80.01 h)* | Đã xử lý triệt để quá tải (`−23.51 h` ròng sang PM/BA/QA) |
+| 5 | Nguyễn Thùy Dương | **QA** | `@ThuyDuong856` | **9** (`#6,#15,#22,#23,#24,#25,#26,#28,#30`) | 63.13 | 63.23 | 100.00 | 63.2% *(Tối ưu)* | **71.9%** *(71.93 h)* | Nhận thêm viết Test Cases sớm (Tuần 7–8) & đánh giá mô hình |
 | | **Tổng toàn nhóm** | **05 TV** | | **29 WBS Issues** *(có gói phối hợp nhiều người)* | **400.00 h** | **400.00 h** | **500.00 h** | **80.0%** *(Chênh Max–Min: 47.5%)* | **80.0%** *(Chênh Max–Min: 10.0%)* | **0/5 thành viên quá tải, đạt chuẩn `≤ 20%`** |
 
 ### A.2. Nhận xét mức độ cân bằng tải và biện pháp điều phối
@@ -46,7 +46,7 @@ Nhóm đã thực hiện vận hành vòng đời chuẩn 04 bước (**Nhận v
 - **Người thực hiện (`R` – Assignee):** Nguyễn Duy Kiên (`@Duy-Kien1706`)
 - **Người kiểm duyệt (`A` – Accountable):** Nguyễn Huy Hoàng (`@nhh110906`)
 - **Minh chứng 04 bước vòng đời:**
-  1. **Bước 1 (Nhận việc):** `@Duy-Kien1706` nhận Issue `#5` trên GitHub Projects (`Start date: 2026-12-07`, `Estimate: 2.38 h`, nhãn `type:docs`, `priority:high`) và chuyển trạng thái sang `In Progress`.
+  1. **Bước 1 (Nhận việc):** `@Duy-Kien1706` nhận Issue `#5` trên GitHub Projects (`Start date: 2026-12-07`, `Estimate: 8.46 h`, nhãn `type:docs`, `priority:high`) và chuyển trạng thái sang `In Progress`.
   2. **Bước 2 (Liên kết Commit):** Thành viên thực hiện biên soạn và hiệu chỉnh tệp `04_raci_va_kiem_soat_pham_vi.md` trên nhánh `nhom4-66httt1` qua các commit thực tế:
      - `ee64efb` (`2026-12-07`) — `docs(nhom4-66httt1): [task01] lap ma tran RACI va quy trinh kiem soat pham vi`
      - `debcaa8` (`2026-12-07`) — `fix(nhom4-66httt1): [task01] lap ma tran RACI va quy trinh kiem soat pham vi` *(đồng bộ ký hiệu `F1`–`F9`, giả định `GĐ-01`–`GĐ-07` và Mục `10.2` khớp tệp `02`)*
@@ -59,20 +59,20 @@ Nhóm đã thực hiện vận hành vòng đời chuẩn 04 bước (**Nhận v
 - **Người thực hiện (`R` – Assignee):** Nguyễn Thị Ngọc Khánh (`@ngockyanh206`)
 - **Người kiểm duyệt (`A` – Accountable):** Nguyễn Huy Hoàng (`@nhh110906`)
 - **Minh chứng 04 bước vòng đời:**
-  1. **Bước 1 (Nhận việc):** `@ngockyanh206` nhận Issue `#3` (`Estimate: 4.17 h`, nhãn `type:docs`, `priority:high`) và triển khai biên soạn tuyên bố phạm vi.
+  1. **Bước 1 (Nhận việc):** `@ngockyanh206` nhận Issue `#3` (`Estimate: 14.84 h`, nhãn `type:docs`, `priority:high`) và triển khai biên soạn tuyên bố phạm vi.
   2. **Bước 2 (Liên kết Commit):** Đẩy tệp `02_tuyen_bo_pham_vi.md` lên nhánh `nhom4-66httt1` với các commit:
      - `303ec2e` (`2026-12-09`) — `docs(nhom4-66httt1): [task01] cap nhat tuyen bo pham vi du an`
      - `68f9b8a` (`2026-12-09`) — `docs(nhom4-66httt1): [task01] cap nhat tuyen bo pham vi du an`
   3. **Bước 3 (Kiểm duyệt – Review):** Rà soát chéo toàn bộ 09 phân hệ `F1`–`F9`, danh mục Out-of-Scope, 07 giả định `GĐ-01`–`GĐ-07` và bảng tiêu chí nghiệm thu; đánh dấu `[x]` đủ 02/02 tiêu chí nghiệm thu.
   4. **Bước 4 (Đóng hoàn tất):** Chuyển sang **`Done`** và đóng Issue (`CLOSED`).
 
-### B.3. Issue mẫu 03 — `[WP-1.1.5-QA]` Kiểm soát thay đổi phạm vi dưới góc nhìn kiểm thử QA (`#6`)
+### B.3. Issue mẫu 03 — `[WBS-1.1.5b]` Kiểm soát thay đổi phạm vi dưới góc nhìn kiểm thử QA (`#6`)
 
 - **Link Issue:** https://github.com/nhh110906/project-qldacnttt/issues/6
 - **Người thực hiện (`R` – Assignee):** Nguyễn Thùy Dương (`@ThuyDuong856`)
 - **Người kiểm duyệt (`A` – Accountable):** Nguyễn Huy Hoàng (`@nhh110906`)
 - **Minh chứng 04 bước vòng đời:**
-  1. **Bước 1 (Nhận việc):** `@ThuyDuong856` nhận Issue `#6` (`Start date: 2026-12-07`, `Estimate: 0.79 h`, nhãn `type:docs`, `role:QA`, `phase:1`) sau khi `#3`, `#4`, `#5` tạo xong khung Baseline, chuyển trạng thái sang `In Progress`.
+  1. **Bước 1 (Nhận việc):** `@ThuyDuong856` nhận Issue `#6` (`Start date: 2026-12-07`, `Estimate: 2.82 h`, nhãn `type:docs`, `role:QA`, `phase:1`) sau khi `#3`, `#4`, `#5` tạo xong khung Baseline, chuyển trạng thái sang `In Progress`.
   2. **Bước 2 (Liên kết Commit):** Thành viên soạn thảo và bổ sung quy định Code Freeze vào tệp `05_kiem_soat_thay_doi_pham_vi.md` trên nhánh `nhom4-66httt1` qua các commit thực tế:
      - `43b4fe5` (`2026-12-07`) — `docs(nhom4-66httt1): [task05] Kiem soat thay doi pham vi du an`
      - `82a8b0c` (`2026-12-09`) — `docs(nhom4-66httt1): [task01] kiem soat thay doi pham vi` *(bổ sung Mục 5.3 kiểm soát Code Freeze, Release Freeze và hậu bàn giao)*
@@ -82,7 +82,7 @@ Nhóm đã thực hiện vận hành vòng đời chuẩn 04 bước (**Nhận v
 ### B.4. Luồng chuyển tiếp Giai đoạn 1 → Giai đoạn 2 (`#8`, `#9`, `#10`)
 
 - **Chốt Scope Baseline (`#8` – `[WBS-1.1.6]`):** Hiện ở trạng thái `In Review` *(tại bảng đối chiếu Task 02)* để `PM` (`@nhh110906`) và `BA` (`@ngockyanh206`) hoàn tất rà soát chéo 05 tệp `01`–`05` cùng Gantt/Risk Register trước mốc `2026-12-20`.
-- **Khảo sát & chốt giả định (`#9` – `[WP-1.2.1]`):** Đã được `@ngockyanh206` triển khai tiếp nối (`In Progress` trong bảng Task 02 → `Done` tại thời điểm chụp `table_view.png` và `roadmap_view.png`, đưa tổng `Done` trên Board lên `7` thẻ = `21.25 h`), mở khóa chuỗi phụ thuộc cho `#10` (`[WP-1.2.2]`) và `#11` (`[WP-1.2.3]`).
+- **Khảo sát & chốt giả định (`#9` – `[WBS-1.2.1]`):** Đã được `@ngockyanh206` hoàn tất (`Done`, tổng `7` thẻ `Done` = `75.68 h`), mở khóa chuỗi phụ thuộc cho `#10` (`[WBS-1.2.2]`) và `#11` (`[WBS-1.2.3]`).
 
 ---
 
