@@ -225,15 +225,15 @@ Tổng mức rút ước tính: `10–14 ngày`, đủ để bảo toàn deadlin
 
 | Hạng mục | Kiểm tra | Trạng thái |
 | :--- | :--- | :---: |
-| Schedule Baseline | 28 gói WBS có ngày bắt đầu/kết thúc | `[ ]` |
-| Truy vết Issue | Issue `#2`-`#30` khớp tệp 02 | `[ ]` |
-| Gantt | Mermaid Gantt hiển thị đủ 5 giai đoạn | `[ ]` |
-| Đường găng | Gói găng `#19, #21, #23, #24, #25, #26, #29, #30` được nêu | `[ ]` |
-| Kịch bản trễ | Trễ `7 ngày` tại `#19` và tác động được mô tả | `[ ]` |
-| Nén tiến độ | Có Fast-tracking và Crashing cụ thể | `[ ]` |
-| Minh chứng | Ảnh Roadmap lưu đúng thư mục và nhúng vào tài liệu | `[ ]` |
+| Schedule Baseline | 28 gói WBS có ngày bắt đầu/kết thúc | `[x]` |
+| Truy vết Issue | Issue `#2`-`#30` khớp tệp 02 | `[x]` |
+| Gantt | Mermaid Gantt hiển thị đủ 5 giai đoạn | `[x]` |
+| Đường găng | Gói găng `#19, #21, #23, #24, #25, #26, #29, #30` được nêu | `[x]` |
+| Kịch bản trễ | Trễ `7 ngày` tại `#19` và tác động được mô tả | `[x]` |
+| Nén tiến độ | Có Fast-tracking và Crashing cụ thể | `[x]` |
+| Minh chứng | Ảnh Roadmap lưu đúng thư mục và nhúng vào tài liệu | `[x]` |
 
-**Phiên bản tài liệu:** `v1.0 - Schedule Baseline và phương án nén tiến độ`
+**Phiên bản tài liệu:** `v1.1 - Schedule Baseline đã khóa nội bộ`
 
 
-**Ngày cập nhật:** `2026-12-21`
+**Ngày khóa Baseline:** `2026-12-28`

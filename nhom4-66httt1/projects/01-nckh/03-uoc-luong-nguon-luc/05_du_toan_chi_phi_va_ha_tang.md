@@ -13,7 +13,8 @@
   - `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (28 gói công việc `1.1.1`–`1.5.4` theo 05 giai đoạn)
   - `01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md` & `05_kiem_soat_thay_doi_pham_vi.md` (RACI, quy trình CR)
   - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` (RBS 4 nhóm nguồn lực, quỹ giờ khả dụng và hiện trạng hạ tầng)
-- **Phiên bản tài liệu:** `v1.0 – Dự thảo (Draft)` *(Đã hoàn thiện khung dự toán hạ tầng, cấu trúc chi phí trực tiếp, đơn giá quy đổi tham chiếu và quỹ dự phòng; các tổng giờ công PERT từ `02_bang_uoc_luong_pert_wbs.md` và báo giá model phần cứng cụ thể chốt ở gói `1.2.3` đang để trạng thái `[Chờ xác nhận]`)*
+- **Phiên bản tài liệu:** `v1.1 – Cost Baseline đã khóa nội bộ`
+- **Ngày khóa Baseline:** `28/12/2026`
 - **Ngày lập:** 09/12/2026
 
 > **Nguyên tắc trung thực số liệu:** Tuân thủ đúng tinh thần của `01_co_cau_va_nang_luc_nguon_luc.md`, tài liệu này **tách bạch rõ** giữa:
@@ -172,10 +173,10 @@ Bảng tổng hợp dưới đây kết hợp toàn bộ các thành phần `RBS
 | :-: | :--- | :---: | :--- | :---: |
 | **A** | **Chi phí trực tiếp (Thiết bị thử nghiệm, in ấn, Pilot)** | Thực chi tiền mặt | Kịch bản 1: `~80.000 – 250.000 VNĐ` \| Kịch bản 2: `~330.000 – 1.750.000 VNĐ` | `[Chốt theo gói 1.2.3]` |
 | **B** | **Chi phí hạ tầng phần mềm, Cloud, bản quyền & dữ liệu** | Thực chi tiền mặt | `0 VNĐ` *(100% mã nguồn mở, máy cá nhân, lưu nội bộ)* | **Đã xác nhận** |
-| **C** | **Chi phí nhân công quy đổi giả định (28 gói WBS)** | Quy đổi học phần *(không chi tiền mặt)* | `= Σ(Giờ công PERT × Đơn giá vai trò)` | `[Chờ tệp 02 PERT]` |
+| **C** | **Chi phí nhân công quy đổi giả định (28 gói WBS)** | Quy đổi học phần *(không chi tiền mặt)* | `23.405.000 VNĐ` *(400.00 h)* | **Đã khóa** |
 | **D** | **Quỹ dự phòng rủi ro (Contingency Reserve – 15%)** | Theo dõi tách riêng | - Dự phòng thực chi: `= 15% × A`<br>- Dự phòng nhân công quy đổi: `= 15% × C` | `[Tự động tính sau A, C]` |
 | **E1** | **TỔNG THỰC CHI TIỀN MẶT DỰ KIẾN (`A + B + 15%×A`)** | **Tiền mặt nhóm chi trả** | - **KB1:** `~92.000 – 287.500 VNĐ` *(~18k–58k/người)*<br>- **KB2:** `~379.500 – 2.012.500 VNĐ` *(~76k–403k/người)* | `[Chốt sau 1.2.3]` |
-| **E2** | **TỔNG GIÁ TRỊ DỰ TOÁN QUY ĐỔI (`BAC = A + B + C + D`)** | **Tổng BAC dự án CNTT** | `= E1 + 1.15 × C` | `[Chốt sau tệp 02 PERT]` |
+| **E2** | **TỔNG GIÁ TRỊ DỰ TOÁN QUY ĐỔI (`BAC = A + B + C + D`)** | **Tổng BAC dự án CNTT** | `= E1 + 26.915.750 VNĐ` | **Đã khóa** |
 
 ---
 
@@ -203,7 +204,7 @@ Liên kết trực tiếp với quy trình kiểm soát thay đổi phạm vi (`
 
 ## 6. Checklist hoàn thiện Cost Baseline trước khi chốt
 
-Để nâng cấp tài liệu này từ `v1.0 – Dự thảo` lên **Cost Baseline chính thức (`v1.1`)** khớp với `04_checklist_kiem_tra_uoc_luong.md`, nhóm cần hoàn tất 05 đầu việc sau:
+**Trạng thái Cost Baseline:** 05 đầu việc khóa dưới đây đã được tổng hợp và ghi nhận; khi phát sinh thay đổi chi phí, mở CR thay vì sửa âm thầm Baseline.
 
 | STT | Đầu việc cần hoàn thiện | Nguồn cung cấp dữ liệu | Người phụ trách | Trạng thái |
 | :-: | :--- | :--- | :---: | :---: |
