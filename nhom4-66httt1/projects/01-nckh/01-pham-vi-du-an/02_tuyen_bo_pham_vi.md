@@ -10,7 +10,7 @@
   - `01_tong_quan_va_muc_tieu.md` (Bối cảnh bài toán, mục tiêu SMART `MT1`–`MT5`, mốc tiến độ dự kiến, bên liên quan và rủi ro ban đầu)
   - `nhom4-66httt1/danhsachnhom.md` (Thông tin thành viên, vai trò và cấu trúc thư mục bàn giao)
   - `README.md` (Quy chuẩn quản lý nhánh Git và nộp bài của học phần)
-- **Trạng thái tài liệu:** `v1.2 – Scope Baseline đề xuất` *(Đã đề xuất chốt nội bộ; chờ xác nhận đầy đủ của nhóm và giảng viên hướng dẫn)*
+- **Trạng thái tài liệu:** `v1.3 – Scope Baseline đã khóa nội bộ` *(Khóa năm baseline vào 28/12/2026; Scope Baseline chỉ thay đổi qua CR; giảng viên hướng dẫn vẫn có thể ghi nhận góp ý ngoài CCB)*
 
 > **Nguyên tắc biên soạn:** Tài liệu này **kế thừa trực tiếp** bối cảnh, phân tích vấn đề, bảng mục tiêu SMART, lộ trình dự kiến và danh sách bên liên quan đã thống nhất tại `01_tong_quan_va_muc_tieu.md` (không lặp lại nội dung của tệp `01`), tập trung xác lập ranh giới **Product Scope vs. Project Scope**, **In Scope vs. Out of Scope**, chi tiết hóa **Deliverables**, **Ràng buộc**, **Giả định**, **Tiêu chí nghiệm thu** và **Cơ chế kiểm soát thay đổi phạm vi**. Các thông số kỹ thuật hoặc nghiệp vụ chưa được nhóm chốt chính thức được đánh dấu rõ là **Đề xuất** hoặc **Giả định**.
 
@@ -231,9 +231,9 @@ Mọi đề xuất thêm, bớt hoặc điều chỉnh chức năng, sản phẩ
 
 | Vai trò | Họ và tên | Trạng thái | Ghi chú |
 | :--- | :--- | :---: | :--- |
-| BA (Người soạn thảo) | Nguyễn Thị Ngọc Khánh | Dự thảo (`v1.2`) | Đã đề xuất stack và baseline giả định; chờ xác nhận nội bộ |
-| PM (Nhóm trưởng) | Nguyễn Huy Hoàng | **Đề xuất Scope Baseline** | Chốt GĐ-01/GĐ-02/GĐ-06, WBS 28 gói và E=400h |
-| QA (Kiểm thử) | Nguyễn Thùy Dương | **Đề xuất chốt** | Giữ tiêu chí `MT1 >= 90%`, `MT2 >= 95%`/giới hạn mô phỏng |
-| DEV (Phát triển) | Nguyễn Duy Kiên | **Đề xuất chốt** | Xác nhận stack backend/frontend/CSDL |
-| DEV (Phát triển) | Nguyễn Đăng Quyền | **Cần xác nhận** | Xác nhận laptop/stack phát triển thực tế |
+| BA (Người soạn thảo) | Nguyễn Thị Ngọc Khánh | **Đã khóa nội bộ (`v1.3`)** | Giao diện, 28 gói WBS, tiêu chí nghiệm thu và ranh giới Out-of-Scope |
+| PM (Nhóm trưởng) | Nguyễn Huy Hoàng | **Đã khóa nội bộ** | Chốt GĐ-01/GĐ-02/GĐ-06, WBS 28 gói và Effort=400h |
+| QA (Kiểm thử) | Nguyễn Thùy Dương | **Đã khóa nội bộ** | Giữ tiêu chí `MT1 >= 90%`, `MT2 >= 95%`/giới hạn mô phỏng |
+| DEV (Phát triển) | Nguyễn Duy Kiên | **Đã khóa nội bộ** | Xác nhận stack backend/frontend/CSDL |
+| DEV (Phát triển) | Nguyễn Đăng Quyền | **Đã khóa nội bộ** | Chấp nhận giả định laptop/stack hiện tại và dùng CR khi thay đổi |
 | Giảng viên hướng dẫn | Đỗ Oanh Cường | *[Chờ góp ý/duyệt]* | Chưa tự động coi là đã được phê duyệt |
