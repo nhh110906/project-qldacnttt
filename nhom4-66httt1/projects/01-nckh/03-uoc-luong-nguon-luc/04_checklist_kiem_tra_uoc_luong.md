@@ -14,10 +14,10 @@
   - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` *(Đã có – `v1.1`)*
   - `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` *(Đã có – `v1.0`, commit `958635d`)*
   - `03-uoc-luong-nguon-luc/05_du_toan_chi_phi_va_ha_tang.md` *(Đã có – `v1.0`)*
-- **Phiên bản tài liệu:** `v1.0 – Tự kiểm tra Đợt 4 (Sơ bộ trước khi có tệp 03)`
-- **Ngày kiểm tra:** 12/12/2026
+- **Phiên bản tài liệu:** `v1.1 – Tự kiểm tra sau khi hoàn thiện Đợt 3 & đồng bộ GitHub Project #18`
+- **Ngày kiểm tra:** 28/12/2026
 
-> **Nguyên tắc tự kiểm tra trung thực (No Rubber-Stamping):** Tuân thủ yêu cầu của Nhiệm vụ 03 (*"không đánh dấu hình thức"*), bảng Checklist dưới đây chỉ đánh dấu `[x]` đối với các tiêu chí đã có **bằng chứng xác thực** trên các tệp đã đẩy lên nhánh `nhom4-66httt1` tại thời điểm `12/12/2026`. Các tiêu chí phụ thuộc tệp `03_danh_gia_va_can_bang_nguon_luc.md`, đồng bộ GitHub Projects hoặc commit còn thiếu của thành viên được giữ nguyên `[ ]` kèm danh sách đầu việc cần khắc phục rõ ràng.
+> **Nguyên tắc tự kiểm tra trung thực:** Bảng Checklist chỉ đánh dấu `[x]` đối với các tiêu chí đã có bằng chứng xác thực trên nhánh `nhom4-66httt1` và GitHub Project `#18`. Các mục còn thiếu dữ liệu xác nhận cá nhân từ thành viên được giữ nguyên `[ ]` kèm đầu việc cụ thể.
 
 ---
 
@@ -40,11 +40,11 @@
 
 | Nhóm tiêu chí | Mã tiêu chí | Đã đạt (`[x]`) | Chưa hoàn tất / Đạt một phần (`[ ]`) | Trạng thái nhóm |
 | :--- | :---: | :---: | :---: | :--- |
-| **Nhóm A – Phạm vi & Độ bao phủ** | `C01`–`C04` | **4 / 4** | 0 | **Đạt** *(lưu ý đồng bộ thêm số liệu sang tệp `05` & `#Issue`)* |
+| **Nhóm A – Phạm vi & Độ bao phủ** | `C01`–`C04` | **4 / 4** | 0 | **Đạt** *(đồng bộ thêm số liệu sang tệp `05`)* |
 | **Nhóm B – Phương pháp & Độ tin cậy** | `C05`–`C08` | **4 / 4** | 0 | **Đạt 100%** |
-| **Nhóm C – Năng lực & Cân bằng tải** | `C09`–`C12` | **1 / 4** | **3** (`C10`, `C11`, `C12`) | **Chờ tệp `03` (Hoàng) & bổ sung cấu hình laptop ở tệp `01`** |
-| **Nhóm D – Đồng bộ GitHub & Kỷ luật Git** | `C13`–`C15` | **1 / 3** | **2** (`C13`, `C14`) | **Chờ đồng bộ GitHub Projects & commit `[task03]` của PM Hoàng** |
-| **TỔNG CỘNG** | **`C01`–`C15`** | **10 / 15** | **5 / 15** | **Sẵn sàng đóng nốt 5 mục ngay sau Đợt 3** |
+| **Nhóm C – Năng lực & Cân bằng tải** | `C09`–`C12` | **2 / 4** | **2** (`C11`, `C12`) | **Chờ `DEV1` xác nhận Skill Matrix & cấu hình laptop thật ở tệp `01`** |
+| **Nhóm D – Đồng bộ GitHub & Kỷ luật Git** | `C13`–`C15` | **3 / 3** | 0 | **Đạt 100%** |
+| **TỔNG CỘNG** | **`C01`–`C15`** | **13 / 15** | **2 / 15** | **Chỉ còn 2 mục đạt một phần chờ xác nhận dữ liệu thực tế ở tệp `01`** |
 
 ---
 
@@ -96,22 +96,20 @@
   - **Minh chứng / Vị trí đối chiếu:** `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `4.2`–`4.3`): Cả 05 thành viên đã khai báo tách riêng giờ rảnh tuần bình thường (`3.0–3.5 h/tuần`) và giờ rảnh tuần thi/bận (`1.0–1.8 h/tuần`) sau khi trừ lịch học/bận cá nhân, phân bổ 02 tuần thi (Tuần 6 GĐ3 và Tuần 12 GĐ5) ra quỹ khả dụng từng giai đoạn (`PM: 100.00 h`, `BA: 100.00 h`, `DEV1: 100.00 h`, `DEV2: 100.00 h`, `QA: 100.00 h`, tổng `500.00 h`).
   - **Ghi chú theo dõi:** Khi có lịch thi chính thức của trường, nhóm xác nhận lại số thứ tự 02 tuần thi đang tạm giả định (Tuần 6 & Tuần 12).
 
-- [ ] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
-  - **Trạng thái hiện tại:** **Chưa đạt – Chờ tệp `03_danh_gia_va_can_bang_nguon_luc.md` (Đợt 3 – PM Hoàng).**
-  - **Minh chứng đối chiếu trước cân bằng:** Theo `02_bang_uoc_luong_pert_wbs.md` (Mục `5.2`):
-    - Toàn dự án trước cân bằng: **`DEV2` quá tải `103.5%`** (`103.52 h / 100.00 h`, vượt `3.52 h`), `DEV1` sát trần `93.9%`, trong khi `PM` `56.0%` và `QA` `63.2%` → chênh lệch Max–Min là **`47.5%`** (`> 20%`).
-    - Theo từng giai đoạn: quá tải cục bộ nặng ở GĐ `1.3` (`DEV2: 156.0%`, `DEV1: 137.2%`), GĐ `1.4` (`QA: 249.9%`), GĐ `1.1` (`PM: 167.1%`), GĐ `1.2` (`BA: 187.0%`, `DEV2: 112.4%`), GĐ `1.5` (`BA: 107.2%`).
-  - **Điều kiện đóng `[x]`:** PM hoàn thiện tệp `03` kèm bảng so sánh Trước – Sau cân bằng (`Resource Leveling` / `Resource Smoothing` / san tải RACI) bảo đảm 5/5 thành viên `≤ 100%` và chênh lệch `≤ 20%`.
+- [x] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
+  - **Minh chứng đối chiếu:** `03_danh_gia_va_can_bang_nguon_luc.md` (Mục `2.2`, `3.2`–`3.4`, `4.1`–`4.3`):
+    - **Trước cân bằng:** `DEV2` quá tải `103.5%` (`103.52 h / 100.00 h`), `DEV1` `93.9%`, `BA` `83.3%`, `QA` `63.2%`, `PM` `56.0%`; chênh lệch Max–Min `47.5 điểm %`, `7/25` ô giai đoạn × vai trò vượt `100%`.
+    - **Sau cân bằng:** `PM 81.8%` (`81.75 h`), `BA 84.5%` (`84.45 h`), `DEV1 81.9%` (`81.86 h`), `DEV2 80.0%` (`80.01 h`), `QA 71.9%` (`71.93 h`) — **`0/5` thành viên quá tải**, **`0/25` ô vượt `100%`**, chênh lệch Max–Min **`12.5 điểm %`** (`≤ 20%`), tổng Baseline giữ nguyên **`400.00 h`**.
 
 - [ ] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
-  - **Trạng thái hiện tại:** **Đạt một phần (70%) – Chờ xác nhận `DEV1` ở tệp `01` và phương án khắc phục chi tiết ở tệp `03`.**
-  - **Phần đã có minh chứng:** `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `3.2`–`3.3`) đã hoàn thành bảng `Skill Matrix` 10 kỹ năng (`K1`–`K10`) × 05 thành viên (thang 1–5), chỉ rõ **Skill Gap nghiêm trọng ở `K4` (SDK vân tay – TB `2.30/5`, `DEV1`/`DEV2` đều `2.0/5`)** và đánh giá rủi ro `SPOF` ở `K3`, `K6`.
-  - **Phần còn thiếu để đóng `[x]`:** (1) Nguyễn Đăng Quyền (`DEV1`) xác nhận lại cột điểm trong `01_co_cau...` Mục `3.2` (đang gắn cờ `[chờ xác nhận]`); (2) chốt kế hoạch `Pair Work` / `Backup` / quỹ giờ tự học SDK cụ thể cho từng gói bị ảnh hưởng trong `03_danh_gia_va_can_bang_nguon_luc.md`.
+  - **Trạng thái hiện tại:** **Đạt phần lớn – Chờ `DEV1` xác nhận lại điểm Skill Matrix tại tệp `01`.**
+  - **Phần đã có minh chứng:** `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `3.2`–`3.3`) hoàn thành `Skill Matrix` 10 kỹ năng (`K1`–`K10`) × 05 thành viên; `03_danh_gia_va_can_bang_nguon_luc.md` (Mục `5.1`–`5.4`) chỉ rõ Skill Gap `K4` (`G1`–`G4`), SPOF (`S1`–`S5`), kế hoạch `Pair Work`, `Backup`, tự học SDK sớm và `Fingerprint Simulator` dự phòng.
+  - **Phần còn thiếu để đóng `[x]`:** Nguyễn Đăng Quyền (`DEV1`) xác nhận lại cột điểm trong `01_co_cau_va_nang_luc_nguon_luc.md` Mục `3.2` (đang gắn cờ `[Chờ xác nhận lại]`).
 
 - [ ] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
-  - **Trạng thái hiện tại:** **Đạt một phần (75%) – Chờ bổ sung cấu hình laptop thật ở tệp `01` và tổng hợp đánh giá khả thi ở tệp `03`.**
-  - **Phần đã có minh chứng:** `05_du_toan_chi_phi_va_ha_tang.md` (Mục `2.1`–`2.4`, `4.1`–`4.3`) và `02_bang_uoc_luong_pert_wbs.md` (Mục `6.1`, `6.3`) đã lập yêu cầu phần cứng tối thiểu/khuyến nghị, kiểm soát nguồn dữ liệu tự thu thập có đồng thuận (`< 1 GB`, lưu nội bộ), dự trù phương án dự phòng `0 VNĐ` (100% mã nguồn mở, Colab/Kaggle Free Tier, Fingerprint Simulator theo `GĐ-02`, KB1 mượn thiết bị `92k–287.5k VNĐ`).
-  - **Phần còn thiếu để đóng `[x]`:** (1) 05 thành viên điền thông số laptop thật (CPU/RAM/GPU/HĐH) vào `01_co_cau...` Mục `5.1` (hiện đang `[Chờ bổ sung]`); (2) tổng hợp kết luận đánh giá khả thi hạ tầng – dữ liệu – ngân sách trong tệp `03`.
+  - **Trạng thái hiện tại:** **Đạt phần lớn – Chờ xác nhận cấu hình laptop thật của nhóm tại tệp `01`.**
+  - **Phần đã có minh chứng:** `05_du_toan_chi_phi_va_ha_tang.md` (Mục `2.1`–`2.4`, `4.1`–`4.3`), `02_bang_uoc_luong_pert_wbs.md` (Mục `6.1`, `6.3`) và `03_danh_gia_va_can_bang_nguon_luc.md` (Mục `6`) đã tổng hợp đầy đủ đánh giá khả thi phần cứng, Cloud GPU miễn phí (`Colab`/`Kaggle`), dữ liệu tự thu thập có đồng thuận (`< 1 GB`, lưu nội bộ), `Fingerprint Simulator` (`GĐ-02`) và phương án ngân sách `KB1`/`KB2`.
+  - **Phần còn thiếu để đóng `[x]`:** Các thành viên xác nhận thông số laptop thực tế (CPU/RAM/GPU/HĐH) tại Mục `5.1` & `6` của `01_co_cau_va_nang_luc_nguon_luc.md` (hiện còn cấu hình giả định/thiếu model máy) và chốt báo giá thiết bị tại gói `1.2.3`.
 
 ---
 
@@ -165,7 +163,7 @@ Bảng dưới đây đối chiếu tính nhất quán số liệu xuyên suốt
 ### 4.2. Kiểm tra tính toàn vẹn kho GitHub (`C15`)
 
 - **Nhánh hiện tại:** `nhom4-66httt1` *(chữ thường, đúng định dạng `<ten-nhom>-<ten-lop>`, không commit vào `main`)*.
-- **Phạm vi tệp thay đổi (`git diff --name-only main...HEAD`):** 100% nằm trong `nhom4-66httt1/` (`danhsachnhom.md`, `01-pham-vi-du-an/01..05`, `03-uoc-luong-nguon-luc/01, 02, 05` và tệp `04` này).
+- **Phạm vi tệp thay đổi (`git diff --name-only main...HEAD`):** 100% nằm trong `nhom4-66httt1/` (`danhsachnhom.md`, `01-pham-vi-du-an/01..05`, `02-github-projects/`, `03-uoc-luong-nguon-luc/01..05`, `04-lich-bieu-va-duong-gang/`).
 - **Tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`):** Nguyên vẹn, `0` thay đổi.
 - **Tệp rác bị cấm (`~$*`, `*.zip`, `node_modules/`, `.env`, `venv/`):** `0` tệp phát hiện.
 
@@ -173,15 +171,15 @@ Bảng dưới đây đối chiếu tính nhất quán số liệu xuyên suốt
 
 ## 5. Kế hoạch khắc phục để đạt 15/15 tiêu chí trước khi nộp bài
 
-Để nâng kết quả từ **`10/15`** lên **`15/15`** và đạt trọn vẹn thang điểm `10.0` của Nhiệm vụ 03, nhóm thực hiện 05 hành động sau theo thứ tự ưu tiên:
+Để nâng kết quả từ **`13/15`** lên **`15/15`** và đạt trọn vẹn thang điểm `10.0` của Nhiệm vụ 03, trạng thái các đầu việc như sau:
 
 | Ưu tiên | Tiêu chí liên quan | Công việc cần hoàn thiện | Người phụ trách | Trạng thái |
 | :-: | :-: | :--- | :---: | :-: |
-| **P1** | `C10`, `C11`, `C12`, `C14` | Hoàn thiện và push tệp `03_danh_gia_va_can_bang_nguon_luc.md` (cân bằng tải đưa `DEV2` từ `103.5%` về `≤ 100%`, giảm chênh lệch Max–Min từ `47.5%` về `≤ 20%`, lập phương án xử lý Skill Gap `K4` / SPOF và đánh giá khả thi hạ tầng/dữ liệu) bằng commit `[task03]`. | **PM** *(Hoàng)* | `[ ]` |
+| **P1** | `C10`, `C11`, `C12`, `C14` | Hoàn thiện và push tệp `03_danh_gia_va_can_bang_nguon_luc.md` (cân bằng tải đưa `DEV2` từ `103.5%` về `≤ 100%`, giảm chênh lệch Max–Min từ `47.5%` về `≤ 20%`, lập phương án xử lý Skill Gap `K4` / SPOF và đánh giá khả thi hạ tầng/dữ liệu) bằng commit `[task03]`. | **PM** *(Hoàng)* | `[x]` |
 | **P2** | `C13`, `C01` | Cập nhật `Estimate` (`E` PERT) và `Start Date`/`Target Date` sau cân bằng lên 28 Issues trên GitHub Projects (`66httt1-nhom4`); điền số `#Issue` thật thay cho `#TBD` tại Mục `2.2` tệp `02`. | **PM** *(Hoàng)* | `[x]` |
-| **P3** | `C11`, `C12`, `C09` | Cả 05 thành viên bổ sung cấu hình laptop thật (CPU/RAM/GPU) và xác nhận tuần thi vào Mục `4.2` & `5.1` tệp `01`; `DEV1` (Quyền) xác nhận lại cột điểm Skill Matrix ở Mục `3.2` tệp `01`. | **Cả nhóm** *(BA Khánh tổng hợp)* | `[ ]` |
+| **P3** | `C11`, `C12`, `C09` | Cả 05 thành viên bổ sung cấu hình laptop thật (CPU/RAM/GPU/HĐH) và xác nhận tuần thi vào Mục `4.2`, `5.1` & `6` tệp `01`; `DEV1` (Quyền) xác nhận lại cột điểm Skill Matrix ở Mục `3.2` tệp `01`. | **Cả nhóm** *(BA Khánh tổng hợp)* | `[ ]` |
 | **P4** | `C04` | Điền bảng giờ công PERT theo 5 giai đoạn × 5 vai trò (`C = 23.429.350 VNĐ`, dự phòng `3.514.403 VNĐ`, `BAC` KB1/KB2) từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05` để xóa thẻ `[Chờ tệp 02 PERT]`. | **QA** *(Dương)* | `[ ]` |
-| **P5** | `C10`–`C14` | Sau khi P1–P4 hoàn tất, rà soát lại tệp `04_checklist_kiem_tra_uoc_luong.md` lên bản **`v1.1`**, cập nhật đủ `[x]` cho `15/15` tiêu chí kèm mã commit `[task03]` của PM và ảnh/link minh chứng GitHub Projects. | **DEV2** *(Kiên)* | `[ ]` |
+| **P5** | `C10`–`C14` | Cập nhật tệp `04_checklist_kiem_tra_uoc_luong.md` lên bản `v1.1` (`13/15` đạt); sau khi xong `P3`, `P4` chốt đủ `15/15`. | **DEV2** *(Kiên)* | `[ ]` *(Đang ở `13/15`)* |
 
 ---
 
@@ -191,14 +189,15 @@ Bảng dưới đây đối chiếu tính nhất quán số liệu xuyên suốt
 
 | Phiên bản | Ngày | Người thực hiện | Nội dung thay đổi | Trạng thái |
 | :-: | :-: | :--- | :--- | :--- |
-| `v1.0` | 12/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Khởi tạo bản tự kiểm tra 15 tiêu chí Checklist (`C01`–`C15`) dựa trên hiện trạng thực tế các tệp `01`, `02`, `05` và lịch sử Git (`10/15` đạt, `5/15` ghi rõ tồn đọng chờ Đợt 3 & đồng bộ GitHub Projects). | **Sơ bộ Đợt 4** – *Chờ cập nhật `v1.1` sau khi PM push tệp `03`* |
+| `v1.0` | 12/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Khởi tạo bản tự kiểm tra 15 tiêu chí Checklist (`C01`–`C15`) dựa trên hiện trạng thực tế các tệp `01`, `02`, `05` và lịch sử Git (`10/15` đạt). | Đã cập nhật lên `v1.1` |
+| `v1.1` | 28/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Cập nhật theo kết quả thực tế tệp `03` (`958635d`), đồng bộ GitHub Project `#18` (`400.00 h`) và lịch sử commit `5/5` thành viên (`C10`, `C13`, `C14` đạt → **`13/15`**). | **Đạt `13/15`** – *Còn `P3` (`C11`, `C12`) và `P4` (`05`)* |
 
 ### 6.2. Xác nhận rà soát nội bộ nhóm
 
 | STT | Họ và tên | Vai trò | MSV | Trạng thái rà soát | Ngày xác nhận | Ghi chú |
 | :-: | :--- | :---: | :-: | :-: | :-: | :--- |
-| 1 | Nguyễn Huy Hoàng | PM | `2451160780` | *[Chờ hoàn thiện P1, P2]* | — | Hoàn thiện tệp `03` & đồng bộ GitHub Projects |
-| 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | *[Chờ hoàn thiện P3]* | — | Cập nhật cấu hình laptop & xác nhận `DEV1` tại tệp `01` |
-| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | *[Chờ xác nhận P3]* | — | Xác nhận cột Skill Matrix & cấu hình máy tại tệp `01` |
-| 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | **Đã lập bản tự kiểm tra `v1.0`** | 12/12/2026 | Người phụ trách chính tệp `04` (sẽ chốt `v1.1` sau Đợt 3) |
+| 1 | Nguyễn Huy Hoàng | PM | `2451160780` | **Đã hoàn thiện `P1` (`958635d`)** | 12/12/2026 | Đã hoàn tất tệp `03` cân bằng tải (`0/5` quá tải) |
+| 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | **Đã hoàn thiện tệp `01` (`da9add5`, `da89cfd`)** *(chờ tổng hợp `P3`)* | 21/12/2026 | Cần cập nhật cấu hình laptop thật & xác nhận `DEV1` tại tệp `01` |
+| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | **Đã lập PERT Đợt 1 (`f618d6c`)** *(chờ xác nhận `P3`)* | 11/12/2026 | Cần xác nhận cột Skill Matrix & cấu hình máy tại tệp `01` |
+| 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | **Đã cập nhật Checklist `v1.1` (`13/15` đạt)** | 28/12/2026 | Người phụ trách chính tệp `04` |
 | 5 | Nguyễn Thùy Dương | QA | `2451160764` | *[Chờ hoàn thiện P4]* | — | Đồng bộ số liệu nhân công `23.429.350 đ` từ tệp `02` sang tệp `05` |
