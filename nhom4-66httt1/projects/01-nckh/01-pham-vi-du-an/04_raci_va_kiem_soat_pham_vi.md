@@ -12,8 +12,9 @@
   - `nhom4-66httt1/projects/01-nckh/01-pham-vi-du-an/01_tong_quan_va_muc_tieu.md`
   - `nhom4-66httt1/projects/01-nckh/01-pham-vi-du-an/02_tuyen_bo_pham_vi.md`
   - `nhom4-66httt1/projects/01-nckh/01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md`
-- **Phiên bản tài liệu:** `v1.1 – Dự thảo (Draft)` *(Đã đối chiếu, đồng bộ với `02_tuyen_bo_pham_vi.md` bản `v1.1`)*
-- **Ngày lập:** 07/12/2026
+  - `nhom4-66httt1/projects/01-nckh/01-pham-vi-du-an/05_kiem_soat_thay_doi_pham_vi.md`
+- **Phiên bản tài liệu:** `v1.2 – Đề xuất chốt nội bộ (chờ xác nhận GVHD)`
+- **Ngày lập:** 07/12/2026 *(Cập nhật gần nhất: 28/12/2026)*
 
 
 
@@ -82,7 +83,7 @@ Cấu trúc phân rã công việc (WBS) được tổ chức thành **3 cấp**
 | **1.1.2** | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | `01_tong_quan_va_muc_tieu.md` | **A/R** | C | C | I | I | I |
 | **1.1.3** | Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Tiêu chí nghiệm thu) | `02_tuyen_bo_pham_vi.md` | **A** | **R** | C | C | C | C |
 | **1.1.4** | Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | `03_wbs_phan_ra_cong_viec.md` | **A** | C | **R** | C | C | I |
-| **1.1.5** | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | `04_raci_va_kiem_soat_pham_vi.md` | **A** | C | C | **R** | C | I |
+| **1.1.5** | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | `04_raci_va_kiem_soat_pham_vi.md`, `05_kiem_soat_thay_doi_pham_vi.md` | **A** | C | C | **R** | C | I |
 | **1.1.6** | Lập kế hoạch tiến độ (Gantt), Sổ đăng ký rủi ro & Chốt Scope Baseline | Kế hoạch tiến độ, Risk Register, Baseline được duyệt | **A/R** | R | C | C | C | C *(Duyệt)* |
 
 ### 3.2. Giai đoạn 2 (`1.2`): Khảo sát, Phân tích yêu cầu & Thiết kế hệ thống *(Tuần 3–4)*
@@ -305,7 +306,8 @@ Mọi yêu cầu thay đổi chính thức của dự án sau khi chốt Scope B
 
 | Mã CR | Ngày đề xuất | Người đề xuất | Tóm tắt nội dung thay đổi | Mã WBS ảnh hưởng | Phân loại | Trạng thái | Cấp phê duyệt | Ngày đóng | Phiên bản Baseline |
 | :-: | :-: | :--- | :--- | :-: | :-: | :-: | :--- | :-: | :-: |
-| *(Chưa phát sinh)* | — | — | *Baseline đang ở giai đoạn khởi tạo (Task 01); chưa có yêu cầu thay đổi chính thức sau chốt phạm vi.* | — | — | — | — | — | `v1.0` |
+| **`CR-01`** | 16/12/2026 | Nhóm mô phỏng Scope Creep (`#31`) | Đề xuất bổ sung điểm danh ra về (**Check-out**) cuối buổi học (phá vỡ `GĐ-05`) | `1.2.5`, `1.3.3`–`1.3.6`, `1.4.1`, `1.4.2` | **Mức 3 (13/15)** | **Từ chối (Closed – Not planned)** | CCB & PM (`@nhh110906`) | 16/12/2026 | `v1.2` *(giữ nguyên Baseline)* |
+| `CR-000` *(Minh họa)* | — | Nguyễn Đăng Quyền (`DEV1`) | Kích hoạt Fingerprint Simulator & so khớp vân tay 1–1 theo MSV khi thiết bị giao trễ (`GĐ-02`) | `1.2.3`, `1.3.4`, `1.4.3` | **Mức 2 (8/15)** | **Chấp thuận có điều kiện** *(mô phỏng)* | CCB nhóm | — | `v1.2` |
 
 ---
 
@@ -316,15 +318,15 @@ Mọi yêu cầu thay đổi chính thức của dự án sau khi chốt Scope B
 | Phiên bản | Ngày | Người thực hiện | Nội dung thay đổi | Trạng thái |
 | :-: | :-: | :--- | :--- | :--- |
 | `v1.0` | 07/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Khởi tạo tài liệu Ma trận trách nhiệm RACI (28 gói công việc WBS theo 5 giai đoạn) và Quy trình kiểm soát thay đổi phạm vi (Change Request 06 bước, phân tầng CCB, biểu mẫu CR và Change Log). | **Dự thảo (Draft)** |
-| `v1.1` | 07/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Đối chiếu và đồng bộ với `02_tuyen_bo_pham_vi.md` (`v1.1`): thống nhất ký hiệu phân hệ `F1`–`F9`, danh mục giả định `GĐ-01`–`GĐ-07`, tham chiếu quy trình CR 04 bước tại Mục 10.2 và tình huống minh họa chế độ mô phỏng `F6`. | **Dự thảo (Draft)** – *Chờ đồng bộ mã WBS với tệp 03 và cả nhóm xác nhận* |
-| `v1.2` | 21/12/2026 | Nhóm `nhom4-66httt1` | Đồng bộ Scope Baseline đề xuất: 28 gói WBS, E=400h, stack Python/FastAPI + React + PostgreSQL, Fingerprint Simulator và quy trình CR. | **Đề xuất chốt nội bộ – chờ xác nhận GVHD** |
+| `v1.1` | 07/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Đối chiếu và đồng bộ với `02_tuyen_bo_pham_vi.md` (`v1.1`): thống nhất ký hiệu phân hệ `F1`–`F9`, danh mục giả định `GĐ-01`–`GĐ-07`, tham chiếu quy trình CR 04 bước tại Mục 10.2 và tình huống minh họa chế độ mô phỏng `F6`. | Đã đồng bộ 28/28 mã WBS với tệp `03` |
+| `v1.2` | 21/12/2026 | Nhóm `nhom4-66httt1` | Đồng bộ Scope Baseline đề xuất: 28 gói WBS, E=400h, stack Python/FastAPI + React + PostgreSQL, Fingerprint Simulator và quy trình CR; cập nhật đầu ra `1.1.5` (`05_kiem_soat_thay_doi_pham_vi.md`) và Change Log (`CR-01` `#31`, `CR-000`). | **Đề xuất chốt nội bộ – chờ xác nhận GVHD** |
 
 ### 8.2. Bảng xác nhận rà soát nội bộ nhóm `nhom4-66httt1`
 
 | STT | Họ và tên | MSV | Vai trò | Trạng thái rà soát | Ngày xác nhận | Ghi chú |
 | :-: | :--- | :-: | :-: | :-: | :-: | :--- |
 | 1 | Nguyễn Huy Hoàng | `2451160780` | PM | *[Chờ xác nhận]* | — | Rà soát phân bổ RACI & quy trình phê duyệt CCB |
-| 2 | Nguyễn Thị Ngọc Khánh | `2451160797` | BA | *[Chờ xác nhận]* | — | Đối chiếu tính nhất quán với `02_tuyen_bo_pham_vi.md` |
+| 2 | Nguyễn Thị Ngọc Khánh | `2451160797` | BA | **Đã đồng bộ & rà soát** | 21/12/2026 | Đối chiếu `02_tuyen_bo_pham_vi.md` (commit `da9add5`) |
 | 3 | Nguyễn Đăng Quyền | `2451160818` | DEV1 | *[Chờ xác nhận]* | — | Đối chiếu khớp mã WBS với `03_wbs_phan_ra_cong_viec.md` |
 | 4 | Nguyễn Duy Kiên | `2451160799` | DEV2 | **Đã hoàn thiện bản thảo** | 07/12/2026 | Người soạn thảo chính tệp 04 |
 | 5 | Nguyễn Thùy Dương | `2451160764` | QA | *[Chờ xác nhận]* | — | Rà soát các gói kiểm thử & bước kiểm chứng đóng CR |
