@@ -75,8 +75,6 @@
 
 **Kiểm tra Baseline:** 28 gói WBS, 29 Issue thực thi do gói `1.1.5` tách thành `#5` và `#6`, tổng Effort `400.00 h`, khung lịch `2026-12-07` - `2027-02-28`.
 
----
-
 ## 2. Biểu đồ Gantt Mermaid
 
 Biểu đồ dưới đây hiển thị riêng từng gói WBS/Issue theo đúng ngày `Start date` và `Target date` của Schedule Baseline. Gói `1.1.5` được tách thành hai Issue `#5` và `#6`, đồng thời gói `#19` được đánh dấu là gói găng cần theo dõi.
