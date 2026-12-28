@@ -184,18 +184,20 @@ gantt
 
 ### 4.3. Phối hợp nén để đạt mục tiêu
 
-Mục tiêu: bù ít nhất `7 ngày`; phương án đề xuất:
+Mục tiêu: chuyển lịch baseline `256 ngày` về khung mục tiêu `84 ngày`; trường hợp trễ 7 ngày tại `#19` cần được bù riêng trên lịch sau khi tính lại CPM. Các mức rút sau đây chỉ là phương án đề xuất, chưa phải kết quả CPM đã kiểm chứng:
 
 1. Fast-track Backend/API - UI: rút `4 ngày`.
 2. Fast-track Test Plan - kiểm thử: rút `3–5 ngày`.
 3. Crashing Backend/API + Tích hợp: rút `2–3 ngày`.
 4. Xử lý song song PR và tài liệu cuối: rút `1–2 ngày`.
 
-Tổng mức rút ước tính: `10–14 ngày`, đủ để bảo toàn deadline `2027-02-28`.
+Tổng mức rút ước tính: `10–14 ngày` chỉ đủ để xây dựng phương án thử. Nó chưa thể chứng minh việc bảo toàn deadline `2027-02-28` hay rút lịch `256 ngày` xuống `84 ngày`.
+
+> **Trạng thái:** `[ ] Chưa chốt` — trước khi công bố Schedule Baseline sau nén, phải có bảng CPM mới ghi lại Duration, ES/EF/LS/LF/TF/FF, Đường găng mới, ngày kết thúc mới và xác suất đúng hạn.
 
 ---
 
-## 5. Đường tiến độ sau nén
+## 5. Đường tiến độ sau nén (phương án dự thảo - chưa tính lại CPM)
 
 | Dòng | Hành động | Gói liên quan | Kết quả |
 | :--- | :--- | :--- | :--- |
@@ -206,7 +208,7 @@ Tổng mức rút ước tính: `10–14 ngày`, đủ để bảo toàn deadlin
 | 5 | Chốt Pilot & tài liệu song song | `#26, #27, #28` | Tránh trễ cuối kỳ |
 | 6 | PR & demo theo checklist | `#29, #30` | Bàn giao đúng `2027-02-28` |
 
-**Mốc kiểm soát:** sau khi nén, PM cập nhật lại hoàn thành gói #19/#20 và kiểm tra TF các nhánh cận găng. Kết quả phải giữ Project duration không vượt `2027-02-28`.
+**Mốc kiểm soát:** sau khi chọn phương án nén, PM phải tính lại PDM/CPM, kiểm tra TF các nhánh cận găng và ghi nhận EF của gói kết thúc `#30`. Không coi phương án trên là đã đạt deadline khi chưa có phép tính và xác suất mới.
 
 ---
 
@@ -216,7 +218,7 @@ Tổng mức rút ước tính: `10–14 ngày`, đủ để bảo toàn deadlin
 
 Ảnh chụp màn hình Roadmap trên GitHub Project `#18` (`66httt1-nhom4`):
 
-![GitHub Roadmap - Schedule Baseline](images/roadmap.png)
+![GitHub Roadmap - Schedule Baseline](images/roadmap_schedule.png)
 
 
 ## 7. Phiếu phê duyệt và kiểm tra hoàn thiện
@@ -225,13 +227,13 @@ Tổng mức rút ước tính: `10–14 ngày`, đủ để bảo toàn deadlin
 | :--- | :--- | :---: |
 | Schedule Baseline | 28 gói WBS có ngày bắt đầu/kết thúc | `[x]` |
 | Truy vết Issue | Issue `#2`-`#30` khớp tệp 02 | `[x]` |
-| Gantt | Mermaid Gantt hiển thị đủ 5 giai đoạn | `[x]` |
+| Gantt baseline | Mermaid Gantt hiển thị đủ 28 gói và 5 giai đoạn | `[x]` |
 | Đường găng | Gói găng `#19, #21, #23, #24, #25, #26, #29, #30` được nêu | `[x]` |
 | Kịch bản trễ | Trễ `7 ngày` tại `#19` và tác động được mô tả | `[x]` |
-| Nén tiến độ | Có Fast-tracking và Crashing cụ thể | `[x]` |
+| Nén tiến độ | Phương án Fast-tracking/Crashing đã được đề xuất | `[ ] Chưa tính lại CPM` |
 | Minh chứng | Ảnh Roadmap lưu đúng thư mục và nhúng vào tài liệu | `[x]` |
 
-**Phiên bản tài liệu:** `v1.1 - Schedule Baseline đã khóa nội bộ`
+**Phiên bản tài liệu:** `v1.1 - Gantt baseline và phương án nén dự thảo`
 
 
-**Ngày khóa Baseline:** `2026-12-28`
+**Ngày rà soát:** `2026-12-28`
