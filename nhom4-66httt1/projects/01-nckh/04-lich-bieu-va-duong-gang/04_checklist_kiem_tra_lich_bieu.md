@@ -169,8 +169,8 @@
 | Số nhánh đường găng | Task 04 tệp `02`, Mục 3.2 | 02 nhánh (`CP1`, `CP2`) | Đã xác định |
 | Tổng thời lượng CPM hiện tại | Task 04 tệp `02`, Mục 4.2 | `256 ngày` | Vượt hạn 84 ngày |
 | Xác suất đúng hạn hiện tại | Task 04 tệp `02`, Mục 4.2 | Xấp xỉ `0.00%` | Chưa khả thi |
-| Gantt sau tối ưu | Tệp Task 04 `03` | Chưa có trong hồ sơ được kiểm tra | Chờ bổ sung |
-| Schedule Baseline cuối cùng | Tệp Task 04 `03` và GitHub Project | Chưa có bằng chứng | Chờ phê duyệt/đồng bộ |
+| Gantt sau tối ưu | Tệp Task 04 `03` | Đã có Mermaid Gantt 28 gói + 2 ảnh Roadmap (`roadmap_baseline.png`, `roadmap_critical_path.png`) | Đạt biểu đồ; chờ tính lại CPM sau nén |
+| Schedule Baseline cuối cùng | Tệp Task 04 `03` và GitHub Project `#18` | Đã đồng bộ ngày, Milestone & nhãn `critical-path` (`18` gói) | Đã đồng bộ GitHub |
 
 ---
 
@@ -180,7 +180,7 @@
 | :-: | :--- | :---: | :--- | :--- |
 | 1 | Tổng thời lượng hiện tại `256 ngày`, vượt hạn `84 ngày` | **Nghiêm trọng** | Xây dựng phương án Fast Tracking / Crashing có căn cứ; tính lại CPM và xác suất hoàn thành | PM, DEV1, DEV2 |
 | 2 | Các nhánh cận găng có thể trở thành đường găng sau khi nén | Cao | Rà soát lại `1.3.4`, `1.1.5`, `1.3.3`, `1.2.3 → 1.2.4`, `1.3.6` sau mỗi phương án nén | PM, DEV, QA |
-| 3 | Chưa có Gantt cuối cùng | Cao | Hoàn thiện tệp `03_bieu_do_gantt_va_toi_uu_tien_do.md`, thể hiện lịch trước/sau tối ưu và các mốc | PM |
+| 3 | Đồng bộ biểu đồ Gantt với CPM sau nén | Cao | Tính lại CPM sau nén và cập nhật `03_bieu_do_gantt_va_toi_uu_tien_do.md` nếu ngày tháng thay đổi | PM |
 | 4 | Nguy cơ lịch sau nén vượt năng lực thành viên | Cao | Đối chiếu tải theo tuần/giai đoạn với Task 03; không để `Utilization > 100%` | PM, BA, QA |
 | 5 | Tuần thi đang dựa trên giả định | Trung bình | Xác nhận lịch thi thực tế; nếu khác Tuần 6/Tuần 12 thì cập nhật Duration và CPM | Cả nhóm |
 | 6 | GitHub Projects chưa có minh chứng đồng bộ lịch sau tối ưu | Trung bình | Cập nhật Start Date, Target Date, Estimate, Milestone và kiểm tra lại Issue | PM, người phụ trách Issue |

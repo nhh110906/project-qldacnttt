@@ -68,7 +68,7 @@
     - `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `2.1`–`2.2`): Đủ 04 nhóm `RBS-1` (Nhân lực – `person-hours`), `RBS-2` (Hạ tầng & thiết bị – `GB RAM / Giờ GPU / Số thiết bị`), `RBS-3` (Phần mềm, công cụ & dữ liệu – `Tài khoản / GB / Bộ mẫu`), `RBS-4` (Ngân sách & dự phòng – `VNĐ`).
     - `02_bang_uoc_luong_pert_wbs.md` (Mục `1.3`, `2.3`, `2.6`, `6.1`–`6.3`): Dùng thống nhất `person-hours` cho nhân lực và tổng hợp riêng tài nguyên phi nhân sự + quy đổi dự toán (`C = 23.429.350 VNĐ`, `BAC` KB1/KB2).
     - `05_du_toan_chi_phi_va_ha_tang.md` (Mục `2`, `3`, `4`): Tách bạch chi phí thực chi tiền mặt (`Out-of-Pocket`) và chi phí nhân công quy đổi giả định (`Imputed Labor Cost`).
-  - **Ghi chú theo dõi:** Cần cập nhật các con số `C = 23.429.350 VNĐ` và `BAC` từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05` để xóa thẻ `[Chờ tệp 02 PERT]`.
+  - **Ghi chú theo dõi:** Đã cập nhật số liệu `C = 23.429.350 VNĐ` và `BAC` từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05`.
 
 ---
 
@@ -178,7 +178,7 @@ Bảng dưới đây đối chiếu tính nhất quán số liệu xuyên suốt
 | **P1** | `C10`, `C11`, `C12`, `C14` | Hoàn thiện và push tệp `03_danh_gia_va_can_bang_nguon_luc.md` (cân bằng tải đưa `DEV2` từ `103.5%` về `≤ 100%`, giảm chênh lệch Max–Min từ `47.5%` về `≤ 20%`, lập phương án xử lý Skill Gap `K4` / SPOF và đánh giá khả thi hạ tầng/dữ liệu) bằng commit `[task03]`. | **PM** *(Hoàng)* | `[x]` |
 | **P2** | `C13`, `C01` | Cập nhật `Estimate` (`E` PERT) và `Start Date`/`Target Date` sau cân bằng lên 28 Issues trên GitHub Projects (`66httt1-nhom4`); điền số `#Issue` thật thay cho `#TBD` tại Mục `2.2` tệp `02`. | **PM** *(Hoàng)* | `[x]` |
 | **P3** | `C11`, `C12`, `C09` | Cả 05 thành viên bổ sung cấu hình laptop thật (CPU/RAM/GPU/HĐH) và xác nhận tuần thi vào Mục `4.2`, `5.1` & `6` tệp `01`; `DEV1` (Quyền) xác nhận lại cột điểm Skill Matrix ở Mục `3.2` tệp `01`. | **Cả nhóm** *(BA Khánh tổng hợp)* | `[ ]` |
-| **P4** | `C04` | Điền bảng giờ công PERT theo 5 giai đoạn × 5 vai trò (`C = 23.429.350 VNĐ`, dự phòng `3.514.403 VNĐ`, `BAC` KB1/KB2) từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05` để xóa thẻ `[Chờ tệp 02 PERT]`. | **QA** *(Dương)* | `[ ]` |
+| **P4** | `C04` | Điền bảng giờ công PERT theo 5 giai đoạn × 5 vai trò (`C = 23.429.350 VNĐ`, dự phòng `3.514.403 VNĐ`, `BAC` KB1/KB2) từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05`. | **QA** *(Dương)* | `[x]` |
 | **P5** | `C10`–`C14` | Cập nhật tệp `04_checklist_kiem_tra_uoc_luong.md` lên bản `v1.1` (`13/15` đạt); sau khi xong `P3`, `P4` chốt đủ `15/15`. | **DEV2** *(Kiên)* | `[ ]` *(Đang ở `13/15`)* |
 
 ---

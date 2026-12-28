@@ -216,9 +216,15 @@ Tổng mức rút ước tính: `10–14 ngày` chỉ đủ để xây dựng ph
 
 ## 6. Ảnh minh chứng GitHub Roadmap
 
-Ảnh chụp màn hình Roadmap trên GitHub Project `#18` (`66httt1-nhom4`):
+Ảnh chụp màn hình **Roadmap View** trên GitHub Project `#18` (`66httt1-nhom4`), chế độ `Quarter`, sắp xếp theo `Start date`, ngày theo cặp `Start date` / `Target date`:
 
-![GitHub Roadmap - Schedule Baseline](images/roadmap_schedule.png)
+### 6.1. Toàn bộ 29 Issues In-Scope (`-label:out-of-scope`)
+
+![GitHub Roadmap - Schedule Baseline](images/roadmap_baseline.png)
+
+### 6.2. Nhóm 18 Issues thuộc Đường găng (`label:critical-path`)
+
+![GitHub Roadmap - Critical Path](images/roadmap_critical_path.png)
 
 
 ## 7. Phiếu phê duyệt và kiểm tra hoàn thiện

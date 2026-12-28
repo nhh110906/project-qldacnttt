@@ -124,16 +124,16 @@ Công thức tính cho từng giai đoạn $i \in \{1..5\}$ và vai trò $r$:
 
 $$\text{Chi phí nhân công}_{i, r} = \text{Giờ công kỳ vọng PERT}_{i, r} \times \text{Đơn giá quy đổi}_r$$
 
-Do **tệp `02_bang_uoc_luong_pert_wbs.md` chưa hoàn thiện**, bảng dưới đây thiết lập cấu trúc ánh xạ 1–1 với 05 giai đoạn WBS (`1.1`–`1.5`) và quỹ giờ khả dụng ở `01_co_cau_va_nang_luc_nguon_luc.md`, sẵn sàng điền số liệu ngay khi có `Expected Time (TE)`:
+Số liệu giờ công PERT kỳ vọng theo 05 giai đoạn × 05 vai trò được kế thừa trực tiếp từ `02_bang_uoc_luong_pert_wbs.md` (Mục `6.2`):
 
 | Giai đoạn WBS | Tuần | Gói công việc chính | `PM` *(60k/h)* | `BA` *(55k/h)* | `DEV1` *(65k/h)* | `DEV2` *(60k/h)* | `QA` *(50k/h)* | Tổng giờ công PERT *(giờ)* | Thành tiền quy đổi *(VNĐ)* |
-| :--- | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **1.1 Khởi tạo & Phạm vi** | 1–2 | `1.1.1`–`1.1.6` | `[TE_PM]` | `[TE_BA]` | `[TE_DEV1]` | `[TE_DEV2]` | `[TE_QA]` | **`[Tổng GĐ1]`** | **`[= Σ(TE × Giá)]`** |
-| **1.2 Khảo sát & Thiết kế** | 3–4 | `1.2.1`–`1.2.6` | `[TE_PM]` | `[TE_BA]` | `[TE_DEV1]` | `[TE_DEV2]` | `[TE_QA]` | **`[Tổng GĐ2]`** | **`[= Σ(TE × Giá)]`** |
-| **1.3 Dữ liệu & Xây dựng** | 5–8 | `1.3.1`–`1.3.7` | `[TE_PM]` | `[TE_BA]` | `[TE_DEV1]` | `[TE_DEV2]` | `[TE_QA]` | **`[Tổng GĐ3]`** | **`[= Σ(TE × Giá)]`** |
-| **1.4 Kiểm thử & Pilot** | 9–10 | `1.4.1`–`1.4.5` | `[TE_PM]` | `[TE_BA]` | `[TE_DEV1]` | `[TE_DEV2]` | `[TE_QA]` | **`[Tổng GĐ4]`** | **`[= Σ(TE × Giá)]`** |
-| **1.5 Tài liệu & Bàn giao** | 11–12 | `1.5.1`–`1.5.4` | `[TE_PM]` | `[TE_BA]` | `[TE_DEV1]` | `[TE_DEV2]` | `[TE_QA]` | **`[Tổng GĐ5]`** | **`[= Σ(TE × Giá)]`** |
-| **Tổng cộng (Baseline chưa dự phòng)** | **1–12** | **28 gói WBS** | **`[Σ PM]`** | **`[Σ BA]`** | **`[Σ DEV1]`** | **`[Σ DEV2]`** | **`[Σ QA]`** | **`[Tổng Giờ]`** | **`[Tổng Tiền Nhân Công]`** |
+| :--- | :-: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **1.1 Khởi tạo & Phạm vi** | 1–2 | `1.1.1`–`1.1.6` | 33.41 | 16.99 | 15.38 | 6.77 | 2.81 | **75.36** | **4.485.450** |
+| **1.2 Khảo sát & Thiết kế** | 3–4 | `1.2.1`–`1.2.6` | 3.13 | 37.39 | 11.78 | 22.47 | 0.00 | **74.82** | **4.358.150** |
+| **1.3 Dữ liệu & Xây dựng** | 5–8 | `1.3.1`–`1.3.7` | 1.10 | 4.95 | 54.87 | 62.39 | 4.95 | **128.23** | **7.895.700** |
+| **1.4 Kiểm thử & Pilot** | 9–10 | `1.4.1`–`1.4.5` | 4.38 | 2.56 | 7.37 | 7.37 | 49.97 | **71.51** | **3.823.350** |
+| **1.5 Tài liệu & Bàn giao** | 11–12 | `1.5.1`–`1.5.4` | 14.00 | 21.44 | 4.56 | 4.56 | 5.55 | **50.18** | **2.866.700** |
+| **Tổng cộng (Baseline chưa dự phòng)** | **1–12** | **28 gói WBS** | **56.02** | **83.33** | **93.96** | **103.56** | **63.28** | **400.00** | **23.429.350** |
 
 > **Điều kiện kiểm tra bắt buộc khi điền số từ `02_bang_uoc_luong_pert_wbs.md`:**
 > - Với mọi thành viên $r$ ở từng giai đoạn $i$, phải kiểm tra $\text{Giờ công PERT}_{i,r} \le \text{Available Hours}_{i,r}$ (từ Mục 4.3 của `01_co_cau_va_nang_luc_nguon_luc.md`) để đảm bảo không vượt ngưỡng tải (`Utilization ≤ 100%`).
@@ -173,10 +173,10 @@ Bảng tổng hợp dưới đây kết hợp toàn bộ các thành phần `RBS
 | :-: | :--- | :---: | :--- | :---: |
 | **A** | **Chi phí trực tiếp (Thiết bị thử nghiệm, in ấn, Pilot)** | Thực chi tiền mặt | Kịch bản 1: `~80.000 – 250.000 VNĐ` \| Kịch bản 2: `~330.000 – 1.750.000 VNĐ` | `[Chốt theo gói 1.2.3]` |
 | **B** | **Chi phí hạ tầng phần mềm, Cloud, bản quyền & dữ liệu** | Thực chi tiền mặt | `0 VNĐ` *(100% mã nguồn mở, máy cá nhân, lưu nội bộ)* | **Đã xác nhận** |
-| **C** | **Chi phí nhân công quy đổi giả định (28 gói WBS)** | Quy đổi học phần *(không chi tiền mặt)* | `23.405.000 VNĐ` *(400.00 h)* | **Đã khóa** |
-| **D** | **Quỹ dự phòng rủi ro (Contingency Reserve – 15%)** | Theo dõi tách riêng | - Dự phòng thực chi: `= 15% × A`<br>- Dự phòng nhân công quy đổi: `= 15% × C` | `[Tự động tính sau A, C]` |
+| **C** | **Chi phí nhân công quy đổi giả định (28 gói WBS)** | Quy đổi học phần *(không chi tiền mặt)* | `23.429.350 VNĐ` *(400.00 h)* | **Đã khóa** |
+| **D** | **Quỹ dự phòng rủi ro (Contingency Reserve – 15%)** | Theo dõi tách riêng | - Dự phòng thực chi: `= 15% × A`<br>- Dự phòng nhân công quy đổi: `3.514.403 VNĐ` *(60.00 h)* | **Đã khóa phần nhân công** |
 | **E1** | **TỔNG THỰC CHI TIỀN MẶT DỰ KIẾN (`A + B + 15%×A`)** | **Tiền mặt nhóm chi trả** | - **KB1:** `~92.000 – 287.500 VNĐ` *(~18k–58k/người)*<br>- **KB2:** `~379.500 – 2.012.500 VNĐ` *(~76k–403k/người)* | `[Chốt sau 1.2.3]` |
-| **E2** | **TỔNG GIÁ TRỊ DỰ TOÁN QUY ĐỔI (`BAC = A + B + C + D`)** | **Tổng BAC dự án CNTT** | `= E1 + 26.915.750 VNĐ` | **Đã khóa** |
+| **E2** | **TỔNG GIÁ TRỊ DỰ TOÁN QUY ĐỔI (`BAC = A + B + C + D`)** | **Tổng BAC dự án CNTT** | - **KB1:** `~27.035.753 – 27.231.253 VNĐ`<br>- **KB2:** `~27.323.253 – 28.956.253 VNĐ` *(`E1 + 26.943.753 VNĐ`)* | **Đã khóa** |
 
 ---
 
@@ -209,7 +209,7 @@ Liên kết trực tiếp với quy trình kiểm soát thay đổi phạm vi (`
 | STT | Đầu việc cần hoàn thiện | Nguồn cung cấp dữ liệu | Người phụ trách | Trạng thái |
 | :-: | :--- | :--- | :---: | :---: |
 | 1 | Điền cấu hình laptop thật của 05 thành viên và `Available Hours` | Mục 4.2, 4.3 & 5.1 của `01_co_cau_va_nang_luc_nguon_luc.md` | Cả nhóm (05 thành viên) | `[ ]` |
-| 2 | Hoàn thiện bảng ước lượng 3 điểm `PERT` (`O`, `M`, `P`, `TE`) cho 28 gói WBS | `02_bang_uoc_luong_pert_wbs.md` | Thành viên phụ trách tệp `02` | `[ ]` |
+| 2 | Hoàn thiện bảng ước lượng 3 điểm `PERT` (`O`, `M`, `P`, `TE`) cho 28 gói WBS | `02_bang_uoc_luong_pert_wbs.md` | Thành viên phụ trách tệp `02` | `[x]` |
 | 3 | Chốt Tech Stack, phương án mượn/mua đầu đọc vân tay USB và báo giá thực tế | Gói công việc `1.2.3` (Tuần 3) | `DEV1`, `DEV2`, `PM` | `[ ]` |
-| 4 | Cập nhật số giờ `TE` vào Bảng 3.2 và tính giá trị chính xác cho `C`, `D`, `E1`, `E2` | Liên kết tệp `02` → tệp `05` | `PM` & người phụ trách tệp `05` | `[ ]` |
-| 5 | Đối chiếu cân bằng nguồn lực (`Utilization ≤ 100%`) và rà soát Checklist Task 03 | `03_danh_gia_va_can_bang_nguon_luc.md`, `04_checklist_kiem_tra_uoc_luong.md` | Cả nhóm | `[ ]` |
+| 4 | Cập nhật số giờ `TE` vào Bảng 3.2 và tính giá trị chính xác cho `C`, `D`, `E1`, `E2` | Liên kết tệp `02` → tệp `05` | `PM` & người phụ trách tệp `05` | `[x]` |
+| 5 | Đối chiếu cân bằng nguồn lực (`Utilization ≤ 100%`) và rà soát Checklist Task 03 | `03_danh_gia_va_can_bang_nguon_luc.md`, `04_checklist_kiem_tra_uoc_luong.md` | Cả nhóm | `[x]` |
