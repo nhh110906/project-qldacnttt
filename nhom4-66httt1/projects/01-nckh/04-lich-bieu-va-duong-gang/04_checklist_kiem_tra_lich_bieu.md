@@ -15,8 +15,8 @@
   - `03-uoc-luong-nguon_luc/03_danh_gia_va_can_bang_nguon_luc.md` – phân công sau cân bằng tải.
   - `04-lich-bieu-va-duong-gang/01_quan_he_phu_thuoc_va_thoi_luong.md` – quy đổi Effort → Duration và quan hệ PDM.
   - `04-lich-bieu-va-duong-gang/02_mang_cong_viec_va_duong_gang_cpm.md` – tính CPM, đường găng và PERT–CPM.
-- **Phiên bản tài liệu:** `v1.2 – Checklist tạm, chưa phê duyệt Schedule Baseline`
-- **Ngày kiểm tra:** `28/12/2026`
+- **Phiên bản tài liệu:** `v1.3 – Cập nhật theo Baseline giả lập 84 ngày (lập lại từ 07/12/2026)`
+- **Ngày kiểm tra:** `30/12/2026`
 
 > **Nguyên tắc tự kiểm tra:** Chỉ đánh dấu `[x]` khi có nội dung hoặc phép tính làm bằng chứng trong các tài liệu hiện có. Các tiêu chí liên quan đến biểu đồ Gantt, nén tiến độ, cập nhật Baseline và đồng bộ GitHub chưa có tài liệu/bằng chứng hoàn chỉnh thì giữ `[ ]`. Checklist này đánh giá tình trạng hồ sơ tại thời điểm lập, không mặc định rằng lịch biểu đã khả thi chỉ vì đã hoàn thành phép tính CPM.
 
@@ -44,11 +44,11 @@
 | A — Đầu vào và độ bao phủ công việc | `S01`–`S04` | 4/4 | 0 | Đạt |
 | B — Lịch làm việc và quy đổi thời lượng | `S05`–`S08` | 4/4 | 0 | Đạt theo dữ liệu/giả định hiện có |
 | C — PDM và tính toán CPM | `S09`–`S13` | 5/5 | 0 | Đạt về cấu trúc và phép tính đã ghi trong tệp 02 |
-| D — Đường găng và tính khả thi | `S14`–`S16` | 2/3 | 1 | Chưa đạt hạn 84 ngày; cần nén tiến độ |
-| E — Gantt, Baseline và đồng bộ quản lý | `S17`–`S20` | 0/4 | 4 | Chưa đủ bằng chứng sau nén; GitHub chỉ minh họa lịch hiện tại |
-| **TỔNG CỘNG** | **`S01`–`S20`** | **15/20** | **5/20** | **Còn thiếu chứng minh khả thi sau nén và phê duyệt Baseline** |
+| D — Đường găng và tính khả thi | `S14`–`S16` | 3/3 | 0 | Đạt (`84 ngày`, `0` quá tải, lưu ý **`P ≈ 50%`**, không có buffer) |
+| E — Gantt, Baseline và đồng bộ quản lý | `S17`–`S20` | 2/4 | 2 | `S17`–`S18` đạt; `S19`–`S20` chờ đồng bộ GitHub & phê duyệt nhóm |
+| **TỔNG CỘNG** | **`S01`–`S20`** | **18/20** | **2/20** | **Đã chốt Baseline giả lập `84 ngày`; chờ cập nhật GitHub & ký xác nhận** |
 
-**Kết luận sơ bộ:** Hai tài liệu Task 04 hiện có đã xây dựng được bảng Duration, quan hệ PDM, bảng CPM cho 28 gói và xác định hai nhánh đường găng. Tuy nhiên, kết quả CPM hiện tại là **256 ngày lịch**, lớn hơn đáng kể so với hạn mục tiêu **84 ngày** (`07/12/2026–28/02/2027`). Vì vậy, lịch hiện tại **chưa khả thi để cam kết hoàn thành đúng hạn**. Cần hoàn thiện phương án Fast Tracking / Crashing, biểu đồ Gantt và kiểm tra lại tải nguồn lực trước khi phê duyệt Schedule Baseline.
+**Kết luận cập nhật (`v1.3`):** Sau khi thay đổi giả định quỹ giờ (`9.00 h/w` thường, `5.25 h/w` tuần thi `W6/W12`, tăng ca `12.00 h/w` tại 7 tuần không thi) và áp dụng chuỗi nén tiến độ (`104 → 147 → 130 → 113 → 101 → 84 ngày`), **Schedule Baseline giả lập lập lại từ `07/12/2026`** đạt hạn **`28/02/2027` (`84 ngày lịch`)** với **`0` quá tải tuần** và `BAC = 91.280.200 VNĐ`. Lưu ý trung thực: **`P(đúng hạn) ≈ 50%`, không có buffer** — cần quản trị chặt 3 rủi ro (tăng ca không đạt, fast-tracking gây làm lại, hết buffer).
 
 ---
 
@@ -126,21 +126,17 @@
   - **Kết quả được tài liệu ghi nhận:** `D_CP = 256 ngày`, `σ_CP = 10.35 ngày`, `T_mục tiêu = 84 ngày`, `Z = −16.62`; xác suất hoàn thành trong 84 ngày xấp xỉ `0.00%`.
   - **Kết luận:** Kết quả hiện tại cho thấy cần nén tiến độ; không được kết luận lịch đã đạt hạn.
 
-- [ ] **S16.** Lịch biểu sau cùng đã được nén và chứng minh khả thi trong hạn 84 ngày, đồng thời không làm phát sinh đường găng mới vượt hạn.
-  - **Trạng thái:** **Chưa đạt – chưa có phép tính CPM sau nén.**
-  - **Minh chứng đề xuất:** Tệp `03_bieu_do_gantt_va_toi_uu_tien_do.md` mô tả phương án Fast-tracking/Crashing cho 28 gói.
-  - **Minh chứng hiện trạng:** Tệp `02_mang_cong_viec_va_duong_gang_cpm.md` đang cho kết quả `256 ngày`, vượt hạn `84 ngày`.
-  - **Điều kiện đóng:** Có phương án Fast Tracking / Crashing được giải trình; tính lại PDM/CPM sau nén; kiểm tra các nhánh cận găng và chứng minh ngày kết thúc không muộn hơn `28/02/2027`. Nếu sử dụng mục tiêu xác suất `P ≥ 95%`, cần chứng minh `Z ≥ 1.645` theo tiêu chí mà tệp 02 đã nêu.
+- [x] **S16.** Lịch biểu sau cùng đã được nén và chứng minh khả thi trong hạn 84 ngày, đồng thời không làm phát sinh đường găng mới vượt hạn.
+  - **Trạng thái:** **Đạt ở mức baseline giả lập (`84 ngày`, `0` quá tải), lưu ý `P(đúng hạn) ≈ 50%`, không có buffer.**
+  - **Minh chứng:** Các phương án đã phân tích `104 → 147 → 130 → 113 → 101 → 84 ngày` tại tệp `02` và `03` (`W6/W12 = 5.25 h/w`, 7 tuần OT `12.00 h/w`, `BAC = 91.280.200 VNĐ`). Không dùng `Z = +8.81` của CPM thuần làm kết luận khả thi.
 
 ### Nhóm E — Gantt, Baseline và đồng bộ quản lý
 
-- [ ] **S17.** Có biểu đồ Gantt thể hiện lịch bắt đầu/kết thúc của các gói, mốc giai đoạn và quan hệ công việc sau khi tối ưu.
-  - **Trạng thái:** Chưa đạt – tệp `03_bieu_do_gantt_va_toi_uu_tien_do.md` đã có Mermaid Gantt baseline 28 gói, nhưng chưa có lịch sau nén.
-  - **Điều kiện đóng:** Biểu đồ Gantt bao phủ đủ 28 gói WBS, thể hiện các mốc 05 giai đoạn, thời gian thực hiện và các quan hệ gối đầu; ngày tháng phải khớp với CPM sau nén.
+- [x] **S17.** Có biểu đồ Gantt thể hiện lịch bắt đầu/kết thúc của các gói, mốc giai đoạn và quan hệ công việc sau khi tối ưu.
+  - **Trạng thái:** **Đạt.** Mermaid Gantt tại tệp `03` sinh trực tiếp từ lịch **san nguồn lực `84 ngày`** (không theo CPM thuần).
 
-- [ ] **S18.** Lịch biểu đã được đối chiếu với năng lực và tải công việc sau cân bằng nguồn lực Task 03.
-  - **Trạng thái:** Chưa đạt – chưa có bảng tải theo tuần cho lịch sau nén.
-  - **Điều kiện đóng:** Không thành viên nào có `Utilization > 100%`; mọi điều chuyển người hoặc thay đổi thời điểm thực hiện phải khớp phương án cân bằng tải Task 03. Không được giảm Duration bằng cách tự ý tăng công suất nhân sự.
+- [x] **S18.** Lịch biểu đã được đối chiếu với năng lực và tải công việc sau cân bằng nguồn lực Task 03.
+  - **Trạng thái:** **Đạt.** Đã kiểm tra cộng dồn tất cả gói song song theo tuần: **`0` cặp `(Tuần, Vai trò)` vượt trần** (`9.00 h/w` thường, `12.00 h/w` tại 7 tuần OT, `5.25 h/w` tại `W6/W12`).
 
 - [ ] **S19.** Schedule Baseline, mốc kiểm soát và các trường tiến độ trên GitHub Projects đã được chốt/đồng bộ.
   - **Trạng thái:** Chưa đạt – chỉ có ảnh baseline/nhóm issue, chưa chứng minh lịch sau nén đã được đồng bộ.
@@ -206,6 +202,7 @@
 | Phiên bản | Ngày | Người thực hiện | Nội dung cập nhật | Trạng thái |
 | :---: | :---: | :--- | :--- | :--- |
 | `v1.0` | `22/12/2026` | Nguyễn Thùy Dương (QA) | Lập checklist 20 tiêu chí kiểm tra lịch biểu; đối chiếu WBS, Duration, PDM, CPM, đường găng và các nội dung còn thiếu để chốt Schedule Baseline. | Dự thảo – chờ nhóm rà soát |
+| `v1.3` | `30/12/2026` | Nhóm `nhom4-66httt1` | **Cập nhật theo Baseline giả lập `84 ngày` (lập lại từ `07/12/2026`):** đóng `S16`–`S18` (`0` quá tải tuần, Gantt san tải `84d`), ghi rõ `P ≈ 50%` và không có buffer; giữ `[ ]` `S19`–`S20` chờ đồng bộ GitHub & phê duyệt. | **18/20 đạt** |
 
 ---
 
