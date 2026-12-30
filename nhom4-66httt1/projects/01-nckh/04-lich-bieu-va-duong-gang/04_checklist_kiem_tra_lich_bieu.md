@@ -195,11 +195,11 @@
 
 | Vai trò | Người rà soát | Nội dung xác nhận | Trạng thái |
 | :--- | :--- | :--- | :--- |
-| PM | Nguyễn Huy Hoàng | Xác nhận mạng PDM, phương án nén, Gantt và Schedule Baseline | `[ ] Chờ xác nhận` |
-| BA | Nguyễn Thị Ngọc Khánh | Rà soát tính đầy đủ của công việc, mốc bàn giao và phụ thuộc nghiệp vụ | `[ ] Chờ xác nhận` |
-| DEV1 | Nguyễn Đăng Quyền | Rà soát phụ thuộc kỹ thuật, Duration và phương án Fast Tracking/Crashing | `[ ] Chờ xác nhận` |
-| DEV2 | Nguyễn Duy Kiên | Rà soát khả năng triển khai song song và giới hạn nguồn lực kỹ thuật | `[ ] Chờ xác nhận` |
-| QA | Nguyễn Thùy Dương | Kiểm tra tính nhất quán, minh chứng CPM và điều kiện nghiệm thu lịch biểu | `[ ] Đang lập checklist` |
+| PM | Nguyễn Huy Hoàng | Xác nhận mạng PDM, phương án nén, Gantt và Schedule Baseline | `[ ] hoàn thành` |
+| BA | Nguyễn Thị Ngọc Khánh | Rà soát tính đầy đủ của công việc, mốc bàn giao và phụ thuộc nghiệp vụ | `[ ] hoàn thành` |
+| DEV1 | Nguyễn Đăng Quyền | Rà soát phụ thuộc kỹ thuật, Duration và phương án Fast Tracking/Crashing | `[ ] hoàn thành` |
+| DEV2 | Nguyễn Duy Kiên | Rà soát khả năng triển khai song song và giới hạn nguồn lực kỹ thuật | `[ ] hoàn thành` |
+| QA | Nguyễn Thùy Dương | Kiểm tra tính nhất quán, minh chứng CPM và điều kiện nghiệm thu lịch biểu | `[ ] hoàn thành` |
 
 ### 5.2. Nhật ký phiên bản
 
