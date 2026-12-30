@@ -297,8 +297,76 @@ $$\sigma_{D,i} = \left(\dfrac{\sigma_{E,i}}{\text{Quỹ giờ khả dụng/tuầ
 
 ## 5. Đầu vào bàn giao cho Bước 6 & Bước 7 (`03_bieu_do_gantt_va_toi_uu_tien_do.md`)
 
-1. **Tâm điểm kịch bản trễ 7 ngày (Bước 6.1):** Chọn gói **`1.3.5` – Phát triển Backend/API nghiệp vụ (`F1`–`F4`, `F7`–`F9`)**, vì đây là gói kỹ thuật nằm trên Đường găng có độ lệch chuẩn lớn nhất ($\sigma_D = 5.96\text{ ngày}$, $D = 52\text{ ngày}$). Nếu `1.3.5` trễ 7 ngày do lỗi tích hợp API / xử lý dữ liệu hoặc trùng lịch thi Tuần 6, $D_{CP}$ tăng từ `256` lên **`263 ngày`** ($Z = -17.30$).
-2. **Mục tiêu nén tiến độ (Bước 6.2 & 6.3):** Cần rút tổng Đường găng từ `256 ngày` (và xử lý thêm kịch bản trễ `+7 ngày`) xuống **$\le 84\text{ ngày}$**, đồng thời kiểm tra lại các nhánh cận găng **`1.3.4` ($TF = 13\text{d}$)**, **`1.1.5` ($TF = 14\text{d}$)**, **`1.3.3` ($TF = 17\text{d}$)**, **`1.2.3 → 1.2.4` ($TF = 19\text{d}$)** và **`1.3.6` ($TF = 20\text{d}$)** để tránh phát sinh Đường găng mới vượt hạn `84 ngày`, và bảo đảm không thành viên nào có `Utilization > 100%`.
+### 5.1. Kịch bản trễ 7 ngày
+
+Gói `1.3.5` – Phát triển Backend/API nghiệp vụ (`F1`–`F4`, `F7`–`F9`) được chọn làm tâm điểm vì nó nằm trên Đường găng và có độ lệch chuẩn lớn nhất ($\sigma_D = 5.96\text{ ngày}$).
+
+- Duration trước khi trễ: `D(1.3.5) = 52 ngày`.
+- Giả định trễ: `+7 ngày`.
+- Nếu trễ xảy ra mà không có phục hồi: Duration mới là `D(1.3.5) = 59 ngày`.
+- Tổng thời lượng CPM có thể tăng tương ứng trên các chuỗi găng phụ thuộc gói này.
+- Chưa được ghi là `263 ngày` hay sử dụng trong thống kê PERT–CPM sau nén cho đến khi chạy lại duyệt xuôi, duyệt ngược và xác định Đường găng mới.
+
+Các tác động cần theo dõi:
+
+1. `1.3.5 → 1.3.7` làm dịch thời điểm tích hợp.
+2. `1.3.7 → 1.4.2/1.4.3` làm dịch các gói kiểm thử chức năng và độ chính xác.
+3. `1.4.4 → 1.4.5` làm dịch sửa lỗi, Regression và Pilot Test.
+4. `1.5.1/1.5.2/1.5.3/1.5.4` có thể dịch ngày bàn giao cuối.
+
+### 5.2. Phương án áp dụng Fast-tracking
+
+| Cặp gói | Cách thực hiện | Gói thay đổi Duration/Quan hệ | Rủi ro |
+| :--- | :--- | :--- | :--- |
+| `1.3.5 (#19) ↔ 1.3.6 (#20)` | Chốt API Contract sớm; Backend tạo API stub; FE phát triển giao diện bằng dữ liệu giả | Gối đầu giai đoạn triển khai `#20` trước khi `#19` kết thúc | Giao diện có thể cần điều chỉnh khi API thay đổi |
+| `1.3.5 (#19) ↔ 1.3.7 (#21)` | Tích hợp từng module khi API/Backend đã ổn định cục bộ; không chờ toàn bộ `#19` đóng | Cho phép `#21` bắt đầu từng phần trước EF gốc của `#19` | Tăng nhu cầu Code Review, môi trường test và quản lý xung đột |
+| `1.4.1 (#22) → 1.4.2/#24 (#23/#24)` | `#22` chuẩn bị Test Plan, Test Case và Test Data trước; QA bắt đầu test ngay khi có module đạt cổng chấp nhận | Dời `#23/#24` sớm hơn baseline và chạy theo từng release thay vì chờ toàn bộ tích hợp | Lỗ hổng test do module chưa ổn định; cần Regression sau |
+
+Fast-tracking không làm tăng Effort Baseline `400.00 h`; nó thay đổi thứ tự/cách chồng lịch. Hiệu quả nén phải được ghi vào quan hệ PDM và tính lại toàn bộ ES/EF/LS/LF/TF/FF.
+
+### 5.3. Phương án áp dụng Crashing
+
+Gói cần được crashing là `1.3.5 – #19` vì nằm trên Đường găng và bị trễ tiềm tàng `7 ngày`.
+
+| Vai trò | Hành động Crashing | Mục tiêu |
+| :--- | :--- | :--- |
+| `DEV2` | Chủ trì triển khai API nghiệp vụ, module cốt lõi và sửa lỗi backend ưu tiên P1/P2 | Rút thời gian chờ phát triển |
+| `PM` | Hỗ trợ đánh giá API Contract, phân luồng task, tháo gỡ tài nguyên, tổ chức Daily Integration Review | Giảm thời gian chờ quyết định và chờ merge |
+| `DEV1` | Hỗ trợ kiểm tra tích hợp AI/SDK và cung cấp mock dữ liệu/API kịch bản test | Bắt đầu tích hợp sớm hơn |
+| `QA` | Dựng Test Data, Test Case và kiểm tra cổng acceptance song song | Phát hiện lỗi sớm, giảm vòng Regression |
+
+Crashing được áp dụng có kiểm soát:
+
+1. Không thêm chức năng ngoài Scope.
+2. Không coi việc tăng người hỗ trợ tự động làm giảm Duration; số ngày rút ngắn phải có căn cứ.
+3. Sau khi đề xuất giảm Duration của `#19`, phải chạy lại Forward/Backward Pass.
+4. Không làm thành viên nào vượt `Utilization > 100%`.
+
+### 5.4. Giả định lập kế hoạch sau nén
+
+Để có lịch sau nén cụ thể, nhóm phải ghi lại từng quyết định bằng bảng sau trong tệp `03`:
+
+| Gói | Duration gốc | Nén áp dụng | Duration đề xuất | Căn cứ | Kết quả CPM sau nén |
+| :--- | ---: | :--- | ---: | :--- | :--- |
+| `1.3.5 (#19)` | `52 ngày` | Fast-tracking + Crashing `DEV2/PM/DEV1/QA` | `[Số ngày sau rà soát]` | `[API Contract, cặp hỗ trợ, tải nguồn lực]` | `[ ] Chưa tính` |
+| `1.3.6 (#20)` | `28 ngày` | Fast-tracking cùng `#19` | `[Số ngày sau rà soát]` | `[API stub/UI mock]` | `[ ] Chưa tính` |
+| `1.3.7 (#21)` | `13 ngày` | Tích hợp từng phần cùng `#19` | `[Số ngày sau rà soát]` | `[Tích hợp theo module]` | `[ ] Chưa tính` |
+| `1.4.1 (#22)` | `35 ngày` | Chuẩn bị sớm Test Plan/Data/Case | `[Ngày bắt đầu mới]` | `[Test-first]` | `[ ] Chưa tính` |
+| `1.4.2 (#23)` | `15 ngày` | Bắt đầu sớm sau cổng module chấp nhận | `[Ngày bắt đầu/kết thúc mới]` | `[Tích hợp từng phần]` | `[ ] Chưa tính` |
+| `1.4.3 (#24)` | `15 ngày` | Bắt đầu sớm cùng Test Data và môi trường test | `[Ngày bắt đầu/kết thúc mới]` | `[Test-first]` | `[ ] Chưa tính` |
+
+> **Chưa được công nhận `256 → 84 ngày` hoặc `263 → 84 ngày` chỉ qua ước tính.** Phải tính lại toàn bộ mạng PDM sau nén; nếu $\max(EF) \le 84$ ngày thì soạn Gantt sau nén và xác nhận Baseline. Nếu `>84` ngày, tiếp tục nén các gói găng khác hoặc lập Change Request/do điều chỉnh phạm vi theo cơ chế được phê duyệt.
+
+### 5.5. Điều kiện phê duyệt lịch sau nén
+
+Lịch sau nén chỉ được coi là khả thi khi đồng thời đáp ứng:
+
+1. CPM sau nén có $D_{CP(\text{sau nén})} \le 84$ ngày.
+2. Ngày kết thúc EF của `1.5.4` không muộn `2027-02-28`.
+3. Các nhánh cận găng `1.3.4`, `1.1.5`, `1.3.3`, `1.2.3 → 1.2.4` và `1.3.6` được tính lại.
+4. Không thành viên nào có `Utilization > 100%`.
+5. Không phát sinh Gold Plating hoặc Scope Creep.
+6. PM, BA, DEV1, DEV2 và QA xác nhận lịch và bằng chứng được lưu.
 
 ---
 
@@ -307,3 +375,4 @@ $$\sigma_{D,i} = \left(\dfrac{\sigma_{E,i}}{\text{Quỹ giờ khả dụng/tuầ
 | Phiên bản | Ngày | Người thực hiện | Nội dung | Trạng thái |
 | :-: | :-: | :--- | :--- | :--- |
 | `v1.0` | 21/12/2026 | Nguyễn Đăng Quyền (`DEV1` – MSV `2451160818`) | Hoàn thiện tính toán CPM 28 gói WBS (`ES`, `EF`, `LS`, `LF`, `TF`, `FF`), sơ đồ mạng PDM Mermaid `flowchart LR` tô nổi bật 2 đường găng song song (`1.4.2`/`1.4.3`), bảng nhánh cận găng và tính toán PERT–CPM (`σ_CP = 10.35 ngày`, `Z = -16.62`). | **Đã hoàn thiện bản thảo** – *Sẵn sàng chuyển sang Bước 6 & 7 tại tệp `03`* |
+| `v1.1` | 28/12/2026 | Nguyễn Đăng Quyền (`DEV1`) phối hợp Nhóm `nhom4-66httt1` | Bổ sung phương án Fast-tracking (`#19 ↔ #20`, `#19 ↔ #21`, `#22` sớm với `#23/#24`) và Crashing (`DEV2/PM` hỗ trợ `#19`) cho kịch bản trễ 7 ngày. Các giá trị Duration sau nén và CPM sau nén được ghi là chờ tính lại, không được giả định đã đạt hạn 84 ngày. | **Đang chuyển sang Bước 6 & 7** – *Chờ CPM sau nén, tải nguồn lực và xác nhận nhóm* |

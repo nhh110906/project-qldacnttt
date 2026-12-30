@@ -20,7 +20,7 @@
 
 > **Lưu ý về tính trung thực dữ liệu:** Điểm kỹ năng (`K1`–`K10`) và quỹ giờ rảnh/tuần được cập nhật từ số liệu khảo sát nội bộ nhóm (Đợt 0). Các điểm còn thiếu hoặc cần rà soát lại gồm:
 > 1. Trong phiếu khảo sát gửi về, mục thành viên DEV thứ hai bị ghi nhầm tên thành `Nguyễn Thị Ngọc Khánh _DEV` — tạm ánh xạ vào **Nguyễn Đăng Quyền (`DEV1`)** theo `danhsachnhom.md` và gắn cờ `[Cần DEV1 xác nhận lại]`.
-> 2. Các thành viên đã cung cấp mức giờ rảnh khi bận/thi nhưng chưa ghi số thứ tự tuần thi cụ thể (`Tuần mấy?`) — bảng tổng hợp theo 5 giai đoạn tạm áp dụng **giả định 02 tuần thi** (01 tuần thi giữa kỳ ở GĐ 3 – Tuần 6 và 01 tuần thi cuối kỳ ở GĐ 5 – Tuần 12) với `Focus Factor = 0.75` *(đề xuất trong dải 0.70–0.80)*.
+> 2. **Giả định mới về quỹ giờ (cập nhật `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: tuần bình thường rảnh **`12.0 h/tuần`**, tuần bận/thi rảnh **`7.0 h/tuần`** (tạm giả định 02 tuần thi: giữa kỳ tại GĐ 3 – **Tuần 6** và cuối kỳ tại GĐ 5 – **Tuần 12**), với `Focus Factor = 0.75` → khả dụng **`9.00 h/tuần thường`** và **`5.25 h/tuần thi`**. *(Thay thế giả định cũ `3.0–3.5 h/tuần` không khớp bảng `100.00 h/thành viên`.)*
 > 3. Thông số cấu hình laptop cá nhân (CPU, RAM, GPU) chưa được các thành viên điền trong Đợt 0.
 
 ---
@@ -88,7 +88,7 @@ Tài liệu này thiết lập **cơ sở năng lực cung ứng nguồn lực (
 
 | Mã RBS | Nhóm nguồn lực | Thành phần cụ thể phục vụ dự án `01-nckh` | Đơn vị đo thống nhất | Trạng thái / Ghi chú |
 | :-: | :--- | :--- | :---: | :--- |
-| **RBS-1** | **Nhân lực (Human Resources)** | 05 thành viên lớp `66HTTT1` theo đúng phân vai tại `danhsachnhom.md` và `04_raci_va_kiem_soat_pham_vi.md`: `PM` (Hoàng), `BA` (Khánh), `DEV1` (Quyền), `DEV2` (Kiên), `QA` (Dương). | Giờ công (`person-hours`) | Tổng quỹ giờ khả dụng dự kiến toàn nhóm là **`500.00 giờ`** trong 12 tuần (chi tiết Mục 4). |
+| **RBS-1** | **Nhân lực (Human Resources)** | 05 thành viên lớp `66HTTT1` theo đúng phân vai tại `danhsachnhom.md` và `04_raci_va_kiem_soat_pham_vi.md`: `PM` (Hoàng), `BA` (Khánh), `DEV1` (Quyền), `DEV2` (Kiên), `QA` (Dương). | Giờ công (`person-hours`) | Tổng quỹ giờ khả dụng dự kiến toàn nhóm là **`502.50 giờ`** trong 12 tuần (`100.50 giờ/thành viên`; chi tiết Mục 4). |
 | **RBS-2** | **Hạ tầng tính toán & Thiết bị (Hardware / Compute)** | - 05 máy tính cá nhân của thành viên (trọng tâm `DEV1`, `DEV2` chạy nhận dạng khuôn mặt, backend, CSDL, UI).<br>- `01` Camera (Webcam laptop hoặc USB Camera phổ thông).<br>- `01` Đầu đọc vân tay USB có SDK hỗ trợ *(kèm phương án Simulator dự phòng theo `GĐ-02`)*.<br>- Tài nguyên GPU Cloud miễn phí (Colab/Kaggle) *(chỉ dùng nếu cần thử nghiệm/đánh giá mô hình nặng)*. | `GB RAM` / `Giờ GPU` / `Số thiết bị` | Cấu hình chi tiết laptop và model đầu đọc vân tay đang ở trạng thái `[Chờ bổ sung]` tại Mục 5.1. |
 | **RBS-3** | **Phần mềm, Công cụ & Dữ liệu (Software, APIs & Data)** | - **QLDA & Giao tiếp:** Git, GitHub, GitHub Projects, công cụ vẽ sơ đồ (Draw.io/Mermaid), trình soạn thảo Markdown/Office.<br>- **Phát triển:** IDE (VS Code...), thư viện nhận dạng khuôn mặt mã nguồn mở, SDK thiết bị vân tay, framework Backend/Frontend, Hệ quản trị CSDL quan hệ.<br>- **Dữ liệu:** Tập ảnh khuôn mặt & mẫu vân tay thử nghiệm tự thu thập có đồng thuận (lưu nội bộ, không đẩy lên GitHub) + bộ dữ liệu danh mục giả lập (Seed Data). | `Số tài khoản` / `Số bộ mẫu` / `Dung lượng (GB)` | Dùng phần mềm miễn phí / mã nguồn mở (0đ bản quyền); Tech Stack cụ thể chốt ở gói `1.2.3` (`GĐ-06`). |
 | **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** | - **Chi phí trực tiếp:** Thiết bị nếu phải mua, in ấn và Pilot; kịch bản cơ sở mượn/dùng sẵn (KB1) khoảng `80.000–250.000 VNĐ`, kịch bản tự mua (KB2) khoảng `330.000–1.750.000 VNĐ`.<br>- **Nhân công quy đổi giả định:** `400.00 giờ` Baseline PERT, tương đương `23.420.750 VNĐ` theo đơn giá vai trò.<br>- **Dự phòng:** Tách riêng `15%` theo tệp `02`/`05`: `60.00 giờ` (`3.513.113 VNĐ`) cho nhân công; chi phí trực tiếp dự phòng tính riêng bằng `15% × A` trong tệp `05`. | `VNĐ` / `person-hours` | Chi phí nhân công là giá trị quy đổi học phần, không phải khoản lương phải chi. Tổng giờ có dự phòng là `460.00 h`; xem Mục 4.4. |
@@ -151,54 +151,54 @@ Quỹ giờ khả dụng thực tế (Available Hours) = (Số tuần thực hi�
 ```
 
 Trong đó:
-- **Số giờ rảnh/tuần:** Theo số liệu từng thành viên tự khai báo ở Đợt 0 (đã trừ lịch học chính khóa và lịch bận cá nhân).
-- **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất **`0.75`** *(đề xuất nằm chính giữa khoảng chuẩn `0.70–0.80`)* để trừ hao thời gian họp nhanh, chuyển đổi ngữ cảnh và cài đặt môi trường.
-- **Giả định phân bổ tuần thi/bận *(chờ chốt lịch thi thật)*:** Do các thành viên đã cung cấp số giờ rảnh khi bận/thi nhưng chưa ghi số thứ tự tuần (`Tuần mấy?`), bảng 4.3 tạm giả định mỗi thành viên có **02 tuần bận/thi** trong lộ trình 12 tuần: **01 tuần giữa kỳ tại Giai đoạn 3 (Tuần 6)** và **01 tuần cuối kỳ tại Giai đoạn 5 (Tuần 12)**. *(Nếu nhóm chốt số lượng hoặc vị trí tuần thi khác, sẽ cập nhật lại trực tiếp theo công thức bên dưới).*
+- **Số giờ rảnh/tuần (giả định mới `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: **`12.0 h/tuần thường`**, **`7.0 h/tuần thi`** *(dự án giả lập; thay thế số khai báo cũ `3.0–3.5 h/tuần` vốn chỉ cho ra ~`131 h` cả nhóm trong 12 tuần và không khớp quỹ `500 h`).*
+- **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất **`0.75`** *(đề xuất nằm chính giữa khoảng chuẩn `0.70–0.80`)* → khả dụng **`9.00 h/tuần thường`** và **`5.25 h/tuần thi`**.
+- **Giả định phân bổ tuần thi/bận *(chờ chốt lịch thi thật)*:** Tạm giả định mỗi thành viên có **02 tuần bận/thi** trong lộ trình 12 tuần: **01 tuần giữa kỳ tại Giai đoạn 3 (Tuần 6)** và **01 tuần cuối kỳ tại Giai đoạn 5 (Tuần 12)**. *(Nếu nhóm chốt số lượng hoặc vị trí tuần thi khác, sẽ cập nhật lại trực tiếp theo công thức bên dưới).*
 
 ### 4.2. Bảng khai báo giờ rảnh thực tế và Focus Factor theo thành viên
 
 | STT | Thành viên | Vai trò | Giờ rảnh tuần bình thường *(giờ/tuần)* | Giờ rảnh tuần bận / thi *(giờ/tuần)* | Tuần thi / bận *(Giả định tạm chờ chốt)* | `Focus Factor` *(Đề xuất)* | Khả dụng tuần bình thường *(giờ/tuần)* | Khả dụng tuần thi *(giờ/tuần)* |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Nguyễn Huy Hoàng | **PM** | 3.0 | 1.7 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(tạm giả định)* | 0.75 | 2.25 | 1.28 *(1.275)* |
-| 2 | Nguyễn Thị Ngọc Khánh | **BA** | 3.5 | 1.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(tạm giả định)* | 0.75 | 2.63 *(2.625)* | 0.75 |
-| 3 | Nguyễn Đăng Quyền *(chờ xác nhận)* | **DEV1** | 3.2 | 1.8 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(tạm giả định)* | 0.75 | 2.40 | 1.35 |
-| 4 | Nguyễn Duy Kiên | **DEV2** | 3.3 | 1.3 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(tạm giả định)* | 0.75 | 2.48 *(2.475)* | 0.98 *(0.975)* |
-| 5 | Nguyễn Thùy Dương | **QA** | 3.0 | 1.5 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(tạm giả định)* | 0.75 | 2.25 | 1.13 *(1.125)* |
+| 1 | Nguyễn Huy Hoàng | **PM** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
+| 2 | Nguyễn Thị Ngọc Khánh | **BA** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
+| 3 | Nguyễn Đăng Quyền *(chờ xác nhận)* | **DEV1** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
+| 4 | Nguyễn Duy Kiên | **DEV2** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
+| 5 | Nguyễn Thùy Dương | **QA** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
 
 ### 4.3. Bảng tổng hợp Available Hours theo 5 giai đoạn (12 tuần)
 
-Cách tính chi tiết cho từng giai đoạn (làm tròn 2 chữ số thập phân khi hiển thị, cộng tổng theo giá trị chính xác):
-- **GĐ 1 (`1.1`, Tuần 1–2):** `2 × Giờ_bt × 0.75`
-- **GĐ 2 (`1.2`, Tuần 3–4):** `2 × Giờ_bt × 0.75`
-- **GĐ 3 (`1.3`, Tuần 5–8):** `(3 × Giờ_bt + 1 × Giờ_thi) × 0.75`
-- **GĐ 4 (`1.4`, Tuần 9–10):** `2 × Giờ_bt × 0.75`
-- **GĐ 5 (`1.5`, Tuần 11–12):** `(1 × Giờ_bt + 1 × Giờ_thi) × 0.75`
+Cách tính chi tiết cho từng giai đoạn:
+- **GĐ 1 (`1.1`, Tuần 1–2):** `2 × 12.0 × 0.75 = 18.00 h`
+- **GĐ 2 (`1.2`, Tuần 3–4):** `2 × 12.0 × 0.75 = 18.00 h`
+- **GĐ 3 (`1.3`, Tuần 5–8):** `(3 × 12.0 + 1 × 7.0) × 0.75 = 32.25 h`
+- **GĐ 4 (`1.4`, Tuần 9–10):** `2 × 12.0 × 0.75 = 18.00 h`
+- **GĐ 5 (`1.5`, Tuần 11–12):** `(1 × 12.0 + 1 × 7.0) × 0.75 = 14.25 h`
 
 | Thành viên | Vai trò | GĐ 1 (`1.1`)<br>Tuần 1–2 *(2w)* | GĐ 2 (`1.2`)<br>Tuần 3–4 *(2w)* | GĐ 3 (`1.3`)<br>Tuần 5–8 *(3w bt + 1w thi)* | GĐ 4 (`1.4`)<br>Tuần 9–10 *(2w)* | GĐ 5 (`1.5`)<br>Tuần 11–12 *(1w bt + 1w thi)* | **Tổng Available Hours (12 tuần)** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Nguyễn Huy Hoàng | **PM** | 20.00 | 20.00 | 40.00 | 20.00 | 20.00 | **100.00 giờ** |
-| Nguyễn Thị Ngọc Khánh | **BA** | 20.00 | 20.00 | 40.00 | 20.00 | 20.00 | **100.00 giờ** |
-| Nguyễn Đăng Quyền *(chờ xác nhận)* | **DEV1** | 20.00 | 20.00 | 40.00 | 20.00 | 20.00 | **100.00 giờ** |
-| Nguyễn Duy Kiên | **DEV2** | 20.00 | 20.00 | 40.00 | 20.00 | 20.00 | **100.00 giờ** |
-| Nguyễn Thùy Dương | **QA** | 20.00 | 20.00 | 40.00 | 20.00 | 20.00 | **100.00 giờ** |
-| **Tổng quỹ giờ cả nhóm** | | **100.00 giờ** | **100.00 giờ** | **200.00 giờ** | **100.00 giờ** | **100.00 giờ** | **500.00 giờ** |
+| Nguyễn Huy Hoàng | **PM** | 18.00 | 18.00 | 32.25 | 18.00 | 14.25 | **100.50 giờ** |
+| Nguyễn Thị Ngọc Khánh | **BA** | 18.00 | 18.00 | 32.25 | 18.00 | 14.25 | **100.50 giờ** |
+| Nguyễn Đăng Quyền *(chờ xác nhận)* | **DEV1** | 18.00 | 18.00 | 32.25 | 18.00 | 14.25 | **100.50 giờ** |
+| Nguyễn Duy Kiên | **DEV2** | 18.00 | 18.00 | 32.25 | 18.00 | 14.25 | **100.50 giờ** |
+| Nguyễn Thùy Dương | **QA** | 18.00 | 18.00 | 32.25 | 18.00 | 14.25 | **100.50 giờ** |
+| **Tổng quỹ giờ cả nhóm** | | **90.00 giờ** | **90.00 giờ** | **161.25 giờ** | **90.00 giờ** | **71.25 giờ** | **502.50 giờ** |
 
-> **Cảnh báo cân bằng tải:** Với quỹ thời gian trung bình `~3.0–3.5 giờ/tuần/người`, tổng quỹ giờ khả dụng thực tế của **toàn nhóm trong 12 tuần là `500.00 giờ`** (trung bình `~25–28 giờ/người`, riêng Giai đoạn 3 xây dựng hệ thống chỉ có `~7.9–8.6 giờ/người`). Baseline PERT ở tệp `02` đã hoàn thành; kết quả đối chiếu tại Mục `4.4` cho thấy quá tải cá nhân và đỉnh tải theo giai đoạn cần xử lý trong kế hoạch Resource Leveling ở tệp `03`.
+> **Cảnh báo cân bằng tải:** Với giả định mới (`12.0 h/tuần thường`, `7.0 h/tuần thi`, `Focus Factor = 0.75`), tổng quỹ giờ khả dụng thực tế của **toàn nhóm trong 12 tuần là `502.50 giờ`** (**`100.50 giờ/người`**; phân bổ theo giai đoạn: `18.00 | 18.00 | 32.25 | 18.00 | 14.25 h`). Baseline PERT ở tệp `02` giữ nguyên `400.00 h`; kết quả đối chiếu tại Mục `4.4` cho thấy vẫn có quá tải cá nhân (`DEV2`: `103.0%`) và đỉnh tải theo giai đoạn cần xử lý trong kế hoạch Resource Leveling ở tệp `03`.
 
 ### 4.4. Đối chiếu Demand PERT với Capacity theo vai trò
 
-Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải từ Mục `5.2` tệp `02` với quỹ giờ tại Mục `4.3`. Đây là ảnh chụp **trước Resource Leveling**, không phải kết quả sau điều chỉnh; trạng thái quá tải và chênh lệch cần được xử lý, không được xem là đã đạt C10.
+Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải từ Mục `5.2` tệp `02` với quỹ giờ tại Mục `4.3`. Đây là ảnh chụp **trước Resource Leveling**, không phải kết quả sau điều chỉnh; trạng thái quá tải và chênh lệch được xử lý trong tệp `03`.
 
 | Thành viên | Vai trò | Demand PERT `E` (h) | Capacity (h) | Utilization | Còn dư / (vượt) (h) | Chi phí quy đổi (VNĐ) | Đánh giá trước cân bằng |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| Nguyễn Huy Hoàng | PM | 55.98 | 100.00 | 56.0% | +44.02 | 3.358.800 | Tối ưu; có thể hỗ trợ điều phối và review |
-| Nguyễn Thị Ngọc Khánh | BA | 83.33 | 100.00 | 83.3% | +16.67 | 4.583.150 | Tối ưu, gần ngưỡng trên |
-| Nguyễn Đăng Quyền | DEV1 | 93.94 | 100.00 | 93.9% | +6.06 | 6.106.100 | Cận biên; tập trung AI và tích hợp SDK |
-| Nguyễn Duy Kiên | DEV2 | 103.52 | 100.00 | **103.5%** | **−3.52** | 6.211.200 | **Quá tải nhẹ; cần điều chuyển/giãn công việc** |
-| Nguyễn Thùy Dương | QA | 63.23 | 100.00 | 63.2% | +36.77 | 3.161.500 | Tối ưu; có thể chuẩn bị Test Cases sớm |
-| **Tổng** | **05 vai trò** | **400.00** | **500.00** | **80.0%** | **+100.00** | **23.420.750** | Chênh lệch Utilization cao nhất–thấp nhất **47.5 điểm %** |
+| Nguyễn Huy Hoàng | PM | 55.98 | 100.50 | 55.7% | +44.52 | 3.358.800 | Dư tải; có thể hỗ trợ điều phối và review |
+| Nguyễn Thị Ngọc Khánh | BA | 83.33 | 100.50 | 82.9% | +17.17 | 4.583.150 | Tối ưu, gần ngưỡng trên |
+| Nguyễn Đăng Quyền | DEV1 | 93.94 | 100.50 | 93.5% | +6.56 | 6.106.100 | Cận biên; tập trung AI và tích hợp SDK |
+| Nguyễn Duy Kiên | DEV2 | 103.52 | 100.50 | **103.0%** | **−3.02** | 6.211.200 | **Quá tải nhẹ; cần điều chuyển/giãn công việc** |
+| Nguyễn Thùy Dương | QA | 63.23 | 100.50 | 62.9% | +37.27 | 3.161.500 | Tối ưu; có thể chuẩn bị Test Cases sớm |
+| **Tổng** | **05 vai trò** | **400.00** | **502.50** | **79.6%** | **+102.50** | **23.420.750** | Chênh lệch Utilization cao nhất–thấp nhất **47.3 điểm %** |
 
-`Contingency Reserve` được giữ riêng ở cấp dự án, không cộng vào Demand từng cá nhân khi tính bảng trên. Sau dự phòng 15%, tổng nỗ lực là `460.00 h` (khoảng `92.0%` tổng Capacity); con số tổng này không xóa được quá tải riêng của DEV2. Việc phân phối sau cân bằng, ngưỡng C10 và so sánh trước–sau thuộc tệp `03_danh_gia_va_can_bang_nguon_luc.md`; checklist `04` hiện ghi C10 chưa đạt.
+`Contingency Reserve` được giữ riêng ở cấp dự án, không cộng vào Demand từng cá nhân khi tính bảng trên. Sau dự phòng 15%, tổng nỗ lực là `460.00 h` (`91.5%` tổng Capacity `502.50 h`); con số tổng này không xóa được quá tải riêng của DEV2. Việc phân phối sau cân bằng, ngưỡng C10 và so sánh trước–sau thuộc tệp `03_danh_gia_va_can_bang_nguon_luc.md`.
 
 ---
 
@@ -252,3 +252,11 @@ Các giả định về thiết bị, dữ liệu, chi phí và phương án d�
 | 5 | Nguyễn Thùy Dương | QA | `2451160764` | Đã gửi Đợt 0 | Lenovo IdeaPad Slim 5; i5-13420H, 16GB DDR5, Intel UHD, SSD 512GB, Windows 11 | Cấu hình cơ bản đã đủ; xác nhận model cụ thể và lịch thi |
 
 > **Các mục cần xác nhận để đóng hồ sơ năng lực:** lịch thi thực tế của cả nhóm; điểm kỹ năng DEV1; cấu hình giả định của Hoàng, Quyền, Dương; CPU và model/VRAM GPU của Kiên; phiên bản Windows và model máy của Khánh; webcam/đầu đọc được chọn và kết quả thử SDK; số lượng mẫu thu thập. Cấu hình Hoàng, Quyền, Dương đang là giả định, không phải số liệu thực tế đã xác minh. Trạng thái các mục liên quan C09, C11, C12 được theo dõi tại checklist `04`.
+
+---
+
+## 7. Nhật ký phiên bản
+
+| Phiên bản | Ngày | Người thực hiện | Nội dung |
+| :-: | :-: | :--- | :--- |
+| `v1.3` | 30/12/2026 | Nhóm `nhom4-66httt1` | **Thay đổi giả định quỹ giờ:** thống nhất giờ rảnh tuần thường `12.0 h`, tuần thi `7.0 h` (Tuần 6 & Tuần 12), `Focus Factor = 0.75` → khả dụng `9.00 h/tuần thường`, `5.25 h/tuần thi`, mỗi TV `100.50 h` (`18 | 18 | 32.25 | 18 | 14.25 h`), cả nhóm `502.50 h`. Tính lại Utilization trước cân bằng (`Mục 4.4`). Giữ nguyên `E = 400.00 h` và đơn giá. |
