@@ -183,7 +183,11 @@ Cách tính chi tiết cho từng giai đoạn (làm tròn 2 chữ số thập p
 | Nguyễn Thùy Dương | **QA** | 20.00 | 20.00 | 40.00 | 20.00 | 20.00 | **100.00 giờ** |
 | **Tổng quỹ giờ cả nhóm** | | **100.00 giờ** | **100.00 giờ** | **200.00 giờ** | **100.00 giờ** | **100.00 giờ** | **500.00 giờ** |
 
-> **Cảnh báo cân bằng tải:** Với quỹ thời gian trung bình `~3.0–3.5 giờ/tuần/người`, tổng quỹ giờ khả dụng thực tế của **toàn nhóm trong 12 tuần là `500.00 giờ`** (trung bình `~25–28 giờ/người`, riêng Giai đoạn 3 xây dựng hệ thống chỉ có `~7.9–8.6 giờ/người`). Baseline PERT ở tệp `02` đã hoàn thành; kết quả đối chiếu tại Mục `4.4` cho thấy quá tải cá nhân và đỉnh tải theo giai đoạn cần xử lý trong kế hoạch Resource Leveling ở tệp `03`.
+> **Cảnh báo cân bằng tải:** Với mức khai báo tại Bảng 4.2 (`3.0–3.5 giờ/tuần/người`, `Focus Factor = 0.75`), quỹ giờ khả dụng thực tế của cả nhóm trong 12 tuần là **`130.95 giờ`** (`24.75–27.75 giờ/người`; riêng Giai đoạn 3 là `7.88–8.63 giờ/người`), không phải `500.00 giờ`.
+>
+> **Ghi chú rà soát kỹ thuật (DEV1 – `[FINAL-03]`, `30/12/2026`):** Bảng 4.3 đang ghi quỹ kế hoạch **`100.00 h/người`** và **`500.00 h`** toàn nhóm, tương đương `8.33 h/tuần/người` hiệu dụng (`≈ 11.11 h/tuần` giờ rảnh trước `Focus Factor 0.75`), tức gấp `3.47 lần` mức `2.40 h/tuần` đang dùng để quy đổi Duration ở Task 04. Ngoài ra, các ô trong Bảng 4.3 (`20 + 20 + 40 + 20 + 20`) cộng lại thành **`120.00 h/người`** (`600.00 h` toàn nhóm), chưa khớp với dòng tổng `100.00 h`/`500.00 h`. Đây là **lỗi kỹ thuật gốc** làm `D_CP = 256 ngày` (`Z = -16.62`): cần `BA` + `PM` + `DEV1` chốt một trong hai hướng trước khi tính lại CPM/Gantt: (A) giữ quỹ khai báo `130.95 h` → giữ `D_CP = 256 ngày` và kết luận mốc `84 ngày` chưa khả thi; hoặc (B) giữ quỹ kế hoạch `100.00 h/người` → sửa Bảng 4.2/4.3 cho khớp `8.33 h/tuần/người` hiệu dụng rồi tính lại toàn bộ Duration, CPM và tải nguồn lực. Xem phân tích tại `04-lich-bieu-va-duong-gang/02_mang_cong_viec_va_duong_gang_cpm.md`, Mục `5.1`.
+>
+> Baseline PERT ở tệp `02` đã hoàn thành; kết quả đối chiếu tại Mục `4.4` cho thấy quá tải cá nhân và đỉnh tải theo giai đoạn cần xử lý trong kế hoạch Resource Leveling ở tệp `03`.
 
 ### 4.4. Đối chiếu Demand PERT với Capacity theo vai trò
 

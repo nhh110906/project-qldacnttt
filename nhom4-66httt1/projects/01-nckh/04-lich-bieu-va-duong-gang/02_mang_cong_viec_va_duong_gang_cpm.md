@@ -300,6 +300,45 @@ $$\sigma_{D,i} = \left(\dfrac{\sigma_{E,i}}{\text{Quỹ giờ khả dụng/tuầ
 1. **Tâm điểm kịch bản trễ 7 ngày (Bước 6.1):** Chọn gói **`1.3.5` – Phát triển Backend/API nghiệp vụ (`F1`–`F4`, `F7`–`F9`)**, vì đây là gói kỹ thuật nằm trên Đường găng có độ lệch chuẩn lớn nhất ($\sigma_D = 5.96\text{ ngày}$, $D = 52\text{ ngày}$). Nếu `1.3.5` trễ 7 ngày do lỗi tích hợp API / xử lý dữ liệu hoặc trùng lịch thi Tuần 6, $D_{CP}$ tăng từ `256` lên **`263 ngày`** ($Z = -17.30$).
 2. **Mục tiêu nén tiến độ (Bước 6.2 & 6.3):** Cần rút tổng Đường găng từ `256 ngày` (và xử lý thêm kịch bản trễ `+7 ngày`) xuống **$\le 84\text{ ngày}$**, đồng thời kiểm tra lại các nhánh cận găng **`1.3.4` ($TF = 13\text{d}$)**, **`1.1.5` ($TF = 14\text{d}$)**, **`1.3.3` ($TF = 17\text{d}$)**, **`1.2.3 → 1.2.4` ($TF = 19\text{d}$)** và **`1.3.6` ($TF = 20\text{d}$)** để tránh phát sinh Đường găng mới vượt hạn `84 ngày`, và bảo đảm không thành viên nào có `Utilization > 100%`.
 
+### 5.1. Rà soát tính lại CPM sau nén (`[FINAL-03]` – phối hợp `PM` + `DEV1`)
+
+> **Kết luận rà soát (`30/12/2026`):** Với dữ liệu hiện có, **chưa thể chứng minh lịch sau nén đạt hạn `84 ngày`**; các tiêu chí `S16`–`S20` trong checklist Task 04 tiếp tục để `[ ]`. Nguyên nhân gốc là **lệch quỹ giờ tại `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.2 và 4.3)**, không phải do thiếu phương án Fast-tracking/Crashing.
+
+**a) Giới hạn của phương án nén đang đề xuất (`03_bieu_do_gantt_va_toi_uu_tien_do.md`, Mục 4.1–4.3):**
+
+| Nhóm hành động | Mức rút tối đa theo tài liệu (ngày) |
+| :--- | ---: |
+| 04 nhóm hành động ưu tiên tại Mục 4.3 (FT Backend–UI `4` + FT Test Plan–kiểm thử `3–5` + Crashing Backend/Tích hợp `2–3` + song song PR/tài liệu `1–2`) | `10–14` |
+| Nếu lấy toàn bộ cận trên của mọi hành động tại Mục 4.1–4.2 (`FT: 4 + 3 + 5 + 2`; `Crashing: 4 + 3 + 3 + 2`) | `26` |
+
+- Ngay cả khi cộng **toàn bộ cận trên `26 ngày`** (bỏ qua xung đột nguồn lực và nguy cơ phát sinh đường găng mới), $D_{CP}$ chỉ giảm từ `256` xuống còn **`≥ 230 ngày`** — vẫn vượt hạn `84 ngày` tới `146 ngày`; nếu giữ $\sigma_{CP} = 10.35$ ngày thì $Z = (84 - 230)/10.35 \approx \mathbf{-14.11}$ (xác suất đúng hạn vẫn xấp xỉ `0%`).
+- Vì vậy **không thể** dùng các mức rút `10–14 ngày` (hoặc tối đa `26 ngày`) để chứng minh `D_CP ≤ 84 ngày`; cần xử lý gốc ở quỹ giờ trước khi lập bảng CPM mới.
+
+**b) Cận dưới theo năng lực thực tế (rào cản vật lý của bài toán effort–capacity):**
+
+- Tổng nỗ lực Baseline PERT: $\sum E = 400.00\text{ h}$ (`02_bang_uoc_luong_pert_wbs.md`, Mục 3.2).
+- Theo Bảng 4.2 tệp `01` (mức khai báo `3.0–3.5 h/tuần/người`, `Focus Factor = 0.75`), năng lực hiệu dụng của nhóm là `2.25 + 2.625 + 2.40 + 2.475 + 2.25 = 12.00 h/tuần`.
+- Dù bỏ qua mọi phụ thuộc PDM và cho phép song song hoàn toàn, thời gian tối thiểu vẫn là $400.00 / 12.00 = 33.33\text{ tuần} \approx \mathbf{233.3\text{ ngày}} > 84\text{ ngày}$ (`D_CP = 256 ngày` hiện tại chỉ cộng thêm `22.7 ngày` hao phí do phụ thuộc và làm tròn `ceil`). Do đó **Fast-tracking/Crashing không thể đưa dự án về `84 ngày` nếu giữ nguyên quỹ giờ 4.2 và phạm vi `400.00 h`**.
+- Để hoàn thành `400.00 h` trong `84 ngày` (`12 tuần`), nhóm cần năng lực hiệu dụng tối thiểu $400.00 / 12 = \mathbf{33.33\text{ h/tuần}}$ (`6.67 h/tuần/người`), tương đương **`≈ 8.89 h/tuần/người` giờ rảnh** ở `Focus Factor = 0.75` — gấp **`≈ 2.78 lần`** mức `2.40 h/tuần/người` hiện tại. Cách duy nhất còn lại là cắt giảm phạm vi xuống `≤ 12.00 × 12 = 144.00 h` (bớt `256.00 h` ≈ `64%` khối lượng), không khả thi vì `F1`–`F9` đã khóa Scope Baseline.
+
+**c) Lệch số liệu gốc cần `BA` + `PM` chốt trước khi tính lại CPM:**
+
+| Hạng mục | Bảng 4.2 tệp `01` Task 03 | Bảng 4.3 tệp `01` Task 03 | Hệ quả cho Task 04 |
+| :--- | :--- | :--- | :--- |
+| Giờ rảnh/tuần/người | `3.0–3.5 h/tuần` (TB `3.2 h/tuần`) | Không nêu; suy ra `≈ 11.11 h/tuần` nếu `100 h/người` ÷ `12 tuần` ÷ `0.75` | Duration hiện dùng `2.25–2.63 h/tuần` hiệu dụng (theo 4.2) |
+| Quỹ 12 tuần/người | `24.75–27.75 h` (tính theo công thức 4.1; tổng nhóm `130.95 h`) | Ghi `100.00 h/người` (`500.00 h` nhóm) | `D_CP = 256 ngày`; nếu dùng `8.33 h/tuần/người` hiệu dụng thì mọi `D` phải tính lại |
+| Tổng các ô theo giai đoạn | Không áp dụng | `20 + 20 + 40 + 20 + 20 = 120.00 h/người` (`600.00 h` nhóm), **không khớp** dòng tổng `100.00 h`/`500.00 h` | Bảng 4.3 chưa tự nhất quán về số học |
+
+- **Hướng A — Giữ quỹ khai báo thực tế `130.95 h` (Bảng 4.2):** giữ nguyên CPM hiện tại (`D_CP = 256 ngày`, `Z = -16.62`) và kết luận trung thực rằng mốc `84 ngày` **chưa khả thi**; `PM` cần đưa ra quyết định/xin ý kiến GVHD về nới hạn, giảm phạm vi hoặc tăng thời gian làm việc. Không được đánh dấu `S16`–`S20`.
+- **Hướng B — Giữ quỹ kế hoạch `100.00 h/người` (`8.33 h/tuần/người` hiệu dụng, `41.67 h/tuần` nhóm):** phải sửa Bảng 4.2 và 4.3 cho khớp `100.00 h/người` (ví dụ phân bổ theo tuần), rồi **tính lại toàn bộ 28 Duration, CPM, `σ_D`, `Z` và bảng tải nguồn lực**. Cận dưới effort khi đó là $400.00 / 41.67 = 9.6\text{ tuần} \approx 67.2\text{ ngày}$, chỉ còn `≈ 16.8 ngày` cho phụ thuộc, tuần thi và làm tròn — **chưa đủ cơ sở kết luận đạt `84 ngày`** nếu chưa chạy lại CPM đầy đủ.
+- **Khuyến nghị của `DEV1`:** chọn **Hướng A** cho báo cáo trung thực (số liệu khai báo của thành viên), đồng thời trình bày **Hướng B** như kịch bản what-if nếu nhóm xác nhận tăng thời gian làm việc; chỉ cập nhật Schedule Baseline sau khi có phép tính CPM mới và phê duyệt của `PM`/nhóm.
+
+**d) Lỗi kỹ thuật đã sửa trong đợt rà soát:**
+
+- `04-lich-bieu-va-duong-gang/01_quan_he_phu_thuoc_va_thoi_luong.md` (Mục 1): sửa $\sigma$ của PERT từ `9.72 h` thành **`9.71 h`** cho khớp `02_bang_uoc_luong_pert_wbs.md` Mục 3.2 ($\sqrt{94.2944} = 9.7105$).
+- `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` (Mục 4.3): bổ sung ghi chú rà soát nêu rõ quỹ `130.95 h` theo Bảng 4.2 vs quỹ kế hoạch `100.00 h/người`/`500.00 h` ở Bảng 4.3 và lỗi cộng `120.00 h/người`; chưa tự sửa số vì cần `BA` + `PM` chốt hướng A/B.
+- **Còn chờ dữ liệu cá nhân:** `DEV1` chưa cung cấp thông số laptop thực tế và xác nhận lại điểm Skill Matrix nên `C11`, `C12` (Task 03) vẫn để `[ ]`; không tự suy đoán cấu hình/điểm số.
+
 ---
 
 ## 6. Nhật ký phiên bản và xác nhận rà soát
@@ -307,3 +346,4 @@ $$\sigma_{D,i} = \left(\dfrac{\sigma_{E,i}}{\text{Quỹ giờ khả dụng/tuầ
 | Phiên bản | Ngày | Người thực hiện | Nội dung | Trạng thái |
 | :-: | :-: | :--- | :--- | :--- |
 | `v1.0` | 21/12/2026 | Nguyễn Đăng Quyền (`DEV1` – MSV `2451160818`) | Hoàn thiện tính toán CPM 28 gói WBS (`ES`, `EF`, `LS`, `LF`, `TF`, `FF`), sơ đồ mạng PDM Mermaid `flowchart LR` tô nổi bật 2 đường găng song song (`1.4.2`/`1.4.3`), bảng nhánh cận găng và tính toán PERT–CPM (`σ_CP = 10.35 ngày`, `Z = -16.62`). | **Đã hoàn thiện bản thảo** – *Sẵn sàng chuyển sang Bước 6 & 7 tại tệp `03`* |
+| `v1.1` | 30/12/2026 | Nguyễn Đăng Quyền (`DEV1` – MSV `2451160818`, `@dquyen14`) | Bổ sung Mục `5.1` rà soát tính lại CPM sau nén theo `[FINAL-03]` (`Refs #34`): chứng minh mức rút tối đa `26 ngày` và cận dưới năng lực `233.3 ngày` không thể đạt hạn `84 ngày` nếu giữ quỹ giờ Bảng 4.2; nêu lệch số liệu Bảng 4.2/4.3 và 02 hướng xử lý; sửa lỗi $\sigma = 9.71\text{ h}$. | **Đã rà soát** – *Chờ `BA` + `PM` chốt hướng A/B và dữ liệu xác nhận của `DEV1`* |
