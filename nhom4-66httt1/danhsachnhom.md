@@ -13,11 +13,11 @@
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | [Nguyễn Huy Hoàng] | [2451160780] | [66HTTTT1] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 20% | 2451160780@e.tlu.edu.vn |
-| 2 | [Nguyễn Thị Ngọc Khánh] | [2451160797] | [6HTTTT1] | Thành viên (BA) | Phân tích yêu cầu, phân tích phạm vi, viết tài liệu đặc tả, xây dựng tài liệu hướng dẫn sử dụng | 20% | 2451160797@e.tlu.edu.vn |
-| 3 | [Nguyễn Thùy Dương] | [2451160764] | [6HTTTT1] | Thành viên (QA) |Lập kế hoạch kiểm thử, viết kịch bản kiểm thử, chuẩn bị dữ liệu test | 20% | 2451160764@e.tlu.edu.vn |
-| 4 | [Nguyễn Duy Kiên] | [2451160799] | [6HTTTT1] | Thành viên (DEV) |Phát triển chức năng phần mềm, xây dựng giao diện, xử lý Backend, kết nối cơ sở dữ liệu, kiểm thử và sửa lỗi theo phân công | 20% | 2451160799@e.tlu.edu.vn |
-| 5 | [Nguyễn Đăng Quyền] | [2451160818] | [6HTTTT1] | Thành viên (DEV) |Thiết kế giải pháp kỹ thuật, lập trình chức năng, sửa lỗi, review và tối ưu code, phối hợp triển khai,bảo trì, xử lý sự cố | 20% | 2451160818@e.tlu.edu.vn |
+| 1 | Nguyễn Huy Hoàng | 2451160780 | 66HTTT1 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 20% | 2451160780@e.tlu.edu.vn |
+| 2 | Nguyễn Thị Ngọc Khánh | 2451160797 | 66HTTT1 | Thành viên (BA) | Phân tích yêu cầu, phân tích phạm vi, viết tài liệu đặc tả, xây dựng tài liệu hướng dẫn sử dụng | 20% | 2451160797@e.tlu.edu.vn |
+| 3 | Nguyễn Thùy Dương | 2451160764 | 66HTTT1 | Thành viên (QA) | Lập kế hoạch kiểm thử, viết kịch bản kiểm thử, chuẩn bị dữ liệu test | 20% | 2451160764@e.tlu.edu.vn |
+| 4 | Nguyễn Duy Kiên | 2451160799 | 66HTTT1 | Thành viên (DEV) | Phát triển chức năng phần mềm, xây dựng giao diện, xử lý Backend, kết nối cơ sở dữ liệu, kiểm thử và sửa lỗi theo phân công | 20% | 2451160799@e.tlu.edu.vn |
+| 5 | Nguyễn Đăng Quyền | 2451160818 | 66HTTT1 | Thành viên (DEV) | Thiết kế giải pháp kỹ thuật, lập trình chức năng, sửa lỗi, review và tối ưu code, phối hợp triển khai, bảo trì, xử lý sự cố | 20% | 2451160818@e.tlu.edu.vn |
 
 ---
 
