@@ -25,7 +25,6 @@
 7. [Phiếu phê duyệt và kiểm tra hoàn thiện](#7-phiếu-phê-duyệt-và-kiểm-tra-hoàn-thiện)
 
 ---
-
 ## 1. Schedule Baseline
 
 **Schedule Baseline (`v1.3` – lịch Tết cố định)** bắt đầu `2026-12-07`, kết thúc `2027-02-21` và có buffer `7 ngày` đến hạn `2027-02-28`. Nghỉ Tết `01–07/02/2027` có Capacity `0 h`. W6/W12 giữ `5.25 h/tuần`; các tuần còn lại `12 h/tuần`.
@@ -34,7 +33,7 @@
 
 | Phương án | Thời lượng | Ngày kết thúc | Quá tải tuần | `BAC` EVM (`VNĐ`) | Vai trò |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Baseline Tết cố định** | **End `21/02/2027`** | **`2027-02-21`** | **0 cặp** | `91.280.200` | **Baseline đã chốt phân bổ đính kèm** |
+| **Baseline Tết cố định** | `77 ngày` | **`2027-02-21`** | **0 cặp** | `91.280.200` | **Baseline đã chốt phân bổ đính kèm** |
 
 ### 1.2. Baseline chi tiết 28 gói WBS
 
@@ -77,7 +76,7 @@ Biểu đồ dưới đây dùng đúng start/target của baseline; Tết `01�
 
 ```mermaid
 gantt
-    title Baseline Tết 21/02/2027 - buffer 7 ngày - nhom4-66httt1
+    title Baseline 21/02/2027 - buffer 7 ngày - nhom4-66httt1
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
 
@@ -132,7 +131,6 @@ gantt
 - Gói trễ 7 ngày; không tăng phạm vi, không đổi yêu cầu nghiệm thu.
 - Trễ `7 ngày` từ baseline `21/02/2027` đến hạn `28/02/2027`; hết buffer, vẫn đúng hạn.
 - Ràng buộc nhận diện khuôn mặt, kiểm thử và pilot vẫn bắt buộc hoàn thành trước demo.
-- Tính từ `21/02/2027`, buffer `7 ngày` đến hạn `28/02/2027`; trễ trong buffer không làm lỡ hạn.
 
 ### 3.2. Tác động
 
@@ -179,41 +177,25 @@ gantt
 
 **Không dùng Gold Plating:** Không bổ sung tính năng ngoài phạm vi để đáp ứng trễ.
 
-### 4.3. Phối hợp nén để đạt mục tiêu
+### 4.3. Phối hợp khi có trễ
 
-Mục tiêu: giữ ngày kết thúc `21/02/2027`; trễ `7 ngày` có thể dùng hết buffer để kết thúc đúng hạn `28/02/2027`.
-
-1. Fast-track Backend/API - UI: rút `4 ngày`.
-2. Fast-track Test Plan - kiểm thử: rút `3–5 ngày`.
-3. Crashing Backend/API + Tích hợp: rút `2–3 ngày`.
-4. Xử lý song song PR và tài liệu cuối: rút `1–2 ngày`.
-
-Buffer được tính từ kết thúc Baseline `21/02/2027` đến deadline `28/02/2027`; trễ `7 ngày` sử dụng hết buffer.
+Baseline kết thúc `21/02/2027`, buffer `7 ngày`. Trễ không quá buffer: theo dõi và cập nhật lịch, chưa cần nén. Trễ quá buffer: áp dụng thêm Fast-tracking rồi Crashing ở Mục 4.1, 4.2 và lập Change Request. Các số ngày rút ngắn ở hai bảng trên là ước tính, phải tính lại CPM trước khi công bố.
 
 ---
 
-## 5. Đường tiến độ sau nén (Baseline Tết)
+## 5. Kiểm soát đường tiến độ
 
-| Dòng | Hành động | Gói liên quan | Kết quả |
-| :--- | :--- | :--- | :--- |
-| 1 | Giữ WBS/Scope Baseline | `1.1.1` - `1.5.4` | Không thay đổi nỗ lực `400.00 h` |
-| 2 | Fast-track Backend/UI | `#19, #20, #21` | Tích hợp sớm, giảm chờ |
-| 3 | Chạy kiểm thử sớm | `#22, #23, #24` | Giảm chỗ trống sau #21 |
-| 4 | Crashing lỗi nghiêm trọng | `#25` | Ưu tiên Critical/Major |
-| 5 | Chốt Pilot & tài liệu song song | `#26, #27, #28` | Tránh trễ cuối kỳ |
-| 6 | PR & demo theo checklist | `#29, #30` | Bàn giao đúng `2027-02-28` |
-
-**Mốc kiểm soát:** sau khi chọn phương án nén, PM phải tính lại PDM/CPM, kiểm tra TF các nhánh cận găng và ghi nhận EF của gói kết thúc `#30`. Không coi phương án trên là đã đạt deadline khi chưa có phép tính và xác suất mới.
+Đường găng theo CPM thuần: `1.1.1 → 1.1.2 → 1.1.3 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.4 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.6 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4`. Ngày trên Gantt lấy từ lịch san nguồn lực (tệp `02` Mục 2.2). PM rà soát mỗi tuần mức sử dụng buffer.
 
 ---
-
-
 
 ## 6. Ảnh minh chứng GitHub Roadmap
 
 Ảnh chụp màn hình **Roadmap View** trên GitHub Project `#18` (`66httt1-nhom4`), chế độ `Quarter`, sắp xếp theo `Start date`, ngày theo cặp `Start date` / `Target date`:
 
 ### 6.1. Toàn bộ 29 Issues In-Scope (`-label:out-of-scope`)
+
+> **Lưu ý:** hai ảnh dưới đây chụp lịch cũ; cần chụp lại sau khi cập nhật ngày trên GitHub.
 
 ![GitHub Roadmap - Schedule Baseline](images/roadmap_baseline.png)
 
@@ -229,10 +211,10 @@ Buffer được tính từ kết thúc Baseline `21/02/2027` đến deadline `28
 | Schedule Baseline | 28 gói WBS có ngày bắt đầu/kết thúc | `[x]` |
 | Truy vết Issue | Issue `#2`-`#30` khớp tệp 02 | `[x]` |
 | Gantt baseline | Mermaid Gantt hiển thị đủ 28 gói và 5 giai đoạn | `[x]` |
-| Đường găng | Gói găng `#19, #21, #23, #24, #25, #26, #29, #30` được nêu | `[x]` |
+| Đường găng | Đường găng CPM thuần được nêu tại Mục 5 | `[x]` |
 | Kịch bản trễ | Trễ `7 ngày` tại `#19` và tác động được mô tả | `[x]` |
 | Nén tiến độ | Fast-tracking 16 cạnh và buffer 7 ngày đã ghi | `[x]` |
-| Minh chứng | Ảnh Roadmap lưu đúng thư mục và nhúng vào tài liệu | `[x]` |
+| Minh chứng | Ảnh Roadmap theo lịch hiện hành | `[ ] Chờ chụp lại` |
 
 **Phiên bản tài liệu:** `v1.3 - Schedule Baseline Tết (21/02/2027, buffer 7 ngày)`
 

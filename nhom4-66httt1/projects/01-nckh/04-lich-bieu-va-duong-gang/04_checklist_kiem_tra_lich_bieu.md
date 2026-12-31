@@ -107,23 +107,23 @@
   - **Kết quả:** Tài liệu nêu công thức Forward Pass, Backward Pass, `ES`, `EF`, `LS`, `LF`, `TF` và `FF`; bảng CPM có đủ 28 gói.
 
 - [x] **S12.** Các giá trị CPM thỏa mãn điều kiện kiểm tra số học.
-  - **Minh chứng:** Mục 2.2 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
+  - **Minh chứng:** Mục 2.3 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
   - **Kết quả được tài liệu ghi nhận:** `EF = ES + D`, `LS = LF − D`, `TF = LS − ES = LF − EF ≥ 0` và `0 ≤ FF ≤ TF` đều đạt trên 28/28 gói.
   - **Lưu ý:** Khi thay đổi Duration hoặc quan hệ phụ thuộc trong bước nén tiến độ, phải tính lại toàn bộ các chỉ số; không sử dụng lại kết quả CPM cũ.
 
 - [x] **S13.** Các nút hội tụ/phân nhánh quan trọng được kiểm tra bằng phép MAX/MIN.
-  - **Minh chứng:** Mục 2.2 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
-  - **Kết quả:** Tài liệu có giải trình các nút `1.1.6`, `1.2.4`, `1.2.5`, `1.3.7`, `1.5.2` và `1.5.3`.
+  - **Minh chứng:** Mục 2.3 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
+  - **Kết quả:** Tài liệu có giải trình các nút `1.1.6`, `1.2.3`, `1.2.4`, `1.2.5`, `1.3.7`, `1.5.2` và `1.5.3`.
 
 ### Nhóm D — Đường găng, rủi ro và tính khả thi tiến độ
 
 - [x] **S14.** Đường găng và các nhánh cận găng được xác định, có chỉ ra các gói có nguy cơ ảnh hưởng tiến độ.
   - **Minh chứng:** Mục 3.2 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
-  - **Kết quả:** Đường găng được tính lại sau quan hệ FF cố định; chuỗi chính là `1.3.5 → 1.3.7 → 1.4.3 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.2 → 1.5.4`.
+  - **Kết quả:** Đường găng được tính lại sau quan hệ FF cố định; chuỗi chính là `1.1.1 → 1.1.2 → 1.1.3 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.4 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.6 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4`.
 
-- [x] **S15.** Có phân tích bất định PERT–CPM tham khảo trên 8 gói găng.
+- [x] **S15.** Có phân tích bất định PERT–CPM tham khảo trên đường găng CPM thuần.
   - **Minh chứng:** Mục 4 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
-  - **Kết quả:** `σ_CP ≈ 3.41 ngày`, `Z = 2.05`; chỉ là ước lượng tham khảo trên 8 gói, chưa phản ánh giới hạn nguồn lực.
+  - **Kết quả:** `σ_CP ≈ 5.24 ngày` trên đường găng CPM thuần; chỉ tham khảo, chưa phản ánh giới hạn nguồn lực.
 
 - [x] **S16.** Lịch biểu đạt yêu cầu Capacity trong toàn bộ ma trận 5 × 12.
   - **Trạng thái:** Đạt – ma trận phân bổ đính kèm có **0 ô quá tải**.
@@ -161,11 +161,11 @@
 | Số gói có quan hệ PDM | Task 04 tệp `01`, Mục 4 | 28/28 | Đạt |
 | Kiểm tra DAG | Task 04 tệp `01`, Mục 5.1 | 0 vòng lặp theo tài liệu | Đạt theo kết quả đã ghi |
 | Kiểm tra CPM | Task 04 tệp `02`, Mục 2.2 | 28/28 dòng đạt các điều kiện số học | Đạt theo kết quả đã ghi |
-| Số đường găng | Task 04 tệp `02`, Mục 3.2 | Chuỗi `1.3.5 → 1.3.7 → 1.4.3 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.2 → 1.5.4` | Đã xác định |
-| Đường găng mới | Task 04 tệp `02` | `1.3.5 → 1.3.7 → 1.4.3 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.2 → 1.5.4` | Đã tính lại |
+| Số đường găng | Task 04 tệp `02`, Mục 3.2 | Chuỗi `1.1.1 → 1.1.2 → 1.1.3 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.4 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.6 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4` | Đã xác định |
+| Đường găng mới | Task 04 tệp `02` | `1.1.1 → 1.1.2 → 1.1.3 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.4 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.6 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4` | Đã tính lại |
 | Schedule Baseline hiện hành | Tệp `03` | `2026-12-07 → 2027-02-21`, buffer `7 ngày` | Ma trận `0` ô quá tải |
-| Gantt sau tối ưu | Tệp Task 04 `03` | Đã có Mermaid Gantt 28 gói + 2 ảnh Roadmap (`roadmap_baseline.png`, `roadmap_critical_path.png`) | Đạt biểu đồ; chờ tính lại CPM sau nén |
-| Schedule Baseline cuối cùng | Tệp Task 04 `03` và GitHub Project `#18` | Đã đồng bộ ngày, Milestone & nhãn `critical-path` (`18` gói) | Đã đồng bộ GitHub |
+| Gantt sau tối ưu | Tệp Task 04 `03` | Đã có Mermaid Gantt 28 gói + 2 ảnh Roadmap (`roadmap_baseline.png`, `roadmap_critical_path.png`) | Đạt biểu đồ; ảnh Roadmap chờ chụp lại |
+| Schedule Baseline cuối cùng | Tệp Task 04 `03` và GitHub Project `#18` | Chờ cập nhật ngày và nhãn `critical-path` | Chưa đồng bộ |
 
 ---
 
@@ -175,7 +175,7 @@
 | :-: | :--- | :---: | :--- | :--- |
 | 1 | Ma trận tải đính kèm đạt `0` ô vượt trần | **Đã đạt** | Giữ nguyên phân bổ snapshot và kiểm tra lại khi đổi lịch | PM, DEV, QA |
 | 2 | Nghỉ Tết W9 làm trống `0 h` | Cao | Xác nhận không dồn công việc vào W9 và điều chỉnh trước/sau Tết | Cả nhóm |
-| 3 | Đồng bộ biểu đồ Gantt với CPM sau nén | Cao | Tính lại CPM sau nén và cập nhật `03_bieu_do_gantt_va_toi_uu_tien_do.md` nếu ngày tháng thay đổi | PM |
+| 3 | Ảnh Roadmap còn theo lịch cũ | Cao | Cập nhật ngày trên GitHub rồi chụp lại | PM |
 | 4 | Nguy cơ lịch sau nén vượt năng lực thành viên | Cao | Đối chiếu tải theo tuần/giai đoạn với Task 03; không để `Utilization > 100%` | PM, BA, QA |
 | 5 | Tuần thi đang dựa trên giả định | Trung bình | Xác nhận lịch thi thực tế; nếu khác Tuần 6/Tuần 12 thì cập nhật Duration và CPM | Cả nhóm |
 | 6 | GitHub Projects chưa có minh chứng đồng bộ lịch sau tối ưu | Trung bình | Cập nhật Start Date, Target Date, Estimate, Milestone và kiểm tra lại Issue | PM, người phụ trách Issue |
@@ -205,4 +205,4 @@
 
 ---
 
-**Kết luận:** Baseline hiện hành kết thúc `21/02/2027`, có buffer `7 ngày` đến `28/02/2027`. Capacity là `12 h/tuần`, W6/W12 `5.25 h`, W9 `0 h`. Ma trận phân bổ đính kèm `5 × 12` có `0` ô quá tải; S16/S18 đạt. `σ_CP ≈ 3.41 ngày` và `Z=2.05` chỉ là ước lượng tham khảo trên 8 gói, chưa phản ánh giới hạn nguồn lực.
+**Kết luận:** Baseline hiện hành kết thúc `21/02/2027`, có buffer `7 ngày` đến `28/02/2027`. Capacity là `12 h/tuần`, W6/W12 `5.25 h`, W9 `0 h`. Ma trận phân bổ đính kèm `5 × 12` có `0` ô quá tải; S16/S18 đạt. `σ_CP ≈ 5.24 ngày` (CPM thuần) chỉ để tham khảo, chưa phản ánh giới hạn nguồn lực.

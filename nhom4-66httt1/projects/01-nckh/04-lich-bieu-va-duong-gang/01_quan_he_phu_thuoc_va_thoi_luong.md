@@ -67,7 +67,7 @@ Khung lịch bắt đầu `2026-12-07`; Baseline kết thúc `2027-02-21`, còn 
 
 ### 2.3. Công thức quy đổi chuẩn Effort → Duration (Phương án B — theo người gánh nặng nhất)
 
-- **Thời lượng theo người gánh nặng nhất (`D12` trên CPM thuần sau nén):** $D = \left\lceil \dfrac{\max_r(\text{giờ vai trò } r)}{C_{\text{cá nhân}}} \times 7 \right\rceil$ *(đảm bảo không vai trò nào vượt công suất ngay cả khi gói chạy riêng lẻ).*
+- **Thời lượng CPM thuần (`D_CPM`):** $D = \lceil \max_r(\text{giờ vai trò } r) / 12 \times 7 \rceil$ ngày. CPM thuần không xét nghỉ Tết, tuần thi và việc một người làm nhiều gói cùng lúc.
 - **Thời lượng thực tế trên lịch baseline Tết (`Dur_LVL`):** tính từ start/target cố định; ma trận tải kiểm tra trần tuần và nghịch Tết.
 - **Nguồn $E$:** cột `E (h)` Mục 2.3 của `02_bang_uoc_luong_pert_wbs.md` ($\Sigma E = 400.00\text{ h}$ — giữ nguyên).
 
@@ -120,33 +120,33 @@ Khung lịch bắt đầu `2026-12-07`; Baseline kết thúc `2027-02-21`, còn 
 | Mã WBS | Tên gói công việc | Tiền nhiệm (`Predecessors`) | Loại | Lead / Lag (ngày) | Lý do phụ thuộc kỹ thuật |
 | :-: | :--- | :--- | :---: | :---: | :--- |
 | `1.1.1` | Thành lập nhóm, phân vai, thiết lập kho Fork và nhánh | `—` *(Khởi đầu)* | `—` | `0` | Gói mở đầu dự án (Ngày 0). |
-| `1.1.2` | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | `1.1.1` | `SS` | `+1d` | Sau ngày đầu chốt tên đề tài & vai trò ở `1.1.1`, PM bắt đầu viết Tổng quan song song lúc hoàn thiện Collaborators. |
-| `1.1.3` | Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Acceptance) | `1.1.2` | `SS` | `+2d` | Sau khi mục tiêu SMART sơ bộ hình thành (2 ngày đầu của `1.1.2`), BA bắt đầu cụ thể hóa phân hệ `F1`–`F9` và phạm vi. |
-| `1.1.4` | Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | `1.1.3` | `SS` | `+2d` | Khi danh mục Deliverables & In-Scope sơ bộ hoàn thành ở `1.1.3`, DEV1 triển khai tách gói WBS 3 cấp song song. |
-| `1.1.5` | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | `1.1.3`, `1.1.4` | `SS` | `+2d` (`1.1.3`), `+2d` (`1.1.4`) | Khi khung WBS bước đầu thành hình (sau 2 ngày của `1.1.4`), DEV2/QA ghép vai trò RACI và viết quy trình Change Request. |
-| `1.1.6` | Lập kế hoạch tiến độ, Sổ đăng ký rủi ro & Chốt Scope Baseline | `1.1.2`, `1.1.3`, `1.1.4`, `1.1.5` | `FS` | `0` | Phải chốt xong toàn bộ tài liệu `01`–`05` của GĐ 1 mới đóng gói Scope Baseline. |
-| `1.2.1` | Khảo sát quy trình điểm danh thực tế & xác nhận giả định | `1.1.3`, `1.1.6` | `FS` | `0` | Bắt đầu GĐ 2 sau khi Scope Baseline đã khóa để đối chiếu đúng giả định `GĐ-01`–`GĐ-07`. |
-| `1.2.2` | Soạn thảo SRS, Use Case & luồng nghiệp vụ `F1`–`F9` | `1.2.1` | `SS` | `+2d` | Sau 2 ngày thu thập thông tin đầu tiên từ khảo sát `1.2.1`, BA bắt đầu viết khung SRS & Use Case. |
-| `1.2.3` | Đánh giá & chốt công nghệ và thiết bị/SDK vân tay | `1.2.1` | `SS` | `+1d` | Ngay khi có kết quả khảo sát hiện trạng thiết bị/phòng học ở ngày 1 của `1.2.1`, DEV1/DEV2 tiến hành thử SDK & chốt Tech Stack. |
-| `1.2.4` | Thiết kế kiến trúc tổng thể & bảo mật dữ liệu sinh trắc học | `1.2.2`, `1.2.3` | `SS` (`1.2.2`), `FS` (`1.2.3`) | `+4d` (`1.2.2`), `0` (`1.2.3`) | Cần chốt Tech Stack/SDK (`1.2.3`) hoàn chỉnh và nắm được các luồng Use Case lõi của SRS (`1.2.2` sau 4 ngày). |
-| `1.2.5` | Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | `1.2.2`, `1.2.4` | `FS` (`1.2.2`), `SS` (`1.2.4`) | `-2d` (`1.2.2`), `+2d` (`1.2.4`) | Chạy khi SRS gần xong phần thực thể (`FS-2d`) và kiến trúc dữ liệu ở `1.2.4` đã định hình (`SS+2d`). |
-| `1.2.6` | Thiết kế giao diện mẫu (Wireframe/UI Flow) | `1.2.2` | `FS` | `-2d` | Khi các Use Case chính trong SRS `1.2.2` đã định hình (2 ngày trước khi đóng SRS), BA/DEV2 vẽ Wireframe song song. |
-| `1.3.1` | Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm | `1.2.1`, `1.2.3` | `FS` | `0` | Cần chốt xong quy trình & thông số camera/đầu đọc vân tay ở `1.2.3` mới thu mẫu đúng chuẩn. |
-| `1.3.2` | Thiết lập môi trường phát triển, khởi tạo CSDL & Seed Data | `1.2.3`, `1.2.5` | `FS` | `0` | Phải chốt Tech Stack (`1.2.3`) và lược đồ ERD (`1.2.5`) mới chạy DDL khởi tạo CSDL. |
-| `1.3.3` | Phát triển Module nhận diện khuôn mặt (`F5`) | `1.2.4`, `1.3.1`, `1.3.2` | `FS` | `0` | Cần kiến trúc `1.2.4`, ảnh mẫu `1.3.1` và CSDL `1.3.2` để lưu vector embedding. |
-| `1.3.4` | Phát triển Module xác thực vân tay & Simulator (`F6`) | `1.2.3`, `1.2.4`, `1.3.2` | `FS` | `0` | Cần SDK/thiết bị (`1.2.3`), interface `FingerprintProvider` (`1.2.4`) và CSDL (`1.3.2`). |
-| `1.3.5` | Phát triển Backend/API nghiệp vụ (`F1`–`F4`, `F7`–`F9`) | `1.2.2`, `1.2.4`, `1.2.5`, `1.3.2` | `FS` | `0` | Cần đầy đủ SRS, kiến trúc API, ERD và môi trường CSDL đã khởi tạo. |
-| `1.3.6` | Phát triển Giao diện người dùng (`F1`–`F9`) | `1.2.6`, `1.3.5` | `FS` (`1.2.6`), `SS` (`1.3.5`) | `0` (`1.2.6`), `+4d` (`1.3.5`) | Sau khi chốt Wireframe `1.2.6` và Backend hoàn thành API Contract/khung đầu (`SS+4d` từ `1.3.5`), Frontend phát triển song song. |
-| `1.3.7` | Tích hợp toàn hệ thống, Code Review & tối ưu | `1.3.3`, `1.3.4`, `1.3.5`, `1.3.6` | `FS` | `0` | Phải hoàn thành cả 4 module lõi (`F5`, `F6`, Backend, Frontend) mới tích hợp đầu-cuối. |
-| `1.4.1` | Lập Kế hoạch kiểm thử (Test Plan) & Test Cases | `1.2.2`, `1.3.1` | `FS` | `0` | Bám sát SRS (`1.2.2`) và bộ dữ liệu mẫu (`1.3.1`) để viết trước Test Plan song song GĐ 3 (`B10`). |
-| `1.4.2` | Kiểm thử chức năng nghiệp vụ (`F1`–`F4`, `F7`–`F9`) & RBAC | `1.3.7`, `1.4.1` | `FS` | `0` | Cần bản dựng tích hợp `1.3.7` và bộ Test Cases `1.4.1`. |
-| `1.4.3` | Kiểm thử đo độ chính xác `MT1` (khuôn mặt) & `MT2` (vân tay) | `1.3.1`, `1.3.7`, `1.4.1` | `FS` | `0` | Cần bản dựng `1.3.7`, bộ mẫu `1.3.1` và kịch bản đo `1.4.1`. |
-| `1.4.4` | Sửa lỗi (Bug Fixing) & Kiểm thử hồi quy (Regression Testing) | `1.4.2`, `1.4.3` | `FS` | `0` | Tổng hợp toàn bộ log lỗi từ kiểm thử chức năng & kiểm thử độ chính xác để sửa và retest. |
-| `1.4.5` | Chạy thử nghiệm thực tế (Pilot Test) & lập biên bản | `1.4.4` | `FS` | `0` | Chỉ chạy Pilot trên lớp mẫu sau khi đã sửa lỗi và vượt qua Regression Testing. |
-| `1.5.1` | Biên soạn Tài liệu hướng dẫn cài đặt & HDSD | `1.3.7`, `1.4.5` | `FS` (`1.3.7`), `SS` (`1.4.5`) | `0` (`1.3.7`), `+1d` (`1.4.5`) | Hệ thống đã đóng tính năng ở `1.3.7` và ngay sau ngày đầu chạy Pilot (`SS+1d`), BA hoàn thiện HDSD thực tế. |
-| `1.5.2` | Tổng hợp Báo cáo kiểm thử, Báo cáo tổng kết & Slide thuyết trình | `1.4.4`, `1.4.5`, `1.5.1` | `FS` (`1.4.4`, `1.4.5`), `SS` (`1.5.1`) | `0` (`1.4.4`, `1.4.5`), `+2d` (`1.5.1`) | Phải có kết quả sửa lỗi, biên bản Pilot xong và phần khung đầu của HDSD (`SS+2d`). |
-| `1.5.3` | Kiểm tra quy chuẩn kho GitHub (`.gitignore`, bảo mật) & mở PR | `1.5.1`, `1.5.2` | `FS` (`1.5.1`), `FF` (`1.5.2`) | `0` | Chỉ mở PR nộp bài sau khi HDSD xong (`1.5.1`) và đồng thời hoàn tất cùng lúc chốt báo cáo/slide (`FF` với `1.5.2`). |
-| `1.5.4` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với GVHD | `1.5.2`, `1.5.3` | `FS` | `0` | Phải có Slide/Báo cáo hoàn chỉnh và PR đã mở trên GitHub mới bước vào bảo vệ. |
+| `1.1.2` | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | `1.1.1` | `1.1.1`: SS | `1.1.1`: SS+1d | Sau ngày đầu chốt tên đề tài & vai trò ở `1.1.1`, PM bắt đầu viết Tổng quan song song lúc hoàn thiện Collaborators. |
+| `1.1.3` | Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Acceptance) | `1.1.2` | `1.1.2`: SS | `1.1.2`: SS+2d | Sau khi mục tiêu SMART sơ bộ hình thành (2 ngày đầu của `1.1.2`), BA bắt đầu cụ thể hóa phân hệ `F1`–`F9` và phạm vi. |
+| `1.1.4` | Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | `1.1.3` | `1.1.3`: SS | `1.1.3`: SS+2d | Khi danh mục Deliverables & In-Scope sơ bộ hoàn thành ở `1.1.3`, DEV1 triển khai tách gói WBS 3 cấp song song. |
+| `1.1.5` | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi | `1.1.3`, `1.1.4` | `1.1.3`: SS; `1.1.4`: SS | `1.1.3`: SS+2d; `1.1.4`: SS+2d | Khi khung WBS bước đầu thành hình (sau 2 ngày của `1.1.4`), DEV2/QA ghép vai trò RACI và viết quy trình Change Request. |
+| `1.1.6` | Lập kế hoạch tiến độ, Sổ đăng ký rủi ro & Chốt Scope Baseline | `1.1.2`, `1.1.3`, `1.1.4`, `1.1.5` | `1.1.2`: FS; `1.1.3`: FS; `1.1.4`: SS; `1.1.5`: FS | `1.1.2`: FS; `1.1.3`: FS; `1.1.4`: SS+4d; `1.1.5`: FS | Phải chốt xong toàn bộ tài liệu `01`–`05` của GĐ 1 mới đóng gói Scope Baseline. |
+| `1.2.1` | Khảo sát quy trình điểm danh thực tế & xác nhận giả định | `1.1.3`, `1.1.6` | `1.1.3`: FS; `1.1.6`: FS | `1.1.3`: FS; `1.1.6`: FS-2d | Bắt đầu GĐ 2 sau khi Scope Baseline đã khóa để đối chiếu đúng giả định `GĐ-01`–`GĐ-07`. |
+| `1.2.2` | Soạn thảo SRS, Use Case & luồng nghiệp vụ `F1`–`F9` | `1.2.1` | `1.2.1`: SS | `1.2.1`: SS+2d | Sau 2 ngày thu thập thông tin đầu tiên từ khảo sát `1.2.1`, BA bắt đầu viết khung SRS & Use Case. |
+| `1.2.3` | Đánh giá & chốt công nghệ và thiết bị/SDK vân tay | `1.2.1` | `1.2.1`: SS | `1.2.1`: SS+1d | Ngay khi có kết quả khảo sát hiện trạng thiết bị/phòng học ở ngày 1 của `1.2.1`, DEV1/DEV2 tiến hành thử SDK & chốt Tech Stack. |
+| `1.2.4` | Thiết kế kiến trúc tổng thể & bảo mật dữ liệu sinh trắc học | `1.2.2`, `1.2.3` | `1.2.2`: SS; `1.2.3`: FS | `1.2.2`: SS+4d; `1.2.3`: FS | Cần chốt Tech Stack/SDK (`1.2.3`) hoàn chỉnh và nắm được các luồng Use Case lõi của SRS (`1.2.2` sau 4 ngày). |
+| `1.2.5` | Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | `1.2.2`, `1.2.4` | `1.2.2`: FS; `1.2.4`: SS | `1.2.2`: FS-2d; `1.2.4`: SS+2d | Chạy khi SRS gần xong phần thực thể (`FS-2d`) và kiến trúc dữ liệu ở `1.2.4` đã định hình (`SS+2d`). |
+| `1.2.6` | Thiết kế giao diện mẫu (Wireframe/UI Flow) | `1.2.2` | `1.2.2`: FS | `1.2.2`: FS-2d | Khi các Use Case chính trong SRS `1.2.2` đã định hình (2 ngày trước khi đóng SRS), BA/DEV2 vẽ Wireframe song song. |
+| `1.3.1` | Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm | `1.2.1`, `1.2.3` | `1.2.1`: FS; `1.2.3`: FS | `1.2.1`: FS; `1.2.3`: FS | Cần chốt xong quy trình & thông số camera/đầu đọc vân tay ở `1.2.3` mới thu mẫu đúng chuẩn. |
+| `1.3.2` | Thiết lập môi trường phát triển, khởi tạo CSDL & Seed Data | `1.2.3`, `1.2.5` | `1.2.3`: FS; `1.2.5`: FS | `1.2.3`: FS; `1.2.5`: FS-2d | Phải chốt Tech Stack (`1.2.3`) và lược đồ ERD (`1.2.5`) mới chạy DDL khởi tạo CSDL. |
+| `1.3.3` | Phát triển Module nhận diện khuôn mặt (`F5`) | `1.2.4`, `1.3.1`, `1.3.2` | `1.2.4`: SS; `1.3.1`: FS; `1.3.2`: FS | `1.2.4`: SS+3d; `1.3.1`: FS; `1.3.2`: FS | Cần kiến trúc `1.2.4`, ảnh mẫu `1.3.1` và CSDL `1.3.2` để lưu vector embedding. |
+| `1.3.4` | Phát triển Module xác thực vân tay & Simulator (`F6`) | `1.2.3`, `1.2.4`, `1.3.2` | `1.2.3`: FS; `1.2.4`: SS; `1.3.2`: FS | `1.2.3`: FS; `1.2.4`: SS+3d; `1.3.2`: FS | Cần SDK/thiết bị (`1.2.3`), interface `FingerprintProvider` (`1.2.4`) và CSDL (`1.3.2`). |
+| `1.3.5` | Phát triển Backend/API nghiệp vụ (`F1`–`F4`, `F7`–`F9`) | `1.2.2`, `1.2.4`, `1.2.5`, `1.3.2` | `1.2.2`: FS; `1.2.4`: FS; `1.2.5`: FS; `1.3.2`: FS | `1.2.2`: FS; `1.2.4`: FS; `1.2.5`: FS; `1.3.2`: FS | Cần đầy đủ SRS, kiến trúc API, ERD và môi trường CSDL đã khởi tạo. |
+| `1.3.6` | Phát triển Giao diện người dùng (`F1`–`F9`) | `1.2.6`, `1.3.5` | `1.2.6`: FS; `1.3.5`: SS | `1.2.6`: FS; `1.3.5`: SS+4d | Sau khi chốt Wireframe `1.2.6` và Backend hoàn thành API Contract/khung đầu (`SS+4d` từ `1.3.5`), Frontend phát triển song song. |
+| `1.3.7` | Tích hợp toàn hệ thống, Code Review & tối ưu | `1.3.3`, `1.3.4`, `1.3.5`, `1.3.6` | `1.3.3`: SS và FF; `1.3.4`: SS và FF; `1.3.5`: SS và FF; `1.3.6`: SS và FF | `1.3.3`: SS+8d và FF; `1.3.4`: SS+8d và FF; `1.3.5`: SS+8d và FF; `1.3.6`: SS+6d và FF | Phải hoàn thành cả 4 module lõi (`F5`, `F6`, Backend, Frontend) mới tích hợp đầu-cuối. |
+| `1.4.1` | Lập Kế hoạch kiểm thử (Test Plan) & Test Cases | `1.2.2`, `1.3.1` | `1.2.2`: FS; `1.3.1`: FS | `1.2.2`: FS; `1.3.1`: FS | Bám sát SRS (`1.2.2`) và bộ dữ liệu mẫu (`1.3.1`) để viết trước Test Plan song song GĐ 3 (`B10`). |
+| `1.4.2` | Kiểm thử chức năng nghiệp vụ (`F1`–`F4`, `F7`–`F9`) & RBAC | `1.3.7`, `1.4.1` | `1.3.7`: SS và FF; `1.4.1`: FS | `1.3.7`: SS+3d và FF; `1.4.1`: FS | Cần bản dựng tích hợp `1.3.7` và bộ Test Cases `1.4.1`. |
+| `1.4.3` | Kiểm thử đo độ chính xác `MT1` (khuôn mặt) & `MT2` (vân tay) | `1.3.1`, `1.3.7`, `1.4.1` | `1.3.1`: FS; `1.3.7`: SS và FF; `1.4.1`: FS | `1.3.1`: FS; `1.3.7`: SS+3d và FF; `1.4.1`: FS | Cần bản dựng `1.3.7`, bộ mẫu `1.3.1` và kịch bản đo `1.4.1`. |
+| `1.4.4` | Sửa lỗi (Bug Fixing) & Kiểm thử hồi quy (Regression Testing) | `1.4.2`, `1.4.3` | `1.4.2`: SS và FF; `1.4.3`: SS và FF | `1.4.2`: SS+3d và FF; `1.4.3`: SS+3d và FF | Tổng hợp toàn bộ log lỗi từ kiểm thử chức năng & kiểm thử độ chính xác để sửa và retest. |
+| `1.4.5` | Chạy thử nghiệm thực tế (Pilot Test) & lập biên bản | `1.4.4` | `1.4.4`: FS | `1.4.4`: FS-2d | Chỉ chạy Pilot trên lớp mẫu sau khi đã sửa lỗi và vượt qua Regression Testing. |
+| `1.5.1` | Biên soạn Tài liệu hướng dẫn cài đặt & HDSD | `1.3.7`, `1.4.5` | `1.3.7`: FS; `1.4.5`: SS | `1.3.7`: FS; `1.4.5`: SS+1d | Hệ thống đã đóng tính năng ở `1.3.7` và ngay sau ngày đầu chạy Pilot (`SS+1d`), BA hoàn thiện HDSD thực tế. |
+| `1.5.2` | Tổng hợp Báo cáo kiểm thử, Báo cáo tổng kết & Slide thuyết trình | `1.4.4`, `1.4.5`, `1.5.1` | `1.4.4`: FS; `1.4.5`: FS; `1.5.1`: SS | `1.4.4`: FS; `1.4.5`: FS-1d; `1.5.1`: SS+2d | Phải có kết quả sửa lỗi, biên bản Pilot xong và phần khung đầu của HDSD (`SS+2d`). |
+| `1.5.3` | Kiểm tra quy chuẩn kho GitHub (`.gitignore`, bảo mật) & mở PR | `1.5.1`, `1.5.2` | `1.5.1`: FS; `1.5.2`: FF | `1.5.1`: FS-2d; `1.5.2`: FF | Chỉ mở PR nộp bài sau khi HDSD xong (`1.5.1`) và đồng thời hoàn tất cùng lúc chốt báo cáo/slide (`FF` với `1.5.2`). |
+| `1.5.4` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với GVHD | `1.5.2`, `1.5.3` | `1.5.2`: FS; `1.5.3`: FS | `1.5.2`: FS; `1.5.3`: FS | Phải có Slide/Báo cáo hoàn chỉnh và PR đã mở trên GitHub mới bước vào bảo vệ. |
 
 **Quan hệ FF bổ sung của baseline:** `1.3.3`, `1.3.4`, `1.3.5`, `1.3.6` `FF → 1.3.7`; `1.3.7 FF → 1.4.2, 1.4.3`; `1.4.2, 1.4.3 FF → 1.4.4`.
 
@@ -164,7 +164,7 @@ Khung lịch bắt đầu `2026-12-07`; Baseline kết thúc `2027-02-21`, còn 
 
 ### 5.2. Đầu vào bàn giao cho Nhiệm vụ 2 (`02_mang_cong_viec_va_duong_gang_cpm.md`)
 - Bảng **28 gói WBS** giữ nguyên mã `1.1.1`–`1.5.4`, Issue `#2`–`#30` và giữ nguyên toàn bộ quan hệ bắt buộc; **16 cạnh `FS`** đã được chuyển sang `SS/lead` trong bước Fast-tracking (liệt kê đầy đủ tại Mục 4 tệp `02` và Mục 4 tệp `03`).
-- Baseline cố định kết thúc `2027-02-21`; buffer `7 ngày` đến `2027-02-28`; W9 nghỉ Tết `0 h`; ma trận tải có `11` ô vượt trần.
+- Baseline cố định kết thúc `2027-02-21`; buffer `7 ngày` đến `2027-02-28`; W9 nghỉ Tết `0 h`; ma trận tải tuần × vai trò có `0` ô vượt trần.
 
 ---
 

@@ -20,7 +20,7 @@
 
 > **Lưu ý về tính trung thực dữ liệu:** Điểm kỹ năng (`K1`–`K10`) và quỹ giờ rảnh/tuần được cập nhật từ số liệu khảo sát nội bộ nhóm (Đợt 0). Các điểm còn thiếu hoặc cần rà soát lại gồm:
 > 1. Trong phiếu khảo sát gửi về, mục thành viên DEV thứ hai bị ghi nhầm tên thành `Nguyễn Thị Ngọc Khánh _DEV` — tạm ánh xạ vào **Nguyễn Đăng Quyền (`DEV1`)** theo `danhsachnhom.md` và gắn cờ `[Cần DEV1 xác nhận lại]`.
-> 2. **Giả định mới về quỹ giờ (cập nhật `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: tuần bình thường rảnh **`12.0 h/tuần`**, tuần bận/thi rảnh **`7.0 h/tuần`** (tạm giả định 02 tuần thi: giữa kỳ tại GĐ 3 – **Tuần 6** và cuối kỳ tại GĐ 5 – **Tuần 12**), với `Focus Factor = 0.75` → khả dụng **`9.00 h/tuần thường`** và **`5.25 h/tuần thi`**. *(Thay thế giả định cũ `3.0–3.5 h/tuần` không khớp bảng `100.00 h/thành viên`.)*
+> 2. **Giả định mới về quỹ giờ (cập nhật `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: tuần bình thường rảnh **`16.0 h/tuần`**, tuần bận/thi rảnh **`7.0 h/tuần`** (tạm giả định 02 tuần thi: giữa kỳ tại GĐ 3 – **Tuần 6** và cuối kỳ tại GĐ 5 – **Tuần 12**), với `Focus Factor = 0.75` → khả dụng **`12.00 h/tuần thường`** và **`5.25 h/tuần thi`**. *(Thay thế giả định cũ `3.0–3.5 h/tuần` không khớp bảng `100.00 h/thành viên`.)*
 > 3. Thông số cấu hình laptop cá nhân (CPU, RAM, GPU) chưa được các thành viên điền trong Đợt 0.
 
 ---
@@ -151,19 +151,19 @@ Quỹ giờ khả dụng thực tế (Available Hours) = (Số tuần thực hi�
 ```
 
 Trong đó:
-- **Số giờ rảnh/tuần (giả định mới `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: **`12.0 h/tuần thường`**, **`7.0 h/tuần thi`** *(dự án giả lập; thay thế số khai báo cũ `3.0–3.5 h/tuần` vốn chỉ cho ra ~`131 h` cả nhóm trong 12 tuần và không khớp quỹ `500 h`).*
-- **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất **`0.75`** *(đề xuất nằm chính giữa khoảng chuẩn `0.70–0.80`)* → khả dụng **`9.00 h/tuần thường`** và **`5.25 h/tuần thi`**.
+- **Số giờ rảnh/tuần (giả định mới `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: **`16.0 h/tuần thường`**, **`7.0 h/tuần thi`** *(dự án giả lập; thay thế số khai báo cũ `3.0–3.5 h/tuần` vốn chỉ cho ra ~`131 h` cả nhóm trong 12 tuần và không khớp quỹ `500 h`).*
+- **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất **`0.75`** *(đề xuất nằm chính giữa khoảng chuẩn `0.70–0.80`)* → khả dụng **`12.00 h/tuần thường`** và **`5.25 h/tuần thi`**.
 - **Giả định phân bổ tuần thi/bận *(chờ chốt lịch thi thật)*:** Tạm giả định mỗi thành viên có **02 tuần bận/thi** trong lộ trình 12 tuần: **01 tuần giữa kỳ tại Giai đoạn 3 (Tuần 6)** và **01 tuần cuối kỳ tại Giai đoạn 5 (Tuần 12)**. *(Nếu nhóm chốt số lượng hoặc vị trí tuần thi khác, sẽ cập nhật lại trực tiếp theo công thức bên dưới).*
 
 ### 4.2. Bảng khai báo giờ rảnh thực tế và Focus Factor theo thành viên
 
 | STT | Thành viên | Vai trò | Giờ rảnh tuần bình thường *(giờ/tuần)* | Giờ rảnh tuần bận / thi *(giờ/tuần)* | Tuần thi / bận *(Giả định tạm chờ chốt)* | `Focus Factor` *(Đề xuất)* | Khả dụng tuần bình thường *(giờ/tuần)* | Khả dụng tuần thi *(giờ/tuần)* |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Nguyễn Huy Hoàng | **PM** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
-| 2 | Nguyễn Thị Ngọc Khánh | **BA** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
-| 3 | Nguyễn Đăng Quyền *(chờ xác nhận)* | **DEV1** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
-| 4 | Nguyễn Duy Kiên | **DEV2** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
-| 5 | Nguyễn Thùy Dương | **QA** | 12.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 9.00 | 5.25 |
+| 1 | Nguyễn Huy Hoàng | **PM** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
+| 2 | Nguyễn Thị Ngọc Khánh | **BA** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
+| 3 | Nguyễn Đăng Quyền *(chờ xác nhận)* | **DEV1** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
+| 4 | Nguyễn Duy Kiên | **DEV2** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
+| 5 | Nguyễn Thùy Dương | **QA** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
 
 ### 4.3. Bảng tổng hợp Available Hours theo 5 giai đoạn (12 tuần)
 
@@ -197,21 +197,6 @@ Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải t�
 | Nguyễn Duy Kiên | DEV2 | 103.52 | 118.50 | 87.4% | +14.98 | 6.211.200 | Tối ưu |
 | Nguyễn Thùy Dương | QA | 63.23 | 118.50 | 53.4% | +55.27 | 3.161.500 | Dư tải |
 | **Tổng** | **05 vai trò** | **400.00** | **592.50** | **67.5%** | **+192.50** | **23.420.750** | |
-
-### 4.5. Giờ thực sự vượt 9 h/tuần theo lịch san tải
-
-Số liệu tải thực tế được lấy từ lịch WBS cố định; W9 là `0 h` vì nghỉ Tết.
-
-| Vai trò | W1 | W2 | W3 | W4 | W5 | W6 | W7 | W8 | W9 | W10 | W11 | W12 | Tổng vượt |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **PM** | `4.01` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.40` | **`4.41 h`** |
-| **BA** | `0.00` | `0.00` | `5.79` | `3.47` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `4.85` | `0.00` | **`14.11 h`** |
-| **DEV1** | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.69` | `4.56` | `0.61` | `0.21` | `0.00` | `0.00` | `0.00` | **`6.07 h`** |
-| **DEV2** | `0.00` | `0.00` | `0.00` | `0.00` | `3.46` | `0.00` | `2.58` | `0.66` | `0.74` | `0.00` | `0.00` | `0.00` | **`7.44 h`** |
-| **QA** | `0.00` | `1.45` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `0.00` | `8.69` | `0.00` | `0.00` | `0.00` | **`10.14 h`** |
-| **Tổng** | `4.01` | `1.45` | `5.79` | `3.47` | `3.46` | `0.69` | `7.14` | `1.27` | `9.64` | `0.00` | `4.85` | `0.40` | **`42.17 h`** |
-
-`Contingency Reserve` được giữ riêng ở cấp dự án, không cộng vào Demand từng cá nhân. Capacity lịch Tết là `592.50 h`.
 
 ---
 
