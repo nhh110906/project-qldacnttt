@@ -9,10 +9,12 @@
 - **Nhánh làm bài:** `nhom4-66httt1`
 - **GitHub Project (URL):** https://github.com/users/nhh110906/projects/18
 - **Ngày bắt đầu dự án (Ngày 0):** `2026-12-07` *(Thứ Hai, Tuần 1)*
-- **Hạn chót mục tiêu ($T_{\text{mục tiêu}}$):** `2027-02-28` *(Chủ nhật, Tuần 12 — Tổng số ngày lịch: **84 ngày**)*
+- **Ngày kết thúc Baseline:** `2027-02-21`
+- **Hạn chót mục tiêu ($T_{\text{mục tiêu}}$):** `2027-02-28` *(Chủ nhật — Buffer 7 ngày)*
+- **Nghỉ Tết:** `01–07/02/2027` *(W9, 0 h)*
 - **Nhiệm vụ:** Bài thực hành 04 (Task 04) – Lập lịch biểu dự án, mạng PDM và đường găng (CPM)
 - **Người phụ trách tệp:** Nguyễn Huy Hoàng (`PM`, MSV `2451160780`, `@nhh110906`)
-- **Phiên bản tài liệu:** `v1.2 – Baseline giả lập 84 ngày (lập lại từ 2026-12-07)` *(Áp dụng nén tiến độ: san linh hoạt + Fast-tracking 16 cạnh + chia lại gói nghẽn + tăng ca `12.00 h/w` tại 7 tuần không thi; giữ nguyên `ΣE = 400.00 h` và tuần thi `W6`, `W12` ở `5.25 h/w`.)*
+- **Phiên bản tài liệu:** `v1.3 – Baseline Tết 21/02/2027 + buffer 7 ngày` *(12 h/tuần, W6/W12 5.25 h, W9 nghỉ Tết 0 h; giữ `ΣE = 400.00 h`.)*
 
 ---
 
@@ -32,44 +34,42 @@
 | :--- | :--- | :---: | :--- |
 | Cây WBS 3 cấp (100% In-Scope) | `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` | `[x]` | 05 giai đoạn (`1.1`–`1.5`), **28 gói WBS Cấp 3** (`1.1.1`–`1.5.4`), 0 gói Out-of-Scope. |
 | GitHub Issues khớp 1–1 WBS Cấp 3 | `02-github-projects/02_bang_anh_xa_wbs_issues.md` | `[x]` | Issues `#2`–`#30` trên Project `#18` (`1.1.5` gắn `#5`, `#6` gồm QA Gate). |
-| Bảng Available Hours & lịch tuần thi | `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` | `[x]` | `Focus Factor = 0.75`; tuần thường `9.00 h/w` (`12 h` rảnh), 7 tuần tăng ca `W1,W2,W3,W5,W9,W10,W11`: `12.00 h/w`, tuần thi `W6, W12`: `5.25 h/w` (`7 h` rảnh). |
+| Bảng Available Hours & lịch tuần thi | `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` | `[x]` | 12 h/tuần; W6/W12 `5.25 h/w`; W9 nghỉ Tết `0 h`. |
 | Bảng PERT đầy đủ $E, \sigma, V = \sigma^2$ | `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` | `[x]` | **28 gói** `1.1.1`–`1.5.4`, Effort Baseline $\Sigma E = 400.00\text{ h}$ (Mục 2.3), $\sigma = 9.72\text{ h}$, $P90 = 412.45\text{ h}$. |
-| Bảng phân công sau cân bằng & nén | `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` | `[x]` | Baseline `84 ngày` dùng phân công sau chia lại gói nghẽn (`PM 80.25 | BA 77.95 | DEV1 71.86 | DEV2 81.51 | QA 88.43`, `BAC = 91.280.200 VNĐ`). |
+| Bảng phân công sau cân bằng | `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` | `[x]` | Baseline kết thúc `21/02/2027` dùng phân công (`PM 80.25 | BA 77.95 | DEV1 71.86 | DEV2 81.51 | QA 88.43`, `BAC = 91.280.200 VNĐ`). |
 
 ---
 
 ## 2. Quy ước lịch làm việc và lịch tuần thi
 
-### 2.1. Khung lịch 12 tuần và các tuần thi / tuần bận
+### 2.1. Khung lịch 12 tuần, tuần thi và nghỉ Tết
 
-Khung lịch dự án kéo dài **12 tuần (84 ngày lịch)** từ `2026-12-07` đến `2027-02-28`, áp dụng **giả định tuần thi từ Task 03** (`01_co_cau_va_nang_luc_nguon_luc.md`, Mục 4.2 & 4.3):
+Khung lịch bắt đầu `2026-12-07`; Baseline kết thúc `2027-02-21`, còn buffer `7 ngày` đến hạn `28/02/2027`.
 
 | Giai đoạn / Tuần | Khoảng thời gian | Trạng thái | Công suất khả dụng/tuần/TV | Ghi chú tác động |
 | :--- | :---: | :---: | :---: | :--- |
-| **GĐ 1 (`1.1`) · Tuần 1–2** | `07/12/2026 – 20/12/2026` | **Tăng ca (`OT`)** | `12.00 h/tuần` | `PM` (`12.00 h` W1, `10.74 h` W2) & `BA` (`9.18 h` W2) dồn việc sớm. |
-| **GĐ 2 (`1.2`) · Tuần 3** | `21/12/2026 – 27/12/2026` | **Tăng ca (`OT`)** | `12.00 h/tuần` | `BA` (`11.23 h`), `QA` (`9.68 h`). |
-| **GĐ 2 (`1.2`) · Tuần 4** | `28/12/2026 – 03/01/2027` | Bình thường | `9.00 h/tuần` | Giữ trần chuẩn `9.00 h/w`. |
-| **GĐ 3 (`1.3`) · Tuần 5** | `04/01/2027 – 10/01/2027` | **Tăng ca (`OT`)** | `12.00 h/tuần` | `BA` (`9.43 h`), `DEV2` (`12.00 h`). |
+| **GĐ 1 (`1.1`) · Tuần 1–2** | `07/12/2026 – 20/12/2026` | Bình thường | `12.00 h/tuần` | Trần chung 12 h. |
+| **GĐ 2 (`1.2`) · Tuần 3–4** | `21/12/2026 – 03/01/2027` | Bình thường | `12.00 h/tuần` | Trần chung 12 h. |
+| **GĐ 3 (`1.3`) · Tuần 5** | `04/01/2027 – 10/01/2027` | Bình thường | `12.00 h/tuần` | Trần chung 12 h. |
 | **Tuần 6 (trong GĐ 3)** | `11/01/2027 – 17/01/2027` | **Tuần thi giữa kỳ** | **`5.25 h/tuần`** | Giữ nguyên công suất tuần thi (`7.0 h × 0.75`). |
-| **GĐ 3 (`1.3`) · Tuần 7–8** | `18/01/2027 – 31/01/2027` | Bình thường | `9.00 h/tuần` | Giữ trần chuẩn `9.00 h/w`. |
-| **GĐ 4 (`1.4`) · Tuần 9–10** | `01/02/2027 – 14/02/2027` | **Tăng ca (`OT`)** | `12.00 h/tuần` | W9: `DEV1/DEV2/QA` (`12.00 h`); W10: `DEV2` (`9.50 h`), `QA` (`11.40 h`). |
-| **GĐ 5 (`1.5`) · Tuần 11** | `15/02/2027 – 21/02/2027` | **Tăng ca (`OT`)** | `12.00 h/tuần` | `BA` (`12.00 h`). |
+| **GĐ 3 (`1.3`) · Tuần 7–8** | `18/01/2027 – 31/01/2027` | Bình thường | `12.00 h/tuần` | Trần chung 12 h. |
+| **GĐ 4 (`1.4`) · Tuần 9** | `01/02/2027 – 07/02/2027` | **Nghỉ Tết** | **`0 h/tuần`** | Không làm việc. |
+| **GĐ 4 (`1.4`) · Tuần 10** | `08/02/2027 – 14/02/2027` | Bình thường | `12.00 h/tuần` | Trần chung 12 h. |
+| **GĐ 5 (`1.5`) · Tuần 11** | `15/02/2027 – 21/02/2027` | Bình thường | `12.00 h/tuần` | Trần chung 12 h. |
 | **Tuần 12 (trong GĐ 5)** | `22/02/2027 – 28/02/2027` | **Tuần thi / Bảo vệ** | **`5.25 h/tuần`** | Giữ nguyên công suất tuần thi (`7.0 h × 0.75`). |
 
-### 2.2. Quỹ giờ khả dụng thực tế từng thành viên (`v1.2`, Baseline`84 ngày`)
+### 2.2. Quỹ giờ khả dụng thực tế từng thành viên
 
 Áp dụng thống nhất cho **cả 05 thành viên** (`PM`, `BA`, `DEV1`, `DEV2`, `QA`):
-- **Tuần bình thường (`W4, W7, W8`):** `9.00 h/tuần` *(12 h rảnh × 0.75)*.
-- **Tuần tăng ca (`W1, W2, W3, W5, W9, W10, W11`):** **`12.00 h/tuần`** *(16 h rảnh × 0.75 — không vượt trần `12 h` khả dụng/tuần/người)*.
+- **Tuần bình thường:** **`12.00 h/tuần`**.
 - **Tuần thi (`W6, W12`):** **`5.25 h/tuần`** *(7 h rảnh × 0.75)*.
-- **Gói giao thoa tuần thi (`1.3.3`–`1.3.6`, `1.5.2`–`1.5.4`):** `0.5 × 12.00 + 0.5 × 5.25 =` **`8.625 h/tuần/người`** *(hoặc `7.125 h/tuần/người` ở chế độ cơ sở `9.00 h/w` chưa tăng ca)*.
+- **W9 nghỉ Tết:** **`0 h/tuần`**.
 
 ### 2.3. Công thức quy đổi chuẩn Effort → Duration (Phương án B — theo người gánh nặng nhất)
 
 - **Thời lượng theo người gánh nặng nhất (`D12` trên CPM thuần sau nén):** $D = \left\lceil \dfrac{\max_r(\text{giờ vai trò } r)}{C_{\text{cá nhân}}} \times 7 \right\rceil$ *(đảm bảo không vai trò nào vượt công suất ngay cả khi gói chạy riêng lẻ).*
-- **Thời lượng thực tế trên lịch san nguồn lực `84 ngày` (`Dur_LVL`):** tính bằng mô phỏng san tải linh hoạt ngày-theo-ngày, cộng tất cả gói chạy song song, bảo đảm **`0` cặp `(Tuần, Vai trò)` vượt công suất**.
+- **Thời lượng thực tế trên lịch baseline Tết (`Dur_LVL`):** tính từ start/target cố định; ma trận tải kiểm tra trần tuần và nghịch Tết.
 - **Nguồn $E$:** cột `E (h)` Mục 2.3 của `02_bang_uoc_luong_pert_wbs.md` ($\Sigma E = 400.00\text{ h}$ — giữ nguyên).
-- **Tổng hợp các phương án đã phân tích:** `104 ngày` *(CPM thuần `9 h/w` chưa nén)* → `147 ngày` *(RCPSP không ngắt quãng, `0` quá tải)* → `130 ngày` *(san linh hoạt)* → `113 ngày` *(+ Fast-tracking 16 cạnh)* → `101 ngày` *(+ chia lại gói nghẽn)* → **`84 ngày`** *(+ tăng ca `12 h/w` tại 7 tuần không thi — **Baseline lập lại từ `07/12/2026`**)*.
 
 ---
 
@@ -77,7 +77,7 @@ Khung lịch dự án kéo dài **12 tuần (84 ngày lịch)** từ `2026-12-07
 
 > **Lưu ý Issue #:** 28 gói WBS ánh xạ đủ `#2`–`#30` trên GitHub Project `#18` (gói `1.1.5` gắn cặp `#5` và `#6` theo `02_bang_anh_xa_wbs_issues.md`). $E$ lấy từ PERT Mục 2.3 ($\Sigma E = 400.00\text{ h}$). Người phụ trách trực tiếp lấy theo Mục 3.4 & 7.2 của `03_danh_gia_va_can_bang_nguon_luc.md`.
 
-| Mã WBS | Issue # | Tên gói công việc | Phụ trách sau cân bằng & chia lại | Effort $E$ (h) | Vai trò nặng nhất (h) | Trùng tuần thi? | $D_{\text{CPM}}$ (`12 h/w`) | `Dur_LVL` (lịch `84d`) |
+| Mã WBS | Issue # | Tên gói công việc | Phụ trách sau cân bằng & chia lại | Effort $E$ (h) | Vai trò nặng nhất (h) | Trùng tuần thi? | $D_{\text{CPM}}$ (`12 h/w`) | `Dur_LVL` |
 | :-: | :-: | :--- | :--- | ---: | ---: | :-: | ---: | ---: |
 | `1.1.1` | `#7` | Thành lập nhóm, phân vai, thiết lập kho Fork và nhánh `nhom4-66httt1` | `PM`, `DEV2`, `QA` | 9.20 | `PM` (4.58) | Không | **3** | **3** |
 | `1.1.2` | `#2` | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | `PM`, `QA` | 10.98 | `PM` (8.23) | Không | **5** | **7** |
@@ -109,7 +109,9 @@ Khung lịch dự án kéo dài **12 tuần (84 ngày lịch)** từ `2026-12-07
 | `1.5.4` | `#30` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | `PM`, `BA`, `DEV1`, `DEV2`, `QA` | 7.67 | `BA/DEV1` (1.54) | **Có (Tuần 12)** | **2** | **3** |
 | | | **Tổng 28/28 gói WBS Cấp 3 In-Scope** | | **400.00** | | | | |
 
-> **Ghi chú:** Cột `D_CPM (12 h/w)` là Duration theo người nặng nhất trên CPM thuần sau nén; cột `Dur_LVL` là số ngày lịch trải dài thực tế của gói trên **Schedule Baseline san nguồn lực `84 ngày`** (`0` quá tải tuần).
+> **Ghi chú:** Cột `D_CPM (12 h/w)` là Duration theo người nặng nhất; cột `Dur_LVL` là Duration lịch WBS. Ngày Gantt lấy từ start/target cố định; W9 nghỉ Tết `0 h`.
+>
+> **Quy tắc đọc:** TF/đường găng lấy từ mạng CPM có quan hệ FF mới; ngày Gantt lấy từ lịch baseline, không thay TF bằng độ trễ Gantt.
 
 ---
 
@@ -146,6 +148,8 @@ Khung lịch dự án kéo dài **12 tuần (84 ngày lịch)** từ `2026-12-07
 | `1.5.3` | Kiểm tra quy chuẩn kho GitHub (`.gitignore`, bảo mật) & mở PR | `1.5.1`, `1.5.2` | `FS` (`1.5.1`), `FF` (`1.5.2`) | `0` | Chỉ mở PR nộp bài sau khi HDSD xong (`1.5.1`) và đồng thời hoàn tất cùng lúc chốt báo cáo/slide (`FF` với `1.5.2`). |
 | `1.5.4` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với GVHD | `1.5.2`, `1.5.3` | `FS` | `0` | Phải có Slide/Báo cáo hoàn chỉnh và PR đã mở trên GitHub mới bước vào bảo vệ. |
 
+**Quan hệ FF bổ sung của baseline:** `1.3.3`, `1.3.4`, `1.3.5`, `1.3.6` `FF → 1.3.7`; `1.3.7 FF → 1.4.2, 1.4.3`; `1.4.2, 1.4.3 FF → 1.4.4`.
+
 ---
 
 ## 5. Kiểm tra tính hợp lệ mạng DAG và ghi chú bàn giao cho tệp 02
@@ -160,7 +164,7 @@ Khung lịch dự án kéo dài **12 tuần (84 ngày lịch)** từ `2026-12-07
 
 ### 5.2. Đầu vào bàn giao cho Nhiệm vụ 2 (`02_mang_cong_viec_va_duong_gang_cpm.md`)
 - Bảng **28 gói WBS** giữ nguyên mã `1.1.1`–`1.5.4`, Issue `#2`–`#30` và giữ nguyên toàn bộ quan hệ bắt buộc; **16 cạnh `FS`** đã được chuyển sang `SS/lead` trong bước Fast-tracking (liệt kê đầy đủ tại Mục 4 tệp `02` và Mục 4 tệp `03`).
-- Baseline  lập lại từ `2026-12-07` → `2027-02-28` (`84 ngày lịch`, `0` quá tải tuần với `12 h/w` tại 7 tuần tăng ca `W1,W2,W3,W5,W9,W10,W11`, giữ `W6, W12` ở `5.25 h/w`), **`P(đúng hạn) ≈ 50%`, không có buffer**.
+- Baseline cố định kết thúc `2027-02-21`; buffer `7 ngày` đến `2027-02-28`; W9 nghỉ Tết `0 h`; ma trận tải có `11` ô vượt trần.
 
 ---
 
@@ -168,4 +172,4 @@ Khung lịch dự án kéo dài **12 tuần (84 ngày lịch)** từ `2026-12-07
 
 | Phiên bản | Ngày | Người thực hiện | Nội dung |
 | :-: | :-: | :--- | :--- |
-| `v1.2` | 30/12/2026 | Nhóm `nhom4-66httt1` | **Thay đổi giả định quỹ giờ & chốt Baseline `84 ngày` (lập lại từ `07/12/2026`):** cập nhật công suất tuần thường `9.00 h/w`, tuần thi `W6/W12: 5.25 h/w`, 7 tuần OT `12.00 h/w`; Duration theo người nặng nhất (Phương án B) và `Dur_LVL` trên lịch san tải `84 ngày`. |
+| `v1.3` | 31/12/2026 | Nhóm `nhom4-66httt1` | **Baseline Tết cố định:** kết thúc `21/02/2027`, buffer `7 ngày`, 12 h/tuần, W6/W12 `5.25 h`, W9 `0 h`; thêm quan hệ FF và rà ma trận tải `11` ô vượt trần. |

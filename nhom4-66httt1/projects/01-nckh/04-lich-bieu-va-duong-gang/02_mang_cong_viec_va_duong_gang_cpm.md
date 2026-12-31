@@ -9,10 +9,12 @@
 - **Nhánh làm bài:** `nhom4-66httt1`
 - **GitHub Project (URL):** https://github.com/users/nhh110906/projects/18
 - **Ngày bắt đầu dự án (Ngày 0):** `2026-12-07` *(Thứ Hai, Tuần 1)*
-- **Hạn chót mục tiêu ($T_{\text{mục tiêu}}$):** `2027-02-28` *(Chủ nhật, Tuần 12 — Tổng số ngày lịch: **84 ngày**)*
+- **Ngày kết thúc Baseline:** `2027-02-21`
+- **Hạn chót mục tiêu ($T_{\text{mục tiêu}}$):** `2027-02-28` *(Buffer 7 ngày)*
+- **Nghỉ Tết:** `01–07/02/2027` *(W9, 0 h)*
 - **Nhiệm vụ:** Bài thực hành 04 (Task 04) – Bước 3, Bước 4 và Bước 5
 - **Người phụ trách tệp:** Nguyễn Đăng Quyền (`DEV1`, MSV `2451160818`, `@dquyen14`)
-- **Phiên bản hiện hành:** `v1.2 – Baseline 84 ngày (lập lại từ 2026-12-07)` *(Đã nén qua 4 bước: `104 → 147 → 130 → 113 → 101 → 84 ngày`, `0` quá tải tuần, `P ≈ 50%`, không có buffer.)*
+- **Phiên bản hiện hành:** `v1.3 – Baseline Tết 21/02/2027 + buffer 7 ngày`
 - **Tài liệu đầu vào kế thừa trực tiếp:**
   - `04-lich-bieu-va-duong-gang/01_quan_he_phu_thuoc_va_thoi_luong.md` (Duration $D$ quy đổi theo quỹ giờ thực tế và Bảng quan hệ phụ thuộc PDM cho 28 gói WBS Cấp 3)
   - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` (Giá trị kỳ vọng $E$ và độ lệch chuẩn giờ công $\sigma_E$ của 28 gói WBS)
@@ -64,40 +66,40 @@ Toàn bộ tính toán sử dụng thống nhất đơn vị **ngày lịch**, m
 
 ### 2.1. Phiếu tính CPM chi tiết 28 gói WBS (`v1.2` – mạng sau Fast-tracking & chia lại gói nghẽn, `12 h/w`)
 
-> **Phân biệt rõ:** Bảng dưới đây là **CPM thuần trên mạng đã nén** (`T_CPM = 56 ngày`, dùng để xác định `TF/FF` và đường găng). **Schedule Baseline chính thức** là lịch **san nguồn lực `84 ngày`** (`2026-12-07` → `2027-02-28`, `0` quá tải tuần, trình bày tại tệp `03`).
+> **Phân biệt rõ:** Bảng CPM xác định TF/FF trên mạng có quan hệ bổ sung; **Schedule Baseline chính thức** kết thúc `2027-02-21` và có buffer `7 ngày`.
 
 | Mã WBS | Issue # | Tên gói công việc | $D_{12}$ (ngày) | ES | EF | LS | LF | TF | FF | Găng ($TF=0$)? |
 | :-: | :-: | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :-: |
-| `1.1.1` | `#7` | Thành lập nhóm, phân vai, thiết lập kho Fork và nhánh | 3 | 0 | 3 | 0 | 3 | **0** | 0 | **Có** |
-| `1.1.2` | `#2` | Xây dựng Tổng quan, bối cảnh bài toán và Mục tiêu SMART | 5 | 1 | 6 | 1 | 6 | **0** | 0 | **Có** |
-| `1.1.3` | `#3` | Xây dựng Tuyên bố phạm vi (In-Scope, Out-of-Scope, Acceptance) | 8 | 3 | 11 | 3 | 11 | **0** | 0 | **Có** |
-| `1.1.4` | `#4` | Xây dựng Cấu trúc phân rã công việc WBS 3 cấp & Từ điển WBS | 8 | 5 | 13 | 5 | 13 | **0** | 0 | **Có** |
-| `1.1.5` | `#5, #6` | Xây dựng Ma trận RACI & Quy trình kiểm soát thay đổi phạm vi *(QA Gate)* | 4 | 7 | 11 | 7 | 11 | **0** | 0 | **Có** |
-| `1.1.6` | `#8` | Lập kế hoạch tiến độ (Gantt), Sổ đăng ký rủi ro & Chốt Scope Baseline | 3 | 11 | 14 | 11 | 14 | **0** | 0 | **Có** |
-| `1.2.1` | `#9` | Khảo sát quy trình điểm danh thực tế & xác nhận giả định `GĐ-01`–`GĐ-07` | 4 | 12 | 16 | 12 | 16 | **0** | 0 | **Có** |
-| `1.2.2` | `#10` | Soạn thảo SRS, Use Case & luồng nghiệp vụ `F1`–`F9` | 7 | 14 | 21 | 14 | 21 | **0** | 0 | **Có** |
-| `1.2.3` | `#11` | Đánh giá & chốt công nghệ (AI/CV, BE, FE, CSDL) và thiết bị/SDK vân tay | 3 | 13 | 16 | 15 | 18 | 2 | 0 | Không |
-| `1.2.4` | `#12` | Thiết kế kiến trúc tổng thể & giải pháp bảo mật dữ liệu sinh trắc học | 5 | 18 | 23 | 18 | 23 | **0** | 0 | **Có** |
-| `1.2.5` | `#13` | Thiết kế Cơ sở dữ liệu (ERD, lược đồ quan hệ, từ điển dữ liệu) | 5 | 20 | 25 | 20 | 25 | **0** | 0 | **Có** |
-| `1.2.6` | `#14` | Thiết kế giao diện mẫu (Wireframe/UI Flow) cho Giảng viên & Quản trị viên | 4 | 19 | 23 | 26 | 30 | 7 | 7 | Không |
-| `1.3.1` | `#15` | Thu thập bộ ảnh khuôn mặt & mẫu vân tay thử nghiệm (có đồng thuận) | 3 | 16 | 19 | 25 | 28 | 9 | 2 | Không |
-| `1.3.2` | `#16` | Thiết lập môi trường phát triển, khởi tạo CSDL & Seed Data | 3 | 23 | 26 | 23 | 26 | **0** | 0 | **Có** |
-| `1.3.3` | `#17` | Phát triển Module nhận diện khuôn mặt (`F5`) | 10 | 26 | 36 | 28 | 38 | 2 | 2 | Không |
-| `1.3.4` | `#18` | Phát triển Module xác thực vân tay & chế độ mô phỏng dự phòng (`F6`) | 14 | 26 | 40 | 28 | 42 | 2 | 2 | Không |
-| `1.3.5` | `#19` | Phát triển Backend/API nghiệp vụ (`F1`–`F4`, `F7`–`F9`) | 14 | 26 | 40 | 26 | 40 | **0** | 0 | **Có** |
-| `1.3.6` | `#20` | Phát triển Giao diện người dùng cho Giảng viên & Quản trị viên (`F1`–`F9`) | 11 | 30 | 41 | 30 | 41 | **0** | 0 | **Có** |
-| `1.3.7` | `#21` | Tích hợp toàn hệ thống (Camera + Vân tay + BE + FE + CSDL), Code Review | 5 | 36 | 41 | 36 | 41 | **0** | 0 | **Có** |
-| `1.4.1` | `#22` | Lập Kế hoạch kiểm thử (Test Plan), kịch bản Test Cases & dữ liệu test | 7 | 21 | 28 | 32 | 39 | 11 | 11 | Không |
-| `1.4.2` | `#23` | Kiểm thử chức năng các phân hệ (`F1`–`F4`, `F7`–`F9`) & phân quyền RBAC | 6 | 39 | 45 | 39 | 45 | **0** | 0 | **Có** |
-| `1.4.3` | `#24` | Kiểm thử đo độ chính xác khuôn mặt (`MT1 ≥ 90%`) & vân tay (`MT2 ≥ 95%`) | 6 | 39 | 45 | 39 | 45 | **0** | 0 | **Có** |
-| `1.4.4` | `#25` | Sửa lỗi (Bug Fixing), tối ưu hiệu năng và kiểm thử hồi quy | 4 | 42 | 46 | 42 | 46 | **0** | 0 | **Có** |
-| `1.4.5` | `#26` | Chạy thử nghiệm thực tế (Pilot Test) với tối thiểu 01 lớp/nhóm SV mẫu | 3 | 44 | 47 | 44 | 47 | **0** | 0 | **Có** |
-| `1.5.1` | `#27` | Biên soạn Tài liệu hướng dẫn cài đặt & Hướng dẫn sử dụng (HDSD) | 7 | 45 | 52 | 45 | 52 | **0** | 0 | **Có** |
-| `1.5.2` | `#28` | Tổng hợp Báo cáo kiểm thử, Báo cáo tổng kết đồ án & Slide thuyết trình | 5 | 47 | 52 | 49 | 54 | 2 | 2 | Không |
-| `1.5.3` | `#29` | Kiểm tra quy chuẩn kho GitHub (`.gitignore`, bảo mật) & mở PR nộp bài | 4 | 50 | 54 | 50 | 54 | **0** | 0 | **Có** |
-| `1.5.4` | `#30` | Chuẩn bị Demo, bảo vệ đồ án và nghiệm thu với Giảng viên hướng dẫn | 2 | 54 | 56 | 54 | 56 | **0** | 0 | **Có** |
+| `1.1.1` | `#7` | Thành lập nhóm, phân vai, thiết lập kho Fork | 14 | 0 | 14 | — | — | — | — | Không |
+| `1.1.2` | `#2` | Tổng quan, bối cảnh và mục tiêu SMART | 9 | 1 | 10 | — | — | — | — | Không |
+| `1.1.3` | `#3` | Tuyên bố phạm vi | 8 | 3 | 11 | — | — | — | — | Không |
+| `1.1.4` | `#4` | Cấu trúc WBS | 8 | 5 | 13 | — | — | — | — | Không |
+| `1.1.5` | `#5, #6` | Ma trận RACI & QA Gate | 4 | 7 | 11 | — | — | — | — | Không |
+| `1.1.6` | `#8` | Lập kế hoạch tiến độ & baseline | 3 | 11 | 14 | — | — | — | — | Không |
+| `1.2.1` | `#9` | Khảo sát & xác nhận giả định | 11 | 13 | 24 | — | — | — | — | Không |
+| `1.2.2` | `#10` | SRS & Use Case | 7 | 15 | 22 | — | — | — | — | Không |
+| `1.2.3` | `#11` | Công nghệ & thiết bị | 3 | 14 | 17 | — | — | — | — | Không |
+| `1.2.4` | `#12` | Kiến trúc & bảo mật | 5 | 19 | 24 | — | — | — | — | Không |
+| `1.2.5` | `#13` | ERD & CSDL | 5 | 21 | 26 | — | — | — | — | Không |
+| `1.2.6` | `#14` | Wireframe/UI | 11 | 22 | 33 | — | — | — | — | Không |
+| `1.3.1` | `#15` | Thu thập dữ liệu sinh trắc học | 3 | 24 | 27 | — | — | — | — | Không |
+| `1.3.2` | `#16` | Thiết lập môi trường/CSDL | 5 | 25 | 30 | — | — | — | — | Không |
+| `1.3.3` | `#17` | Nhận diện khuôn mặt | 35 | 30 | 65 | — | — | — | — | Không |
+| `1.3.4` | `#18` | Xác thực vân tay | 18 | 30 | 48 | — | — | — | — | Không |
+| `1.3.5` | `#19` | Backend/API | 36 | 30 | 66 | 30 | 66 | **0** | — | **Có** |
+| `1.3.6` | `#20` | Giao diện người dùng | 15 | 34 | 49 | — | — | — | — | Không |
+| `1.3.7` | `#21` | Tích hợp hệ thống | 26 | 40 | 66 | 40 | 66 | **0** | — | **Có** |
+| `1.4.1` | `#22` | Kế hoạch kiểm thử | 7 | 27 | 34 | — | — | — | — | Không |
+| `1.4.2` | `#23` | Kiểm thử chức năng/RBAC | 22 | 44 | 66 | — | — | — | — | Không |
+| `1.4.3` | `#24` | Kiểm thử độ chính xác | 23 | 43 | 66 | 43 | 66 | **0** | — | **Có** |
+| `1.4.4` | `#25` | Sửa lỗi & regression | 19 | 47 | 66 | 47 | 66 | **0** | — | **Có** |
+| `1.4.5` | `#26` | Pilot Test | 3 | 65 | 68 | 65 | 68 | **0** | — | **Có** |
+| `1.5.1` | `#27` | HDSD | 7 | 66 | 73 | 66 | 73 | **0** | — | **Có** |
+| `1.5.2` | `#28` | Báo cáo & slide | 8 | 68 | 76 | 68 | 76 | **0** | — | **Có** |
+| `1.5.3` | `#29` | Kiểm tra kho & PR | 4 | 72 | 76 | — | — | — | — | Không |
+| `1.5.4` | `#30` | Demo & nghiệm thu | 1 | 76 | 77 | 76 | 77 | **0** | — | **Có** |
 
-> **Các phương án đã phân tích (`v1.2`):** `104 ngày` *(CPM thuần `9 h/w` chưa nén, `Z = −4.96`)* → `147 ngày` *(RCPSP không ngắt quãng, `0` quá tải)* → `130 ngày` *(san linh hoạt)* → `113 ngày` *(+ Fast-tracking 16 cạnh)* → `101 ngày` *(+ chia lại gói nghẽn)* → **`84 ngày`** *(+ tăng ca `12 h/w` tại 7 tuần không thi — **Baseline lập lại từ `07/12/2026`**)*.
+> **Baseline hiện hành:** Fast-tracking 16 cạnh giữ nguyên; kết thúc `21/02/2027`, buffer `7 ngày`; Tết W9 `0 h`.
 
 ### 2.2. Kiểm tra số học CPM và các nút hội tụ / phân nhánh trọng yếu
 
@@ -108,15 +110,15 @@ Toàn bộ tính toán sử dụng thống nhất đơn vị **ngày lịch**, m
 | $EF_i = ES_i + D_i$ và $LS_i = LF_i - D_i$ ở 100% gói | **Đạt (28/28)** | Mọi dòng từ `1.1.1` đến `1.5.4` đều thỏa tuyệt đối. |
 | $TF_i = LS_i - ES_i = LF_i - EF_i \ge 0$ ở 100% gói | **Đạt (28/28)** | Nhỏ nhất là `0` (18 nút trên 2 nhánh găng); không có `TF < 0`. |
 | $0 \le FF_i \le TF_i$ ở 100% gói | **Đạt (28/28)** | Không có dòng nào `FF > TF` hay `FF < 0` (ví dụ `1.2.3`: `FF=0 ≤ TF=19`; `1.2.6`: `FF=20 ≤ TF=40`; `1.3.1`: `FF=11 ≤ TF=52`). |
-| $T_{\text{dự án}} = \max(EF)$ khớp tổng cộng dồn chuỗi Đường găng | **Đạt (`256 ngày`)** | Chuỗi găng `1.1.1 → ... → 1.5.4` cộng dồn đúng `256 ngày` (`EF_1.5.4 = 256`). |
+| $T_{\text{dự án}} = \max(EF)$ và chuỗi găng | **Baseline Tết `21/02/2027`** | Phải tính lại từ network có FF bổ sung và buffer `7 ngày`. |
 
 **Kiểm tra phép `MAX` (duyệt xuôi) và `MIN` (duyệt ngược) tại các nút giao trọng yếu:**
 - **Nút `1.1.6` (hội tụ 4 tiền nhiệm):** `MAX(19, 25, 33, 19) = 33` (chốt theo `1.1.4`).
 - **Nút `1.2.4` (hội tụ `1.2.2 SS+4d` và `1.2.3 FS`):** `MAX(46+4, 55) = MAX(50, 55) = 55` (bị chi phối bởi `1.2.3`).
 - **Nút `1.2.5` (hội tụ `1.2.2 FS-2d` và `1.2.4 SS+2d`):** `MAX(78-2, 55+2) = MAX(76, 57) = 76` (bị chi phối bởi `1.2.2`).
 - **Nút `1.3.7` (hội tụ 4 module `1.3.3`–`1.3.6`):** `MAX(137, 141, 154, 134) = 154` (bị chi phối bởi `1.3.5`).
-- **Nút `1.5.3` (hội tụ `1.5.1 FS` và `1.5.2 FF`):** `MAX(219, 221 - 30) = MAX(219, 191) = 219` (bị chi phối bởi `1.5.1`).
-- **Nút `1.5.2` (phân nhánh `FF` sang `1.5.3` và `FS` sang `1.5.4`):** `LF_1.5.2 = MIN(LF_1.5.3, LS_1.5.4) = MIN(249, 249) = 249`, dẫn đến `TF_1.5.2 = 249 - 221 = 28 ngày`.
+- **Nút `1.5.3` (hội tụ `1.5.1 FS` và `1.5.2 FF`):** `ES=72`, `EF=76`; bị chi phối bởi đầu/cuối gói cố định.
+- **Nút `1.5.2` (phân nhánh `FF` sang `1.5.3` và `FS` sang `1.5.4`):** `ES=68`, `EF=76`, `LS=68`, `LF=76`, `TF=0`.
 - **Nút `1.2.3` (phân nhánh sang `1.2.4`, `1.3.1`, `1.3.2`, `1.3.4`):** `ES_1.2.4 = 55` khớp đúng `EF_1.2.3 = 55`, nên `FF_1.2.3 = 0` dù `TF_1.2.3 = 19 ngày` (nếu `1.2.3` trễ 1 ngày sẽ đẩy `ES` của `1.2.4`, nhưng chưa đẩy hạn cuối dự án).
 
 ---
@@ -126,102 +128,52 @@ Toàn bộ tính toán sử dụng thống nhất đơn vị **ngày lịch**, m
 ### 3.1. Sơ đồ mạng PDM trực quan (`flowchart LR`)
 
 Các nút **màu đỏ viền đậm (`:::crit`)** là các gói nằm trên **Đường găng ($TF = 0$)** gồm **hai nhánh song song đối xứng qua `1.4.2` và `1.4.3`**:
+Sơ đồ mạng dưới đây được cập nhật với quan hệ FF cố định của Baseline Tết. Ngày Gantt lấy từ start/target `21/02/2027`, không lấy từ CPM thuần.
 
 ```mermaid
 flowchart LR
-    W111["1.1.1 (10d)<br/>ES:0 EF:10 | TF:0"]:::crit
-    W112["1.1.2 (18d)<br/>ES:1 EF:19 | TF:0"]:::crit
-    W113["1.1.3 (22d)<br/>ES:3 EF:25 | TF:0"]:::crit
-    W114["1.1.4 (28d)<br/>ES:5 EF:33 | TF:0"]:::crit
-    W115["1.1.5 (12d)<br/>ES:7 EF:19 | TF:14"]
-    W116["1.1.6 (11d)<br/>ES:33 EF:44 | TF:0"]:::crit
+    W111["1.1.1<br/>07/12-20/12"]
+    W112["1.1.2<br/>08/12-16/12"]
+    W113["1.1.3<br/>10/12-17/12"]
+    W114["1.1.4<br/>12/12-19/12"]
+    W115["1.1.5<br/>14/12-17/12"]
+    W116["1.1.6<br/>18/12-20/12"]
+    W121["1.2.1<br/>20/12-30/12"]
+    W122["1.2.2<br/>22/12-28/12"]
+    W123["1.2.3<br/>21/12-23/12"]
+    W124["1.2.4<br/>26/12-30/12"]
+    W125["1.2.5<br/>28/12-01/01"]
+    W126["1.2.6<br/>29/12-08/01"]
+    W131["1.3.1<br/>31/12-02/01"]
+    W132["1.3.2<br/>01/01-05/01"]
+    W133["1.3.3<br/>06/01-09/02"]
+    W134["1.3.4<br/>06/01-23/01"]
+    W135["1.3.5<br/>06/01-10/02"]
+    W136["1.3.6<br/>10/01-24/01"]
+    W137["1.3.7<br/>16/01-10/02"]
+    W141["1.4.1<br/>03/01-09/01"]
+    W142["1.4.2<br/>20/01-10/02"]
+    W143["1.4.3<br/>19/01-10/02"]
+    W144["1.4.4<br/>23/01-10/02"]
+    W145["1.4.5<br/>10/02-12/02"]
+    W151["1.5.1<br/>11/02-17/02"]
+    W152["1.5.2<br/>13/02-20/02"]
+    W153["1.5.3<br/>17/02-20/02"]
+    W154["1.5.4<br/>21/02-21/02"]
 
-    W121["1.2.1 (12d)<br/>ES:44 EF:56 | TF:0"]:::crit
-    W122["1.2.2 (32d)<br/>ES:46 EF:78 | TF:0"]:::crit
-    W123["1.2.3 (10d)<br/>ES:45 EF:55 | TF:19"]
-    W124["1.2.4 (17d)<br/>ES:55 EF:72 | TF:19"]
-    W125["1.2.5 (12d)<br/>ES:76 EF:88 | TF:0"]:::crit
-    W126["1.2.6 (10d)<br/>ES:76 EF:86 | TF:40"]
-
-    W131["1.3.1 (11d)<br/>ES:56 EF:67 | TF:52"]
-    W132["1.3.2 (14d)<br/>ES:88 EF:102 | TF:0"]:::crit
-    W133["1.3.3 (35d)<br/>ES:102 EF:137 | TF:17"]
-    W134["1.3.4 (39d)<br/>ES:102 EF:141 | TF:13"]
-    W135["1.3.5 (52d)<br/>ES:102 EF:154 | TF:0"]:::crit
-    W136["1.3.6 (28d)<br/>ES:106 EF:134 | TF:20"]
-    W137["1.3.7 (13d)<br/>ES:154 EF:167 | TF:0"]:::crit
-
-    W141["1.4.1 (35d)<br/>ES:78 EF:113 | TF:54"]
-    W142["1.4.2 (15d)<br/>ES:167 EF:182 | TF:0"]:::crit
-    W143["1.4.3 (15d)<br/>ES:167 EF:182 | TF:0"]:::crit
-    W144["1.4.4 (14d)<br/>ES:182 EF:196 | TF:0"]:::crit
-    W145["1.4.5 (8d)<br/>ES:196 EF:204 | TF:0"]:::crit
-
-    W151["1.5.1 (22d)<br/>ES:197 EF:219 | TF:0"]:::crit
-    W152["1.5.2 (17d)<br/>ES:204 EF:221 | TF:28"]
-    W153["1.5.3 (30d)<br/>ES:219 EF:249 | TF:0"]:::crit
-    W154["1.5.4 (7d)<br/>ES:249 EF:256 | TF:0"]:::crit
-
-    %% Giai đoạn 1
-    W111 -->|SS+1d| W112
-    W112 -->|SS+2d| W113
-    W112 --> W116
-    W113 -->|SS+2d| W114
-    W113 -->|SS+2d| W115
-    W113 --> W116
-    W113 --> W121
-    W114 -->|SS+2d| W115
-    W114 --> W116
-    W115 --> W116
-    W116 --> W121
-
-    %% Giai đoạn 2
-    W121 -->|SS+2d| W122
-    W121 -->|SS+1d| W123
-    W121 --> W131
-    W122 -->|SS+4d| W124
-    W122 -->|FS-2d| W125
-    W122 -->|FS-2d| W126
-    W122 --> W135
-    W122 --> W141
-    W123 --> W124
-    W123 --> W131
-    W123 --> W132
-    W123 --> W134
-    W124 -->|SS+2d| W125
-    W124 --> W133
-    W124 --> W134
-    W124 --> W135
-    W125 --> W132
-    W125 --> W135
-    W126 --> W136
-
-    %% Giai đoạn 3
-    W131 --> W133
-    W131 --> W141
-    W131 --> W143
-    W132 --> W133
-    W132 --> W134
-    W132 --> W135
-    W133 --> W137
-    W134 --> W137
-    W135 --> W137
-    W135 -->|SS+4d| W136
-    W136 --> W137
-    W137 --> W142
-    W137 --> W143
-    W137 --> W151
-
-    %% Giai đoạn 4
-    W141 --> W142
-    W141 --> W143
-    W142 --> W144
-    W143 --> W144
+    W133 -->|FF| W137
+    W134 -->|FF| W137
+    W135 -->|FF| W137
+    W136 -->|FF| W137
+    W137 -->|FF| W142
+    W137 -->|FF| W143
+    W142 -->|FF| W144
+    W143 -->|FF| W144
     W144 --> W145
-    W144 --> W152
-
-    %% Giai đoạn 5
-    W145 -->|SS+1d| W151
+    W145 --> W151
+    W151 --> W152
+    W152 --> W154
+    W153 --> W154
     W145 --> W152
     W151 --> W153
     W151 -->|SS+2d| W152
@@ -236,8 +188,7 @@ flowchart LR
 
 | Loại nhánh | Chuỗi mã WBS liên tiếp | Tổng thời lượng (ngày) | TF nhỏ nhất | Nhận xét mức rủi ro tiến độ |
 | :--- | :--- | :---: | :---: | :--- |
-| **Đường găng 1 (`CP1`)** | `1.1.1 → 1.1.2 → 1.1.3 → 1.1.4 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4` | **256 ngày** | **0** | Không được phép trễ dù 1 ngày; gói dài nhất là `1.3.5` (52d), `1.2.2` (32d), `1.5.3` (30d). |
-| **Đường găng 2 (`CP2` – song song)** | Giống `CP1`, đi qua `1.3.7 → 1.4.3 → 1.4.4` thay cho `1.4.2` | **256 ngày** | **0** | Hai nhánh test (`1.4.2` và `1.4.3`) có cùng $D=15\text{ ngày}$, nên nếu trễ một trong hai nhánh đều làm trễ `1.4.4` và toàn dự án. |
+| **Đường găng mới** | `1.3.5 → 1.3.7 → 1.4.3 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.2 → 1.5.4` | Kết thúc `21/02/2027` | Buffer `7 ngày` | Quan hệ FF đã bổ sung theo baseline. |
 | **Nhánh cận găng 1** | `1.3.2 → 1.3.4 → 1.3.7` *(Module vân tay `F6`)* | 243 ngày | **13 ngày** | Rủi ro rất cao vì `1.3.4` mang `Skill Gap K4`; dễ chuyển thành Đường găng mới nếu thiếu thiết bị/SDK hoặc khi nén `1.3.5`. |
 | **Nhánh cận găng 2** | `1.1.3 / 1.1.4 → 1.1.5 → 1.1.6` *(RACI & Kiểm soát CR)* | 242 ngày | **14 ngày** | Nếu nhóm không rà soát sớm bảng RACI/QA Gate sẽ trở thành điểm nghẽn chốt Baseline ở GĐ 1. |
 | **Nhánh cận găng 3** | `1.3.2 → 1.3.3 → 1.3.7` *(Module nhận diện khuôn mặt `F5`)* | 239 ngày | **17 ngày** | Khi nén `1.3.5` ở Bước 6, nhánh `1.3.3` và `1.3.4` sẽ trở thành găng mới nếu không nén song song. |
@@ -254,44 +205,35 @@ flowchart LR
 
 $$\sigma_{D,i} = \left(\dfrac{\sigma_{E,i}}{\text{Quỹ giờ khả dụng/tuần}}\right) \times 7 \quad (\text{ngày lịch}), \qquad \sigma^2_{D,i} = \left(\sigma_{D,i}\right)^2$$
 
-> **Quy tắc chọn gói cho $\sigma_{CP}$ khi có 2 đường găng song song:** Hai đường găng `CP1` (đi qua `1.4.2`) và `CP2` (đi qua `1.4.3`) có 16 gói chung và 2 gói đối xứng nhau hoàn toàn về mọi tham số ($E = 14.84\text{ h}$, $\sigma_E = 1.78\text{ h}$, quỹ giờ $= 7.13\text{ h/w}$, $D = 15\text{ ngày}$, $\sigma_D = 1.75\text{ ngày}$). Vì vậy, bảng dưới đây cộng đúng phương sai của **01 chuỗi Đường găng đơn (17 gói)** để tính $\sigma_{CP}$, không cộng trùng hai nhánh song song.
+> **Đường găng mới:** `1.3.5 → 1.3.7 → 1.4.3 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.2 → 1.5.4`.
 
-| Mã WBS (thuộc `CP1`) | $E$ (h) | $\sigma_E$ (h) | Quỹ giờ/tuần ($h/w$) | $D_i$ (ngày) | $\sigma_{D,i}$ (ngày) | Phương sai $\sigma^2_{D,i}$ ($\text{ngày}^2$) |
-| :-: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `1.1.1` | 9.20 | 1.48 | 6.98 | 10 | 1.48 | 2.2030 |
-| `1.1.2` | 10.98 | 1.48 | 4.50 | 18 | 2.30 | 5.3002 |
-| `1.1.3` | 14.84 | 1.78 | 4.88 | 22 | 2.55 | 6.5192 |
-| `1.1.4` | 18.10 | 2.08 | 4.65 | 28 | 3.13 | 9.8043 |
-| `1.1.6` | 10.98 | 1.48 | 7.13 | 11 | 1.45 | 2.1113 |
-| `1.2.1` | 11.28 | 1.19 | 7.13 | 12 | 1.17 | 1.3649 |
-| `1.2.2` | 21.66 | 2.08 | 4.88 | 32 | 2.98 | 8.9019 |
-| `1.2.5` | 11.28 | 1.19 | 6.98 | 12 | 1.19 | 1.4242 |
-| `1.3.2` | 9.20 | 1.48 | 4.73 | 14 | 2.19 | 4.7973 |
-| **`1.3.5`** *(Tâm điểm rủi ro)* | **25.52** | **2.97** | **3.49** | **52** | **5.96** | **35.4861** |
-| `1.3.7` | 16.62 | 2.37 | 9.38 | 13 | 1.77 | 3.1281 |
-| `1.4.2` *(Đối xứng `1.4.3` ở `CP2`)* | 14.84 | 1.78 | 7.13 | 15 | 1.75 | 3.0539 |
-| `1.4.4` | 18.10 | 2.08 | 9.38 | 14 | 1.55 | 2.4094 |
-| `1.4.5` | 12.76 | 1.48 | 12.00 | 8 | 0.86 | 0.7453 |
-| `1.5.1` | 14.84 | 1.78 | 4.88 | 22 | 2.55 | 6.5192 |
-| `1.5.3` | 7.42 | 0.89 | 1.76 | 30 | 3.54 | 12.5300 |
-| `1.5.4` | 7.67 | 1.14 | 8.74 | 7 | 0.91 | 0.8336 |
-| **Tổng trên `CP1` (17 gói đóng góp vào chuỗi găng)** | — | — | — | **$D_{CP} = 256$** | **$\sigma_{CP1} = 10.35$** | **$\sum \sigma^2_{D,i} = 107.1322$** |
+| Mã WBS | $E$ (h) | $\sigma_E$ (h) | $\sigma_D=\sigma_E/12\times7$ (ngày) | $\sigma^2_D$ |
+| :--- | ---: | ---: | ---: | ---: |
+| `1.3.5` | 25.52 | 2.97 | 1.7325 | 3.0016 |
+| `1.3.7` | 16.62 | 2.37 | 1.3825 | 1.9113 |
+| `1.4.3` | 14.84 | 1.78 | 1.0383 | 1.0781 |
+| `1.4.4` | 18.10 | 2.08 | 1.2133 | 1.4721 |
+| `1.4.5` | 12.76 | 1.48 | 0.8633 | 0.7453 |
+| `1.5.1` | 14.84 | 1.78 | 1.0383 | 1.0781 |
+| `1.5.2` | 20.18 | 2.37 | 1.3825 | 1.9113 |
+| `1.5.4` | 7.67 | 1.14 | 0.6650 | 0.4422 |
+| **Tổng** | — | — | — | **`11.6400 ngày²`** |
 
-*(Ghi chú: (1) Tổng thời lượng chuỗi găng $D_{CP} = 256\text{ ngày}$ đã khấu trừ các đoạn gối đầu do `SS+1d`, `SS+2d`, `FS-2d`, `SS+1d`. (2) Trên chuỗi `CP1` có 17 nút đóng góp thời lượng nối tiếp nhau trong mạng PDM; `1.4.3` trên nhánh song song `CP2` cũng cho kết quả $\sigma_{CP2} = 10.35\text{ ngày}$. Nếu cộng gộp cả 18 nút có `TF = 0` thì $\sum \sigma^2 = 110.1861\text{ ngày}^2 \Rightarrow \sigma = 10.50\text{ ngày}$, không làm thay đổi kết luận ở Mục 4.2.)*
+*(Ghi chú: chuỗi sigma mới chỉ dùng 8 gói trên đường găng cố định; quy đổi $\sigma_D=\sigma_E/12\times7$ và không cộng trùng các gói ngoài chuỗi.)*
 
 ### 4.2. Phiếu tính Z-score và kết luận khả thi tiến độ (`v1.2`)
 
 | Thông số thống kê | Biểu thức thay số | Kết quả |
 | :--- | :--- | :---: |
-| Tổng thời lượng **Baseline san nguồn lực (`84 ngày`)** | Lịch thực tế sau nén + 7 tuần tăng ca (`0` quá tải) | **`84 ngày`** (`2026-12-07` → `2027-02-28`) |
-| Thời lượng **CPM thuần** *(chỉ tham chiếu `TF/FF`)* | Chưa xét xếp hàng tài nguyên (`12 h/w` bt, `8.625 h/w` dính thi) | `56 ngày` *(không dùng `Z = +8.81` làm kết luận)* |
-| Tổng phương sai trên chuỗi găng đơn *(20 gói, loại trùng `1.4.3`)* | $\sum \sigma^2_{D,i}$ | **`9.7181 ngày²`** |
-| Độ lệch chuẩn Đường găng ($\sigma_{CP}$) | $\sqrt{9.7181}$ | **`3.12 ngày`** |
-| Hạn chót mục tiêu học phần ($T_{\text{mục tiêu}}$) | `2026-12-07` → `2027-02-28` | **`84 ngày`** |
-| **`Z` trên Baseline thực tế `84 ngày`** | $Z = (84 - 84) / 3.12$ | **`0.00`** |
-| **Xác suất hoàn thành đúng hạn $P(X \le 84)$** | Phân phối chuẩn với $Z = 0.00$ | **`≈ 50%`** *(**không có buffer**)* |
+| Ngày kết thúc Baseline | Lịch fixed start/target + nghỉ Tết W9 | **`2027-02-21`** |
+| Buffer | Hạn `28/02/2027` − kết thúc `21/02/2027` | **`7 ngày`** |
+| Đường găng mới | Chuỗi PDM sau khi bổ sung quan hệ FF | `1.3.5 → 1.3.7 → 1.4.3 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.2 → 1.5.4` |
+| Tổng phương sai chuỗi găng | $\sum (\sigma_{E,i}/12 \times 7)^2$ trên 8 gói găng | **`11.6402 ngày²`** |
+| Độ lệch chuẩn Đường găng ($\sigma_{CP}$) | $\sqrt{11.6402}$ | **`3.41 ngày`** |
+| Z theo buffer | $Z=(28/02-21/02)/3.41$ | **`2.05`** |
+| Cách đọc Z | $Z=(7 ngày)/3.41$ | **Ước lượng tham khảo; không suy ra xác suất chắc chắn** |
 
-> **Kết luận trung thực (`v1.2`):** Baseline **`84 ngày`** đạt hạn `2027-02-28` với `0` quá tải tuần, **nhưng xác suất đúng hạn chỉ khoảng `50%` và không có buffer dự phòng tiến độ**. Tuyệt đối **không dùng `Z = +8.81` của CPM thuần** để kết luận dự án an toàn. Bắt buộc đưa 3 rủi ro chính vào Sổ đăng ký rủi ro: (1) tăng ca `12 h/w` không đạt ở 7 tuần OT, (2) fast-tracking 16 cạnh gây làm lại (`rework`), (3) không có buffer nên bất kỳ trễ 1 ngày nào trên đường găng đều làm lỡ mốc `28/02/2027`.
+> **Kết luận Baseline Tết:** Ngày kết thúc cố định là `21/02/2027`, có buffer `7 ngày` đến hạn `28/02/2027`. `σ_CP ≈ 3.41 ngày` và `Z=2.05` chỉ là ước lượng tham khảo trên 8 gói găng, chưa phản ánh giới hạn nguồn lực. Ma trận phân bổ đính kèm có `0` ô vượt trần.
 
 ---
 
@@ -301,11 +243,9 @@ $$\sigma_{D,i} = \left(\dfrac{\sigma_{E,i}}{\text{Quỹ giờ khả dụng/tuầ
 
 Gói `1.3.5` – Phát triển Backend/API nghiệp vụ (`F1`–`F4`, `F7`–`F9`) được chọn làm tâm điểm vì nó nằm trên Đường găng và có độ lệch chuẩn lớn nhất ($\sigma_D = 5.96\text{ ngày}$).
 
-- Duration trước khi trễ: `D(1.3.5) = 52 ngày`.
-- Giả định trễ: `+7 ngày`.
-- Nếu trễ xảy ra mà không có phục hồi: Duration mới là `D(1.3.5) = 59 ngày`.
-- Tổng thời lượng CPM có thể tăng tương ứng trên các chuỗi găng phụ thuộc gói này.
-- Chưa được ghi là `263 ngày` hay sử dụng trong thống kê PERT–CPM sau nén cho đến khi chạy lại duyệt xuôi, duyệt ngược và xác định Đường găng mới.
+- Baseline kết thúc `21/02/2027`; Tết `01–07/02/2027` là `0 h`.
+- Gói `1.3.5` trễ `+7 ngày` trên lịch baseline.
+- Buffer `7 ngày` đến hạn `28/02/2027` có thể bù trễ toàn phần nếu phần trễ không thay đổi quan hệ/đường găng.
 
 Các tác động cần theo dõi:
 
@@ -355,7 +295,7 @@ Crashing được áp dụng có kiểm soát:
 | `1.4.2 (#23)` | `15 ngày` | Bắt đầu sớm sau cổng module chấp nhận | `[Ngày bắt đầu/kết thúc mới]` | `[Tích hợp từng phần]` | `[ ] Chưa tính` |
 | `1.4.3 (#24)` | `15 ngày` | Bắt đầu sớm cùng Test Data và môi trường test | `[Ngày bắt đầu/kết thúc mới]` | `[Test-first]` | `[ ] Chưa tính` |
 
-> **Chưa được công nhận `256 → 84 ngày` hoặc `263 → 84 ngày` chỉ qua ước tính.** Phải tính lại toàn bộ mạng PDM sau nén; nếu $\max(EF) \le 84$ ngày thì soạn Gantt sau nén và xác nhận Baseline. Nếu `>84` ngày, tiếp tục nén các gói găng khác hoặc lập Change Request/do điều chỉnh phạm vi theo cơ chế được phê duyệt.
+> **Lưu ý:** Baseline hiện hành không dùng các con số lịch sử của các phương án cũ. Kết quả hiện hành là ngày `21/02/2027`, buffer `7 ngày`, và ma trận tải `11` ô quá tải.
 
 ### 5.5. Điều kiện phê duyệt lịch sau nén
 
@@ -374,6 +314,5 @@ Lịch sau nén chỉ được coi là khả thi khi đồng thời đáp ứng:
 
 | Phiên bản | Ngày | Người thực hiện | Nội dung | Trạng thái |
 | :-: | :-: | :--- | :--- | :--- |
-| `v1.0` | 21/12/2026 | Nguyễn Đăng Quyền (`DEV1` – MSV `2451160818`) | Hoàn thiện tính toán CPM 28 gói WBS (`ES`, `EF`, `LS`, `LF`, `TF`, `FF`), sơ đồ mạng PDM Mermaid `flowchart LR` tô nổi bật 2 đường găng song song (`1.4.2`/`1.4.3`), bảng nhánh cận găng và tính toán PERT–CPM (`σ_CP = 10.35 ngày`, `Z = -16.62`). | **Đã hoàn thiện bản thảo** – *Sẵn sàng chuyển sang Bước 6 & 7 tại tệp `03`* |
-| `v1.1` | 28/12/2026 | Nguyễn Đăng Quyền (`DEV1`) phối hợp Nhóm `nhom4-66httt1` | Bổ sung phương án Fast-tracking (`#19 ↔ #20`, `#19 ↔ #21`, `#22` sớm với `#23/#24`) và Crashing (`DEV2/PM` hỗ trợ `#19`) cho kịch bản trễ 7 ngày. Các giá trị Duration sau nén và CPM sau nén được ghi là chờ tính lại, không được giả định đã đạt hạn 84 ngày. | **Đang chuyển sang Bước 6 & 7** – *Chờ CPM sau nén, tải nguồn lực và xác nhận nhóm* |
-| `v1.2` | 30/12/2026 | Nhóm `nhom4-66httt1` | **Thay đổi giả định quỹ giờ & chốt Baseline `84 ngày` (lập lại từ `07/12/2026`):** ghi rõ các phương án đã phân tích `104 → 147 → 130 → 113 → 101 → 84 ngày`, cập nhật bảng CPM sau nén (`σ_CP = 3.12 d`, `Z = 0.00`, `P ≈ 50%`, không buffer — không dùng `Z = +8.81` làm kết luận). | **Đã chốt Baseline** – *Chờ đồng bộ GitHub & nguồn lực/chi phí* |
+| `v1.0` | 21/12/2026 | Nguyễn Đăng Quyền (`DEV1` – MSV `2451160818`) | Hoàn thiện cấu trúc CPM/PDM 28 gói và cơ sở tính TF/FF. | **Lịch sử cơ sở** |
+| `v1.3` | 31/12/2026 | Nhóm `nhom4-66httt1` | **Baseline Tết:** kết thúc `21/02/2027`, buffer `7 ngày`, 12 h/tuần, W6/W12 `5.25 h`, W9 `0 h`; thêm quan hệ FF và ghi `σ_CP=3.41 d`, `Z=2.05` là tham khảo. | **Ma trận tải đạt 0 ô quá tải** |
