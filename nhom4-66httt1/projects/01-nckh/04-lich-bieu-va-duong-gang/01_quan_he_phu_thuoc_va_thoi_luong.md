@@ -35,7 +35,7 @@
 | Cây WBS 3 cấp (100% In-Scope) | `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` | `[x]` | 05 giai đoạn (`1.1`–`1.5`), **28 gói WBS Cấp 3** (`1.1.1`–`1.5.4`), 0 gói Out-of-Scope. |
 | GitHub Issues khớp 1–1 WBS Cấp 3 | `02-github-projects/02_bang_anh_xa_wbs_issues.md` | `[x]` | Issues `#2`–`#30` trên Project `#18` (`1.1.5` gắn `#5`, `#6` gồm QA Gate). |
 | Bảng Available Hours & lịch tuần thi | `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` | `[x]` | 12 h/tuần; W6/W12 `5.25 h/w`; W9 nghỉ Tết `0 h`. |
-| Bảng PERT đầy đủ $E, \sigma, V = \sigma^2$ | `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` | `[x]` | **28 gói** `1.1.1`–`1.5.4`, Effort Baseline $\Sigma E = 400.00\text{ h}$ (Mục 2.3), $\sigma = 9.72\text{ h}$, $P90 = 412.45\text{ h}$. |
+| Bảng PERT đầy đủ $E, \sigma, V = \sigma^2$ | `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` | `[x]` | **28 gói** `1.1.1`–`1.5.4`, Effort Baseline $\Sigma E = 400.00\text{ h}$ (Mục 2.3), $\sigma = 9.71\text{ h}$, $P90 = 412.45\text{ h}$. |
 | Bảng phân công sau cân bằng | `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` | `[x]` | Baseline kết thúc `21/02/2027` dùng phân công (`PM 80.25 | BA 77.95 | DEV1 71.86 | DEV2 81.51 | QA 88.43`, `BAC = 91.280.200 VNĐ`). |
 
 ---
