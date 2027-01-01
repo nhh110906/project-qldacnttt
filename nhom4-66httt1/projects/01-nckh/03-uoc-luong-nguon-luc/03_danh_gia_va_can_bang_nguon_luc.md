@@ -191,7 +191,7 @@ Mỗi ô: `Demand (h)` *(Available h – Utilization %)*. Ô in đậm là ô `>
 | **B17** | `1.5.2` | BA | `1.5` → `1.4` | 2.49 | Tuần 9–10 | Soạn khung Báo cáo tổng kết và Slide song song kiểm thử |
 | **B18** | `1.5.2` | PM | `1.5` → `1.4` | 2.14 | Tuần 9–10 | Soạn khung Báo cáo tổng kết và Slide song song kiểm thử |
 
-**Điều chỉnh so với khuyến nghị ở tệp 02 (Mục 5.4):** tệp `02` đề xuất giữ `Code Freeze` cuối Tuần 8. Với quỹ giờ khả dụng **`12.00 h/tuần thường` (`5.25 h/tuần thi`, Tuần 6 và Tuần 12)**, nhóm chuyển thành **`Feature Freeze` cuối Tuần 8** (không nhận thêm tính năng mới, mọi tính năng `F1`–`F9` đã chạy được) và **`Code Freeze` cuối Tuần 9** (Tuần 9 chỉ dành cho hoàn thiện, tối ưu và sửa lỗi theo các dòng B06–B09). Không phát sinh tính năng nào ngoài phạm vi.
+**Mốc đóng băng hiện hành:** `Feature Freeze` `31/01/2027` (cuối Tuần 8), `Code Freeze` `10/02/2027` (sau tích hợp `1.3.7`). Sau `Feature Freeze` không nhận thêm tính năng; sau `Code Freeze` chỉ sửa lỗi.
 
 ### 3.4. Phân bổ giờ sau điều chuyển RACI theo từng gói (đầu vào cập nhật RACI)
 
@@ -563,3 +563,7 @@ Nguồn: tệp `01` (Mục 5), tệp `05` (Mục 2 và 4), tệp `02` (Mục 7.1
 | `v1.1` | 30/12/2026 | Nhóm `nhom4-66httt1` | Hoàn thiện Utilization và danh sách ô theo dõi theo Capacity ban đầu. |
 | `v1.2` | 30/12/2026 | Nhóm `nhom4-66httt1` | **Đã phân bổ sai số làm tròn** trong Mục 3.4 (tối đa `0.02 h`/ô, chỉ chỉnh vai trò đã có giờ) để 28 dòng khớp đúng `E` PERT và 5 cột khớp đúng `81.75 | 84.45 | 81.86 | 80.01 | 71.93 = 400.00 h`. Tính lại Mục 4.2 từ Mục 3.4 + Bảng B; giữ nguyên dòng tổng và không sửa Bảng B *(đã kiểm chứng tự động bằng script)*. |
 | `v1.3` | 31/12/2026 | Nhóm `nhom4-66httt1` | **Baseline Tết:** cập nhật Capacity `592.50 h`, ma trận `5 × 12` đúng phân bổ đính kèm, kết thúc `21/02/2027`, buffer `7 ngày`, `0` ô quá tải. |
+
+
+
+> **Ghi chú làm tròn:** cộng các ô tuần đã làm tròn 2 chữ số có thể lệch `0.01 h` (`BA`, `QA`) so với tổng chính thức.

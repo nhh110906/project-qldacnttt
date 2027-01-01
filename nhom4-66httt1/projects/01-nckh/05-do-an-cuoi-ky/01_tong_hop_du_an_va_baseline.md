@@ -22,9 +22,9 @@ Hoạt động điểm danh thủ công bằng gọi tên hoặc ký giấy tạ
 
 | Mã | Mục tiêu | S – Cụ thể | M – Đo lường được | A – Khả thi | R – Phù hợp | T – Thời hạn |
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| **MT1** | Nhận diện khuôn mặt (`F5`) | Xây dựng module đăng ký mẫu, trích xuất đặc trưng và điểm danh từ camera | Độ chính xác nhận diện đạt **≥ 90%** trên tập dữ liệu kiểm thử của nhóm | Dùng thư viện AI/CV mã nguồn mở chạy cục bộ | Giải quyết trực tiếp điểm danh nhanh & chống điểm danh hộ | Hoàn thành trước Giai đoạn 4 (`01/02/2027`) |
-| **MT2** | Xác thực vân tay (`F6`) | Tích hợp đầu đọc vân tay USB kèm lớp `FingerprintProvider` Simulator dự phòng | Tỷ lệ xác thực thành công **≥ 95%** với mẫu vân tay đã đăng ký | Dùng đầu đọc USB phổ thông có SDK hỗ trợ | Bổ sung phương thức xác thực thay thế tin cậy cho `MT1` | Hoàn thành song song hoặc ngay sau `MT1` (`01/02/2027`) |
-| **MT5** | Kiểm thử & chạy thử nghiệm | Thực hiện kiểm thử chức năng, đo độ chính xác sinh trắc học và Pilot Test | Có bộ kịch bản kiểm thử (~40 test cases), báo cáo độ chính xác & biên bản chạy thử với tối thiểu **01 lớp/nhóm sinh viên mẫu (~20 SV)** | Có thành viên chuyên trách `QA` và kế hoạch thu mẫu đồng thuận | Bảo đảm chất lượng sản phẩm trước khi bàn giao | Hoàn thành trước khi khóa kho nộp bài (`14/02/2027`) |
+| **MT1** | Nhận diện khuôn mặt (`F5`) | Xây dựng module đăng ký mẫu, trích xuất đặc trưng và điểm danh từ camera | Độ chính xác nhận diện đạt **≥ 90%** trên tập dữ liệu kiểm thử của nhóm | Dùng thư viện AI/CV mã nguồn mở chạy cục bộ | Giải quyết trực tiếp điểm danh nhanh & chống điểm danh hộ | Hoàn thành và đo xong trước `10/02/2027` (gói `1.4.3`), trước Pilot |
+| **MT2** | Xác thực vân tay (`F6`) | Tích hợp đầu đọc vân tay USB kèm lớp `FingerprintProvider` Simulator dự phòng | Tỷ lệ xác thực thành công **≥ 95%** với mẫu vân tay đã đăng ký | Dùng đầu đọc USB phổ thông có SDK hỗ trợ | Bổ sung phương thức xác thực thay thế tin cậy cho `MT1` | Hoàn thành và đo xong trước `10/02/2027` (gói `1.4.3`), trước Pilot |
+| **MT5** | Kiểm thử & chạy thử nghiệm | Thực hiện kiểm thử chức năng, đo độ chính xác sinh trắc học và Pilot Test | Có bộ kịch bản kiểm thử (~40 test cases), báo cáo độ chính xác & biên bản chạy thử với tối thiểu **01 lớp/nhóm sinh viên mẫu (~20 SV)** | Có thành viên chuyên trách `QA` và kế hoạch thu mẫu đồng thuận | Bảo đảm chất lượng sản phẩm trước khi bàn giao | Hoàn thành trước khi khóa kho nộp bài (Pilot `10–12/02/2027`, báo cáo xong trước `21/02/2027`) |
 
 *(Ghi chú: Hai mục tiêu bổ trợ `MT3` – Quản lý dữ liệu điểm danh và `MT4` – Giao diện cho Giảng viên/Quản trị viên được kế thừa đầy đủ trong `F1`–`F4`, `F7`–`F9` tại Task 01.)*
 
@@ -42,7 +42,7 @@ Hoạt động điểm danh thủ công bằng gọi tên hoặc ký giấy tạ
 
 - **Phạm vi (`Scope`):** Triển khai đúng 09 phân hệ `F1`–`F9`, 28 gói WBS Cấp 3 (`1.1.1`–`1.5.4`); **không** làm Mobile App, cổng sinh viên, CCTV toàn phòng, 3D Liveness, tích hợp LMS/SSO/cửa từ hay Cloud dài hạn.
 - **Thời gian (`Schedule`):** Khung học phần **12 tuần** (`07/12/2026` – `28/02/2027`, **84 ngày lịch**); khóa kho Đồ án Cuối kỳ trước buổi bảo vệ chính thức **24 giờ**.
-- **Nguồn lực (`Resource`):** 05 thành viên bán thời gian, quỹ giờ khả dụng `500.00 h` (`100.00 h/người`, `Focus Factor = 0.75`), không tăng ca đột biến.
+- **Nguồn lực (`Resource`):** 05 thành viên bán thời gian; giả định `16 h` rảnh/tuần (tuần thi `7 h`), `Focus Factor 0.75`, quỹ `592.50 h` (`118.50 h/người`).
 - **Công nghệ & Hạ tầng:** Chạy cục bộ/LAN (`GĐ-01`) với 01 webcam và 01 đầu đọc vân tay USB (có Simulator dự phòng theo `GĐ-02`), ưu tiên mã nguồn mở (`0 VNĐ` bản quyền).
 - **Bảo mật dữ liệu:** Dữ liệu sinh trắc học thử nghiệm chỉ thu thập khi có đồng thuận (`GĐ-04`), lưu cục bộ dạng vector đặc trưng/mã hóa, **tuyệt đối không đẩy lên GitHub**.
 
@@ -69,21 +69,20 @@ Số liệu dưới đây được khóa đồng bộ từ `01-pham-vi-du-an/`, 
 | :--- | :--- | :--- |
 | Tổng nỗ lực kỳ vọng PERT ($\sum E$) | **`400.00 h`** *(Baseline P50)* | `1.1: 75.38 h` · `1.2: 74.79 h` · `1.3: 128.20 h` · `1.4: 71.52 h` · `1.5: 50.11 h` |
 | Phương sai / Độ lệch chuẩn / `P90` | $\sum\sigma^2 = 94.2944$ · $\sigma = 9.71\text{ h}$ · **`P90 = 412.45 h`** | `02_bang_uoc_luong_pert_wbs.md` Mục `3.1`–`3.2` |
-| Quỹ giờ khả dụng (`Focus Factor = 0.75`) | **`500.00 h`** (`100.00 h/thành viên`) | Dự phòng Task 03 (`15%`): `60.00 h` → tổng có dự phòng `460.00 h` (`92.0%` quỹ) |
-| **Utilization trước cân bằng** | TB `80.0%` · Max–Min **`47.5 điểm %`** · `7/25` ô > 100% | `PM 56.0%` · `BA 83.3%` · `DEV1 93.9%` · **`DEV2 103.5%` (quá tải)** · `QA 63.2%` |
-| **Utilization sau cân bằng tải** | TB `80.0%` · Max–Min **`12.5 điểm %`** · **`0/25` ô > 100%** | `PM 81.8%` (`81.75 h`) · `BA 84.5%` (`84.45 h`) · `DEV1 81.9%` (`81.86 h`) · `DEV2 80.0%` (`80.01 h`) · `QA 71.9%` (`71.93 h`) |
+| Quỹ giờ khả dụng (`Focus Factor = 0.75`) | **`592.50 h`** (`118.50 h/thành viên`) | Dự phòng `15%`: `60.00 h` → `460.00 h` (`77.6%` quỹ) |
+| **Utilization trước cân bằng** | TB `67.5%` | `6/25` ô giai đoạn × vai trò vượt `100%` |
+| **Utilization sau cân bằng tải** | TB `67.5%` · Max–Min `14.0 điểm %` · `0/60` ô tuần quá tải | `PM 67.7%` (`80.25 h`) · `BA 65.8%` (`77.95 h`) · `DEV1 60.6%` (`71.86 h`) · `DEV2 68.8%` (`81.51 h`) · `QA 74.6%` (`88.43 h`) |
 | Rủi ro kỹ năng & việc ẩn chính | `Skill Gap K4` (SDK vân tay) · `8` nhóm việc ẩn `HW-1`–`HW-8` (`83.67 h`, đã nhúng trong `400.00 h`) | `02` Mục `4.2`, `03` Mục `5` |
 
 ### 2.3. Schedule Baseline (Task 04)
 
 | Chỉ tiêu | Giá trị ghi nhận | Ghi chú kiểm soát |
 | :--- | :--- | :--- |
-| Ngày bắt đầu – Hạn chót mục tiêu | **`2026-12-07` → `2027-02-28`** (**`84` ngày lịch**) | `01_quan_he_phu_thuoc_va_thoi_luong.md`, Project `#18` |
-| Thời lượng Đường găng trước nén ($D_{CP}$) | **`256 ngày lịch`** | Quy đổi theo công suất bán thời gian ban đầu |
-| Độ lệch chuẩn Đường găng ($\sigma_{CP}$) | **`10.35 ngày`** ($\sum\sigma^2_D = 107.1322\text{ ngày}^2$) | `02_mang_cong_viec_va_duong_gang_cpm.md` Mục `4.1` |
-| Chỉ số chuẩn hóa $Z$ & Xác suất đúng hạn | **`Z = -16.62`** ($P(X \le 84) \approx \mathbf{0.00\%}$) | Cần tái tính CPM sau nén (`Fast-tracking` + `Crashing`) |
-| Cấu trúc Đường găng (`TF = 0`) | **02 nhánh song song** (`CP1` qua `1.4.2`, `CP2` qua `1.4.3`), **18 Issues** gắn nhãn `critical-path` (`#B60205`) | `#2, #3, #4, #7, #8, #9, #10, #13, #16, #19, #21, #23, #24, #25, #26, #27, #29, #30` |
-| Điểm nghẽn chính & nhánh cận găng | **`1.3.5` Backend/API (`#19`)**: $D=52\text{ d}$, chiếm **33.1%** phương sai Đường găng | Cận găng: `1.3.4` (`TF=13d`), `1.1.5` (`14d`), `1.3.3` (`17d`), `1.2.3→1.2.4` (`19d`), `1.3.6` (`20d`) |
+| Ngày bắt đầu – Hạn chót | **`2026-12-07` → `2027-02-28`** (`84 ngày`) | Project `#18` |
+| Kết thúc theo baseline | **`2027-02-21`** (`77 ngày`), buffer **`7 ngày`** | Lịch san nguồn lực, nghỉ Tết `01–07/02` |
+| CPM thuần | `54 ngày`, `σ_CP ≈ 5.24 ngày` | Không xét nguồn lực và Tết; chỉ dùng tính float, đường găng |
+| Đường găng | Xem tệp `02_mang_cong_viec_va_duong_gang_cpm.md` Mục 3 | Nhãn `critical-path` trên GitHub đã cập nhật cho 22 Issues |
+| Giả định quan trọng | `16 h` rảnh/tuần/người | Khai báo ban đầu `3.0–3.5 h`; đây là rủi ro `R-02` |
 
 > **Liên kết chi phí sang Tệp `02`:** Dự toán `BAC` trong Đồ án Cuối kỳ (`02_chi_phi_evm_va_rui_ro.md`) kế thừa trực tiếp tổng nỗ lực **`400.00 h`** sau cân bằng tải và áp dụng **đơn giá Junior/Fresher IT VN (`150.000–250.000 VNĐ/h`) + dự phòng `10%`** theo đúng yêu cầu đề cương `CSE392` *(phân biệt với dự toán quy đổi học thuật `50.000–65.000 VNĐ/h` + dự phòng `15%` tại Task 03 tệp `05` – `23.429.350 VNĐ` nhân công)*.
 
@@ -95,7 +94,7 @@ Số liệu dưới đây được khóa đồng bộ từ `01-pham-vi-du-an/`, 
 
 | STT | Giai đoạn | Vấn đề tồn đọng / sai lệch phát hiện | Cách khắc phục đã thực hiện | Commit SHA | Người xử lý | Ngày |
 | :-: | :-: | :--- | :--- | :---: | :--- | :-: |
-| 1 | Task 01–04 | Số liệu giờ công chưa thống nhất giữa tài liệu Markdown và `Estimate` trên GitHub Project `#18` | Đồng bộ chuẩn **`400.00 h`** trên toàn bộ tài liệu Task 01–04 và 29 Issues (`#2`–`#30`), cập nhật `#5` (`8.46 h`) / `#6` (`2.82 h`), `#9` (`Done`) và `#31 [CR-01]` (`500.00 h` / `460.00 h = 92.0%` / `40.00 h`), gắn nhãn `critical-path` (`#B60205`) cho đủ 18 Issues | `553669b` | Nguyễn Duy Kiên | 26/12/2026 |
+| 1 | Task 01–04 | Số liệu giờ công chưa thống nhất giữa tài liệu Markdown và `Estimate` trên GitHub Project `#18` | Đồng bộ chuẩn **`400.00 h`** trên toàn bộ tài liệu Task 01–04 và 29 Issues (`#2`–`#30`), cập nhật `#5` (`8.46 h`) / `#6` (`2.82 h`), `#9` (`Done`) và `#31 [CR-01]` (`500.00 h` / `460.00 h = 92.0%` / `40.00 h`), gắn nhãn `critical-path` (`#B60205`) cho đủ 22 Issues | `553669b` | Nguyễn Duy Kiên | 26/12/2026 |
 | 2 | Task 01 | Tệp `04_raci_va_kiem_soat_pham_vi.md` còn thiếu Change Log đồng bộ `CR-01` và các mục chờ xác nhận | Cập nhật phiên bản `v1.2`, hoàn thiện ma trận RACI và Change Log (`CR-000`, `CR-01`) | `218a966` | Nguyễn Duy Kiên | 28/12/2026 |
 | 3 | Task 03 | Tệp `04_checklist_kiem_tra_uoc_luong.md` dừng ở bản khởi tạo `10/15`, chưa phản ánh kết quả tệp `03` và đồng bộ GitHub | Nâng lên `v1.1` (**`13/15` tiêu chí đạt**), ghi nhận `C10`, `C13`, `C14` đạt trên cơ sở commit thật | `1273c82` | Nguyễn Duy Kiên | 28/12/2026 |
 | 4 | Repo / Git | Commit `3d2651d` vô tình xóa `.gitignore`, `README.md`, `danhsachnhom.md` và ghi đè ngược `02_bang_uoc_luong_pert_wbs.md` | Khôi phục `.gitignore`, `README.md`, `danhsachnhom.md` trong commit `0e14175`; khôi phục `02_bang_uoc_luong_pert_wbs.md` chuẩn `400.00 h` trong commit `c2fea2b` | `0e14175`, `c2fea2b` | Nguyễn Thị Ngọc Khánh, Nguyễn Duy Kiên | 28/12/2026 |
@@ -106,7 +105,7 @@ Số liệu dưới đây được khóa đồng bộ từ `01-pham-vi-du-an/`, 
 
 | STT | Hạng mục tồn đọng | Tệp liên quan | Tác động | Người phụ trách |
 | :-: | :--- | :--- | :--- | :---: |
-| 1 | `01_co_cau_va_nang_luc_nguon_luc.md` Mục `4.2` ghi `3.0–3.5 h/tuần` chưa khớp với quỹ `100.00 h/thành viên` ở Mục `4.3` | Task 03 tệp `01`, Task 04 tệp `01`–`02` | Làm quy đổi Duration kéo dài tới **`D_CP = 256 ngày` (`Z = -16.62`)** | `BA` + `DEV1` (`[FINAL-03]`) |
+| 1 | Quỹ giờ `16 h/tuần` là giả định, chưa được thành viên xác nhận thực tế | Task 03, 04 | Không đạt thì baseline không khả thi | Cả nhóm |
 | 2 | Chưa xác nhận lại điểm Skill Matrix của `DEV1`, cấu hình laptop thật của 05 thành viên và tuần thi chính thức | Task 03 tệp `01` Mục `3.2`, `4.2`, `5.1` | 02 tiêu chí `C11`, `C12` đang giữ `[ ]` (`13/15`) | `DEV1` + Cả nhóm (`[FINAL-03]`) |
-| 3 | Chưa hoàn tất bảng tính lại CPM sau nén (`Fast-tracking` + `Crashing`) về `≤ 84 ngày` | Task 04 tệp `03`, `04` | 05 tiêu chí `S16`–`S20` đang giữ `[ ]` (`15/20`) | `PM` + `DEV1` (`[FINAL-03]`) |
+| 3 | Ngày, nhãn trên GitHub và ảnh Roadmap/Board đã cập nhật | Task 02, 04 | Minh chứng theo ngày `01/01/2027`, gồm 22 Issues `critical-path` | `PM` |
 | 4 | Một số commit Task 04 gắn nhầm tag `[task03]` (`443e415`, `b49b16d`, `5c03a74`) và `roadmap_baseline.png` cần rà soát khớp bộ 29 Issues In-Scope | Lịch sử Git & Task 04 `images/` | Không ảnh hưởng mã nguồn; lưu ý rút kinh nghiệm quy ước commit ở Đồ án Cuối kỳ | Cả nhóm |

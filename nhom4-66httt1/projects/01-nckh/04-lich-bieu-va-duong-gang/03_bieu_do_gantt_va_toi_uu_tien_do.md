@@ -195,11 +195,11 @@ Baseline kết thúc `21/02/2027`, buffer `7 ngày`. Trễ không quá buffer: t
 
 ### 6.1. Toàn bộ 29 Issues In-Scope (`-label:out-of-scope`)
 
-> **Lưu ý:** hai ảnh dưới đây chụp lịch cũ; cần chụp lại sau khi cập nhật ngày trên GitHub.
+> **Lưu ý:** Hai ảnh dưới đây đã cập nhật theo ngày `01/01/2027`.
 
 ![GitHub Roadmap - Schedule Baseline](images/roadmap_baseline.png)
 
-### 6.2. Nhóm 18 Issues thuộc Đường găng (`label:critical-path`)
+### 6.2. Nhóm 22 Issues thuộc Đường găng (`label:critical-path`)
 
 ![GitHub Roadmap - Critical Path](images/roadmap_critical_path.png)
 

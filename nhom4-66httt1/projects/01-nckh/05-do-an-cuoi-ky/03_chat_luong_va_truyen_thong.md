@@ -77,7 +77,7 @@ Mọi thẻ công việc trên GitHub Project `#18` đi qua luồng **04 cột c
 #### DoD-1. Tài liệu quản lý dự án & hồ sơ Markdown *(Task 01–04 và Đồ án Cuối kỳ tệp `01`–`05`)*
 - [ ] Đúng vị trí thư mục nhóm `nhom4-66httt1/projects/01-nckh/...`, đặt tên tệp đúng chuẩn chữ thường không dấu.
 - [ ] Đủ thông tin metadata đầu tệp (học phần `CSE392`, lớp `66HTTT1`, nhóm, đề tài, GVHD, người phụ trách, mã Issue liên kết).
-- [ ] Số liệu **nhất quán 100%** với 3 Baseline đã khóa tại `01_tong_hop_du_an_va_baseline.md` và `02_chi_phi_evm_va_rui_ro.md` (`28` gói WBS, `29` Issues `#2`–`#30`, `400.00 h`, `500.00 h`, `BAC = 92.413.200 VNĐ`, `PMB = 84.012.000 VNĐ`).
+- [ ] Số liệu **nhất quán 100%** với 3 Baseline đã khóa tại `01_tong_hop_du_an_va_baseline.md` và `02_chi_phi_evm_va_rui_ro.md` (`28` gói WBS, `29` Issues `#2`–`#30`, `400.00 h`, `592.50 h`, `BAC = 91.280.200 VNĐ`, `PMB = 82.982.000 VNĐ`).
 - [ ] Đáp ứng đủ nội dung bắt buộc theo đề bài / rubric (không để đoạn placeholder bỏ trống khi đã đóng `Done`).
 - [ ] Định dạng Markdown chuẩn (bảng không vỡ cột, sơ đồ Mermaid không lỗi cú pháp, ảnh minh chứng `< 2 MB` và đúng đường dẫn tương đối).
 - [ ] Đã được **ít nhất 01 thành viên khác rà soát chéo** (ưu tiên `PM` hoặc `QA`) và ghi nhận vào **Nhật ký phiên bản / Review Log**.
@@ -127,10 +127,10 @@ Toàn bộ các mục dưới đây được đối chiếu trực tiếp từ *
 | **`REV-05`** | `14/12/2026` | `CR-000` (Mô phỏng Mức 2 – `FingerprintProvider` Simulator, `images/issue_review_sample.png`) | DEV1 *(Quyền)* | DEV2 *(Kiên)* | Đánh giá 5 chiều = `8/15` (Mức 2); **Đạt có điều kiện** — yêu cầu đặc tả rõ phương thức interface `FingerprintProvider`, tách riêng tiêu chí Simulator và không dùng Simulator ký đạt `MT2 ≥ 95%`. | TB | **Đạt có điều kiện** | Commit `3d521df`, `03_phan_cong...` Phần C.2 |
 | **`REV-06`** | `21/12/2026` | Nhóm commit Task 04 (`443e415`, `b49b16d`) & Task 03 (`5c03a74` ngày `22/12`) | BA *(Khánh)*, DEV1 *(Quyền)* | PM *(Hoàng)* / DEV2 *(Kiên)* | **Lỗi quy ước commit:** 03 commit của Task 04 (Gantt, ảnh Roadmap) bị gắn nhầm nhãn `[task03]` trong commit message (ngoài ra `06f8ce2` ngày `28/12` gắn nhầm `[task02]`). Không làm sai dữ liệu nhưng khó truy vết tự động. | Thấp | **Ghi nhận rút kinh nghiệm** | Không rewrite lịch sử Git; siết DoD-4 cho `[final]` |
 | **`REV-07`** | `22/12/2026` | `04_checklist_kiem_tra_lich_bieu.md` (`v1.0` → `v1.2`, `a3cb723`, `c2fea2b`) | QA *(Dương)* | PM *(Hoàng)*, DEV2 *(Kiên)* | Kiểm tra trung thực phát hiện CPM trước nén cho **`D_CP = 256 ngày`**, vượt hạn `84 ngày` (`Z = -16.62`). Đạt `15/20`, **giữ nguyên `[ ]` 05 tiêu chí `S16`–`S20`** (không chấm ảo `Đạt`). | **Cao** | **Mở (chuyển `[FINAL-03]`)** | Cần tính lại CPM sau nén & xác nhận `01_co_cau...` |
-| **`REV-08`** | `26/12/2026` | Đồng bộ số liệu giữa Task 01–04 và GitHub Project `#18` (`553669b`) | DEV2 *(Kiên)* | QA *(Dương)* & PM *(Hoàng)* | Phát hiện lệch giờ công cũ so với Baseline `400.00 h`; đã đồng bộ đủ 29 Issues (`#5 = 8.46 h`, `#6 = 2.82 h`, `#9 = Done`), cập nhật `#31` (`460.00 h / 500.00 h = 92.0%`), gắn `critical-path` (`#B60205`) đủ 18 Issues. | Cao | **Đã khắc phục** | Commit `553669b` |
+| **`REV-08`** | `26/12/2026` | Đồng bộ số liệu giữa Task 01–04 và GitHub Project `#18` (`553669b`) | DEV2 *(Kiên)* | QA *(Dương)* & PM *(Hoàng)* | Phát hiện lệch giờ công cũ so với Baseline `400.00 h`; đã đồng bộ đủ 29 Issues (`#5 = 8.46 h`, `#6 = 2.82 h`, `#9 = Done`), cập nhật `#31` (`460.00 h / 500.00 h = 92.0%`), gắn `critical-path` (`#B60205`) đủ 22 Issues. | Cao | **Đã khắc phục** | Commit `553669b` |
 | **`REV-09`** | `28/12/2026` | **Sự cố commit `3d2651d`** (ghi đè kho & xóa tệp gốc nhóm) | BA *(Khánh)* | DEV2 *(Kiên)*, PM *(Hoàng)* | Commit `3d2651d` vô tình xóa `.gitignore`, `README.md`, `danhsachnhom.md` và ghi đè ngược `02_bang_uoc_luong_pert_wbs.md`. Phát hiện ngay trong ngày khi rà soát repo. | **Nghiêm trọng (`Blocker`)** | **Đã khắc phục** | `0e14175` (khôi phục 3 tệp gốc nhóm) & `c2fea2b` (khôi phục tệp `02` PERT `400.00 h`) |
 | **`REV-10`** | `28/12/2026` | `04_checklist_kiem_tra_uoc_luong.md` (`v1.1`, `1273c82`) & `05_du_toan...` (`c2fea2b`) | DEV2 *(Kiên)* | QA *(Dương)* | Xác nhận `13/15` tiêu chí đạt; đồng bộ tổng nhân công Task 03 `C = 23.429.350 VNĐ` + dự phòng `15% = 3.514.403 VNĐ` sang tệp `05`; **giữ mở `C11`, `C12`** chờ `DEV1` xác nhận Skill Matrix & cấu hình laptop thật của 5 TV. | TB | **Mở phần nhỏ (`13/15`)** | Chuyển sang `[FINAL-03]` xử lý |
-| **`REV-11`** | `30/12/2026` | Tệp `02` Phần 1 & 2 (`d8f68f4` – `Refs #33 [FINAL-02]`) | DEV2 *(Kiên)* | QA *(Dương)* | Kiểm chứng số học độc lập: nhân công `82.762.000 VNĐ` + trực tiếp `1.250.000 VNĐ` = `PMB 84.012.000 VNĐ` + dự phòng `10%` (`8.401.200 VNĐ`) = **`BAC 92.413.200 VNĐ`**; `PV` 5 Milestone khớp `100%`; `SV = -3.189.027`, `CV = -3.200.000`, `SPI = 0.9297`, `CPI = 0.9295`, `EAC = 99.425.903`, `VAC = -7.012.703` — **chính xác**. *(Ghi chú nhỏ: sai lệch làm tròn `≤ 1 VNĐ` do `round()` hợp lệ.)* | Thấp | **Đạt (`quality-gate`)** | Commit `d8f68f4`; sẵn sàng chuyển `Done` sau PM duyệt |
+| **`REV-11`** | `30/12/2026` | Tệp `02` Phần 1 & 2 (`d8f68f4` – `Refs #33 [FINAL-02]`) | *(Kết quả tại thời điểm `30/12/2026`, trước khi đổi baseline; số hiện hành xem tệp `02`)* DEV2 *(Kiên)* | QA *(Dương)* | Kiểm chứng số học độc lập: nhân công `82.762.000 VNĐ` + trực tiếp `1.250.000 VNĐ` = `PMB 84.012.000 VNĐ` + dự phòng `10%` (`8.401.200 VNĐ`) = **`BAC 92.413.200 VNĐ`**; `PV` 5 Milestone khớp `100%`; `SV = -3.189.027`, `CV = -3.200.000`, `SPI = 0.9297`, `CPI = 0.9295`, `EAC = 99.425.903`, `VAC = -7.012.703` — **chính xác**. *(Ghi chú nhỏ: sai lệch làm tròn `≤ 1 VNĐ` do `round()` hợp lệ.)* | Thấp | **Đạt (`quality-gate`)** | Commit `d8f68f4`; sẵn sàng chuyển `Done` sau PM duyệt |
 | **`REV-12`** | `30/12/2026` | Tệp `01` (`0d17914` – `Closes #41 [FINAL-01]`) | PM *(Hoàng)* | QA *(Dương)* | Kiểm tra Charter rút gọn (`MT1`, `MT2`, `MT5`), bảng 3 Baseline khớp hoàn toàn Task 01–04, nhật ký sửa lỗi dẫn đúng 6 cụm Commit SHA thực tế (`553669b` → `c2fea2b`) và liệt kê trung thực 4 tồn đọng còn mở. *(Lưu ý nhỏ: ghi rõ liên kết từ `03_chat_luong...` khi tổng hợp tệp `05`.)* | Thấp | **Đạt (`quality-gate`)** | Commit `0d17914` |
 | **`REV-13`** | *Chờ thực hiện* | `[FINAL-03]` Risk Register (8–10 rủi ro) & 3 Issues `risk:high` (`#38`, `#39`, `#40`); `[FINAL-05]` HSMT & chấm thầu; `[FINAL-06]` tệp `05`, slide, `board_final.png`, `roadmap_final.png` | DEV1 *(Quyền)*, BA *(Khánh)*, PM *(Hoàng)* | QA *(Dương)* & PM *(Hoàng)* | Đang chờ các commit `[final]` hoàn thiện để thực hiện cổng `quality-gate` trước hạn khóa kho. | Cao | **Đang theo dõi** | Gắn nhãn `quality-gate` khi vào `In Review` |
 
@@ -255,6 +255,7 @@ flowchart LR
 3. **Triển khai `Task 04` (PDM, Duration, CPM, Gantt):** Thảo luận kết quả quy đổi `Effort → Duration` có xét tuần thi Tuần 6 & Tuần 12 (`94e95df`, `9cbfae8`), dựng mạng công việc và đường găng CPM (`08e91a4`), và sơ đồ Gantt baseline (`443e415`, `b49b16d`).
 4. **Phát hiện vấn đề kỹ thuật nghiêm trọng cần xử lý:**
    - Kết quả CPM trước nén kéo dài **`D_CP = 256 ngày lịch`** (`Z = -16.62`), vượt xa khung mục tiêu **`84 ngày`** (`07/12/2026` – `28/02/2027`).
+   - *(Cập nhật `01/01/2027`: số trên là tại thời điểm họp. Baseline hiện hành kết thúc `21/02/2027`.)*
    - Phát hiện `02` commit Task 04 (`443e415`, `b49b16d`) bị gắn nhầm nhãn `[task03]` trong commit message.
 
 #### 2. Quyết định đã thống nhất
@@ -268,7 +269,7 @@ flowchart LR
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Lập `04_checklist_kiem_tra_lich_bieu.md` (`S01`–`S20`) phản ánh trung thực kết quả `256 ngày` | `QA` *(Dương)* | `22/12/2026` | **Đã xong** (`a3cb723`) |
 | 2 | Bổ sung ảnh minh chứng Roadmap trên GitHub Project `#18` | `DEV1` *(Quyền)* | `22/12/2026` | **Đã xong** (`5c03a74`) |
-| 3 | Đồng bộ số liệu `400.00 h` và gắn nhãn `critical-path` (`18` Issues) lên GitHub Project `#18` | `DEV2` *(Kiên)* | `26/12/2026` | **Đã xong** (`553669b`) |
+| 3 | Đồng bộ số liệu `400.00 h` và gắn nhãn `critical-path` (`22` Issues) lên GitHub Project `#18` | `DEV2` *(Kiên)* | `26/12/2026` | **Đã xong** (`553669b`) |
 | 4 | Rà soát lại giả định giờ/tuần (`3.0–3.5 h/tuần` vs `100 h/TV`) và lập phương án nén tiến độ CPM về `≤ 84 ngày` | `PM` *(Hoàng)* + `DEV1` *(Quyền)* | Chuyển sang `[FINAL-03]` | **Đang mở** |
 
 ---
@@ -312,7 +313,7 @@ flowchart LR
 | STT | Thành viên | Vai trò | Issue | Phần việc bàn giao chính (commit `[final]`) | Trạng thái tại `30/12/2026` |
 | :-: | :--- | :-: | :-: | :--- | :--- |
 | 1 | Nguyễn Huy Hoàng | `PM` | `FINAL-01`, `FINAL-06` | `01_tong_hop_du_an_va_baseline.md` (Charter, 3 Baseline, nhật ký sửa lỗi); tổng hợp tệp `05`, slide PDF, ảnh `board_final.png` & `roadmap_final.png` | **đã commit** |
-| 2 | Nguyễn Duy Kiên | `DEV2` | `FINAL-02` | `02_chi_phi_evm_va_rui_ro.md` Phần 1 & 2 (`BAC 92.413.200 VNĐ`, phân bổ `PV`, 6 chỉ số EVM mốc `50%`) | **Đã commit** |
+| 2 | Nguyễn Duy Kiên | `DEV2` | `FINAL-02` | `02_chi_phi_evm_va_rui_ro.md` Phần 1 & 2 (`BAC 91.280.200 VNĐ`, phân bổ `PV`, 6 chỉ số EVM mốc `50%`) | **Đã commit** |
 | 3 | Nguyễn Đăng Quyền | `DEV1` | `FINAL-03` | `02_chi_phi_evm_va_rui_ro.md` Phần 3 (Risk Register `8–10` rủi ro), 3 Issues `risk:high` (`#38`–`#40`), sửa lỗi kỹ thuật Task 03/04 | **Đã commit** |
 | 4 | Nguyễn Thùy Dương | `QA` | `FINAL-04` | `03_chat_luong_va_truyen_thong.md` (ISO/IEC 25010, DoD, Review Log, kênh `K = n(n-1)/2`, 2 biên bản họp thật) | **Đã commit** |
 | 5 | Nguyễn Thị Ngọc Khánh | `BA` | `FINAL-05` | `04_ho_so_goi_thau_rut_gon.md` (HSMT rút gọn & chấm thầu 3 nhà thầu `NT-A/B/C`) | **Đã commit** |

@@ -16,9 +16,11 @@
   - `02_bang_uoc_luong_pert_wbs.md` (PERT, phân bổ giờ công theo vai trò, Demand và đơn giá quy đổi)
   - `04_checklist_kiem_tra_uoc_luong.md` (trạng thái tự kiểm tra C01–C15 và các nội dung còn chờ)
   - `05_du_toan_chi_phi_va_ha_tang.md` (ngưỡng cấu hình, hạ tầng, dữ liệu và dự toán)
-- **Phiên bản tài liệu:** `v1.2 – Đã đối chiếu PERT, Checklist và dự toán hạ tầng` *(Số liệu thực tế còn chờ xác nhận: điểm kỹ năng DEV1, lịch thi, cấu hình thiết bị, lựa chọn phần cứng và số lượng mẫu dữ liệu.)*
+- **Phiên bản tài liệu:** `v1.3 – Quỹ giờ giả lập 16 h/tuần; xác nhận cấu hình laptop DEV1 (30/12/2026)`
 
-> **Lưu ý về tính trung thực dữ liệu:** Điểm kỹ năng (`K1`–`K10`) và quỹ giờ rảnh/tuần được cập nhật từ số liệu khảo sát nội bộ nhóm (Đợt 0). Các điểm còn thiếu hoặc cần rà soát lại gồm:
+> **Giả định quỹ giờ (cập nhật `30/12/2026`):** mức `16 h` rảnh/tuần (tuần thi `7 h`) là **giả định của dự án giả lập** dùng để lập baseline, **không phải số khảo sát**. Số khai báo ban đầu là `3.0–3.5 h/tuần/người` (tổng `130.95 h`); với mức đó không thể hoàn thành `400.00 h` trong `84 ngày`.
+
+> **Lưu ý về tính trung thực dữ liệu:** Điểm kỹ năng (`K1`–`K10`) được cập nhật từ số liệu khảo sát nội bộ nhóm (Đợt 0); quỹ giờ rảnh/tuần là giả định nêu trên. Các điểm còn thiếu hoặc cần rà soát lại gồm:
 > 1. Trong phiếu khảo sát gửi về, mục thành viên DEV thứ hai bị ghi nhầm tên thành `Nguyễn Thị Ngọc Khánh _DEV` — tạm ánh xạ vào **Nguyễn Đăng Quyền (`DEV1`)** theo `danhsachnhom.md` và gắn cờ `[Cần DEV1 xác nhận lại]`.
 > 2. **Giả định mới về quỹ giờ (cập nhật `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: tuần bình thường rảnh **`16.0 h/tuần`**, tuần bận/thi rảnh **`7.0 h/tuần`** (tạm giả định 02 tuần thi: giữa kỳ tại GĐ 3 – **Tuần 6** và cuối kỳ tại GĐ 5 – **Tuần 12**), với `Focus Factor = 0.75` → khả dụng **`12.00 h/tuần thường`** và **`5.25 h/tuần thi`**. *(Thay thế giả định cũ `3.0–3.5 h/tuần` không khớp bảng `100.00 h/thành viên`.)*
 > 3. Thông số cấu hình laptop cá nhân (CPU, RAM, GPU) chưa được các thành viên điền trong Đợt 0.
@@ -89,9 +91,9 @@ Tài liệu này thiết lập **cơ sở năng lực cung ứng nguồn lực (
 | Mã RBS | Nhóm nguồn lực | Thành phần cụ thể phục vụ dự án `01-nckh` | Đơn vị đo thống nhất | Trạng thái / Ghi chú |
 | :-: | :--- | :--- | :---: | :--- |
 | **RBS-1** | **Nhân lực (Human Resources)** | 05 thành viên lớp `66HTTT1` theo đúng phân vai tại `danhsachnhom.md` và `04_raci_va_kiem_soat_pham_vi.md`: `PM` (Hoàng), `BA` (Khánh), `DEV1` (Quyền), `DEV2` (Kiên), `QA` (Dương). | Giờ công (`person-hours`) | Lịch Tết: tổng Capacity **`592.50 giờ`** trong 12 tuần (`118.50 giờ/thành viên`; chi tiết Mục 4). |
-| **RBS-2** | **Hạ tầng tính toán & Thiết bị (Hardware / Compute)** | - 05 máy tính cá nhân của thành viên (trọng tâm `DEV1`, `DEV2` chạy nhận dạng khuôn mặt, backend, CSDL, UI).<br>- `01` Camera (Webcam laptop hoặc USB Camera phổ thông).<br>- `01` Đầu đọc vân tay USB có SDK hỗ trợ *(kèm phương án Simulator dự phòng theo `GĐ-02`)*.<br>- Tài nguyên GPU Cloud miễn phí (Colab/Kaggle) *(chỉ dùng nếu cần thử nghiệm/đánh giá mô hình nặng)*. | `GB RAM` / `Giờ GPU` / `Số thiết bị` | Cấu hình chi tiết laptop và model đầu đọc vân tay đang ở trạng thái `[Chờ bổ sung]` tại Mục 5.1. |
+| **RBS-2** | **Hạ tầng tính toán & Thiết bị (Hardware / Compute)** | - 05 máy tính cá nhân của thành viên (trọng tâm `DEV1`, `DEV2` chạy nhận dạng khuôn mặt, backend, CSDL, UI).<br>- `01` Camera (Webcam laptop hoặc USB Camera phổ thông).<br>- `01` Đầu đọc vân tay USB có SDK hỗ trợ *(kèm phương án Simulator dự phòng theo `GĐ-02`)*.<br>- Tài nguyên GPU Cloud miễn phí (Colab/Kaggle) *(chỉ dùng nếu cần thử nghiệm/đánh giá mô hình nặng)*. | `GB RAM` / `Giờ GPU` / `Số thiết bị` | Cấu hình laptop thực tế của `DEV1` đã xác nhận tại Mục 5.1; các máy còn lại và model đầu đọc vân tay vẫn `[Chờ bổ sung]`. |
 | **RBS-3** | **Phần mềm, Công cụ & Dữ liệu (Software, APIs & Data)** | - **QLDA & Giao tiếp:** Git, GitHub, GitHub Projects, công cụ vẽ sơ đồ (Draw.io/Mermaid), trình soạn thảo Markdown/Office.<br>- **Phát triển:** IDE (VS Code...), thư viện nhận dạng khuôn mặt mã nguồn mở, SDK thiết bị vân tay, framework Backend/Frontend, Hệ quản trị CSDL quan hệ.<br>- **Dữ liệu:** Tập ảnh khuôn mặt & mẫu vân tay thử nghiệm tự thu thập có đồng thuận (lưu nội bộ, không đẩy lên GitHub) + bộ dữ liệu danh mục giả lập (Seed Data). | `Số tài khoản` / `Số bộ mẫu` / `Dung lượng (GB)` | Dùng phần mềm miễn phí / mã nguồn mở (0đ bản quyền); Tech Stack cụ thể chốt ở gói `1.2.3` (`GĐ-06`). |
-| **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** | - **Chi phí trực tiếp:** Thiết bị nếu phải mua, in ấn và Pilot; kịch bản cơ sở mượn/dùng sẵn (KB1) khoảng `80.000–250.000 VNĐ`, kịch bản tự mua (KB2) khoảng `330.000–1.750.000 VNĐ`.<br>- **Nhân công quy đổi giả định:** `400.00 giờ` Baseline PERT, tương đương `23.420.750 VNĐ` theo đơn giá vai trò.<br>- **Dự phòng:** Tách riêng `15%` theo tệp `02`/`05`: `60.00 giờ` (`3.513.113 VNĐ`) cho nhân công; chi phí trực tiếp dự phòng tính riêng bằng `15% × A` trong tệp `05`. | `VNĐ` / `person-hours` | Chi phí nhân công là giá trị quy đổi học phần, không phải khoản lương phải chi. Tổng giờ có dự phòng là `460.00 h`; xem Mục 4.4. |
+| **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** | - **Chi phí trực tiếp:** Thiết bị nếu phải mua, in ấn và Pilot; kịch bản cơ sở mượn/dùng sẵn (KB1) khoảng `80.000–250.000 VNĐ`, kịch bản tự mua (KB2) khoảng `330.000–1.750.000 VNĐ`.<br>- **Nhân công quy đổi giả định:** `400.00 giờ` Baseline PERT, tương đương `23.429.350 VNĐ` theo đơn giá vai trò.<br>- **Dự phòng:** Tách riêng `15%` theo tệp `02`/`05`: `60.00 giờ` (`3.513.113 VNĐ`) cho nhân công; chi phí trực tiếp dự phòng tính riêng bằng `15% × A` trong tệp `05`. | `VNĐ` / `person-hours` | Chi phí nhân công là giá trị quy đổi học phần, không phải khoản lương phải chi. Tổng giờ có dự phòng là `460.00 h`; xem Mục 4.4. |
 
 ---
 
@@ -196,7 +198,7 @@ Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải t�
 | Nguyễn Đăng Quyền | DEV1 | 93.94 | 118.50 | 79.3% | +24.56 | 6.106.100 | Tối ưu |
 | Nguyễn Duy Kiên | DEV2 | 103.52 | 118.50 | 87.4% | +14.98 | 6.211.200 | Tối ưu |
 | Nguyễn Thùy Dương | QA | 63.23 | 118.50 | 53.4% | +55.27 | 3.161.500 | Dư tải |
-| **Tổng** | **05 vai trò** | **400.00** | **592.50** | **67.5%** | **+192.50** | **23.420.750** | |
+| **Tổng** | **05 vai trò** | **400.00** | **592.50** | **67.5%** | **+192.50** | **23.429.350** | |
 
 ---
 
@@ -208,7 +210,7 @@ Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải t�
 | :--- | :---: | :--- | :--- | :---: |
 | Laptop cá nhân #1 (`PM`) | Hoàng | **Giả định:** Intel Core i5-1135G7, 4 nhân / 8 luồng; RAM `8 GB`; Intel Iris Xe Graphics; SSD `512 GB`; Windows 11. | Soạn thảo tài liệu QLDA, quản lý Git/GitHub, theo dõi tiến độ, chạy demo và kiểm tra sản phẩm. | Giả định đạt mức cơ bản; chờ xác nhận |
 | Laptop cá nhân #2 (`BA`) | Khánh | Intel Core i7-13620H (Gen 13), 10 nhân / 16 luồng; RAM `16 GB` LPDDR5 `4800 MT/s`; Intel UHD Graphics tích hợp (Shared GPU Memory tối đa `7.8 GB`); SSD NVMe; Windows (phiên bản chưa xác nhận). | Soạn thảo SRS, phân tích nghiệp vụ, vẽ UML/Wireframe, quản lý tài liệu Git và hỗ trợ kiểm thử dữ liệu. | Đã kiểm tra CPU, RAM, GPU; chờ xác nhận Windows và model máy |
-| Laptop cá nhân #3 (`DEV1`) | Quyền | **Giả định:** Intel Core i5-12500H, 12 nhân / 16 luồng; RAM `16 GB` DDR4/DDR5; NVIDIA GeForce RTX 3050 `4 GB VRAM`; SSD `512 GB`; Windows 11. | Phát triển AI khuôn mặt (`1.3.3`), SDK vân tay (`1.3.4`), tích hợp các module (`1.3.7`). | Giả định đáp ứng mức khuyến nghị; chờ xác nhận |
+| Laptop cá nhân #3 (`DEV1`) | Quyền | **Cấu hình thực tế (đã xác nhận):** Intel Core i5-12500H, 12 nhân / 16 luồng; RAM `16 GB` DDR4/DDR5; NVIDIA GeForce RTX 3050 `4 GB VRAM`; SSD `512 GB`; Windows 11. | Phát triển AI khuôn mặt (`1.3.3`), SDK vân tay (`1.3.4`), tích hợp các module (`1.3.7`). | **Đã xác nhận (`30/12/2026`)** – đáp ứng mức khuyến nghị |
 | Laptop cá nhân #4 (`DEV2`) | Kiên | RAM `20 GB` (Windows nhận `19.7 GB`); GPU tích hợp Intel UHD Graphics và GPU rời NVIDIA GeForce RTX (chưa xác định model/VRAM); SSD NVMe; CPU chưa xác định. | Phát triển Backend, CSDL và giao diện người dùng (`1.3.2`, `1.3.5`, `1.3.6`). | Đã xác nhận một phần RAM/GPU/SSD; chờ bổ sung CPU và model GPU |
 | Laptop cá nhân #5 (`QA`) | Dương | **Giả định:** AMD Ryzen 5 5500U, 6 nhân / 12 luồng; RAM `16 GB`; AMD Radeon Graphics tích hợp; SSD `512 GB`; Windows 11. | Chạy bản dựng tích hợp để thực thi Test Cases, kiểm thử chức năng và đo độ chính xác (`1.4.2`–`1.4.5`). | Giả định đáp ứng mức khuyến nghị; chờ xác nhận |
 | Camera / Webcam | Nhóm `nhom4-66httt1` | Chưa chốt thiết bị; yêu cầu tối thiểu `720p`, `30 fps`, lấy nét ở khoảng cách `0.4–1.0 m`; ưu tiên webcam laptop, mượn/mua USB Webcam nếu không đạt. | Thu ảnh mẫu (`1.3.1`), nhận dạng khuôn mặt (`1.3.3`, `1.4.3`, `1.4.5`). | Chốt tại gói `1.2.3` |
@@ -230,12 +232,12 @@ Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải t�
 
 | Hạng mục | Đánh giá theo phạm vi và dự toán | Điều kiện / phương án dự phòng |
 | :--- | :--- | :--- |
-| Năng lực máy tính | Mức cấu hình tối thiểu trong tệp `05` phù hợp với phát triển cục bộ; tính đáp ứng thực tế chưa thể kết luận do chưa có cấu hình 05 máy. Máy DEV1 là rủi ro chính cho thử nghiệm AI và SDK. | Các thành viên xác nhận CPU/RAM/ổ đĩa/HĐH; nếu GPU cục bộ không đủ, chỉ dùng Colab/Kaggle miễn phí cho thử nghiệm phù hợp, không tải dữ liệu sinh trắc học thật lên dịch vụ ngoài. |
+| Năng lực máy tính | Mức cấu hình tối thiểu trong tệp `05` phù hợp với phát triển cục bộ. Laptop `DEV1` đã được xác nhận cấu hình thực tế (`i5-12500H`, `16 GB RAM`, `RTX 3050 4 GB VRAM`, `SSD 512 GB`, `Windows 11`) và đáp ứng mức khuyến nghị; còn lại 04 máy chưa có đủ cấu hình thực tế nên chưa thể kết luận toàn bộ. Máy DEV1 vẫn là đầu mối chính cho thử nghiệm AI và SDK. | Các thành viên còn lại xác nhận CPU/RAM/ổ đĩa/HĐH; nếu GPU cục bộ không đủ, chỉ dùng Colab/Kaggle miễn phí cho thử nghiệm phù hợp, không tải dữ liệu sinh trắc học thật lên dịch vụ ngoài. |
 | Camera và vân tay | Một webcam và một đầu đọc đáp ứng phạm vi nguyên mẫu; phần cứng vân tay có rủi ro tương thích SDK/driver. | Ưu tiên webcam sẵn có và mượn thiết bị; kiểm tra SDK/driver trước khi mua. Nếu không có thiết bị hoặc SDK không chạy, dùng Fingerprint Simulator theo `GĐ-02` và ghi rõ giới hạn kiểm thử. |
 | Phần mềm và lưu trữ | Công cụ và thư viện dự kiến là miễn phí/mã nguồn mở; CSDL thử nghiệm dự kiến `< 500 MB`, dữ liệu sinh trắc học `< 1 GB`. Không dự kiến API trả phí, VPS hoặc lưu trữ cloud dài hạn. | Chốt Tech Stack ở `1.2.3`; dữ liệu thu thập có đồng thuận, giới hạn quyền truy cập, lưu cục bộ và không đưa lên GitHub. Số lượng mẫu cần chốt ở `1.3.1`. |
-| Ngân sách | Chi tiền mặt cơ sở ước tính KB1 `80.000–250.000 VNĐ` nếu mượn/dùng thiết bị sẵn có; KB2 `330.000–1.750.000 VNĐ` nếu phải mua. Dự phòng trực tiếp 15% được tính riêng trong tệp `05`; nhân công `23.420.750 VNĐ` là giá trị quy đổi, không phải tiền mặt. | Chưa có hạn mức chi trả được nhóm xác nhận; PM cần chốt phương án mượn/mua và báo giá trước khi giải ngân tại gói `1.2.3`. Không mua thiết bị nếu chưa thử SDK và được nhóm đồng thuận. |
+| Ngân sách | Chi tiền mặt cơ sở ước tính KB1 `80.000–250.000 VNĐ` nếu mượn/dùng thiết bị sẵn có; KB2 `330.000–1.750.000 VNĐ` nếu phải mua. Dự phòng trực tiếp 15% được tính riêng trong tệp `05`; nhân công `23.429.350 VNĐ` là giá trị quy đổi, không phải tiền mặt. | Chưa có hạn mức chi trả được nhóm xác nhận; PM cần chốt phương án mượn/mua và báo giá trước khi giải ngân tại gói `1.2.3`. Không mua thiết bị nếu chưa thử SDK và được nhóm đồng thuận. |
 
-Các giả định về thiết bị, dữ liệu, chi phí và phương án dự phòng trên thống nhất với tệp `05`; cấu hình máy thực tế, model thiết bị, số lượng mẫu và hạn mức chi trả vẫn là dữ kiện cần xác nhận. Vì vậy C12 trong checklist `04` tiếp tục ở trạng thái đạt một phần cho đến khi có xác nhận và đánh giá sau cân bằng tải.
+Các giả định về thiết bị, dữ liệu, chi phí và phương án dự phòng trên thống nhất với tệp `05`; riêng cấu hình laptop thực tế của `DEV1` đã được xác nhận ngày `30/12/2026`. Cấu hình của các máy còn lại, model thiết bị, số lượng mẫu và hạn mức chi trả vẫn là dữ kiện cần xác nhận. Vì vậy C12 trong checklist `04` tiếp tục ở trạng thái đạt một phần cho đến khi các thành viên còn lại xác nhận và đánh giá sau cân bằng tải.
 
 ---
 
@@ -245,11 +247,11 @@ Các giả định về thiết bị, dữ liệu, chi phí và phương án d�
 | :-: | :--- | :---: | :-: | :-: | :-: | :--- |
 | 1 | Nguyễn Huy Hoàng | PM | `2451160780` | Đã gửi Đợt 0 | Dell Inspiron 16 giả lập: i7-13620H, 16GB DDR5, RTX 3050 6GB, SSD 512GB, Windows 11 | Cấu hình được cung cấp; đánh dấu là giả lập, chờ xác nhận thực tế |
 | 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | Đã gửi Đợt 0 | i7-13620H, 16GB LPDDR5, Intel UHD, NVMe SSD; thiếu model/HĐH | Cần xác nhận model máy, phiên bản Windows và ngày thi |
-| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | `[Chờ xác nhận lại]` | Chưa cung cấp thông số laptop; thông tin kỹ thuật hiện có chỉ là IDE/React/Postman/Git/VS Code | Cần xác nhận máy, CPU/RAM/GPU/HĐH, lịch thi và vai trò `DEV1` |
+| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | `[Chờ xác nhận lại]` | **Đã xác nhận (`30/12/2026`):** i5-12500H, 16GB RAM, RTX 3050 4GB VRAM, SSD 512GB, Windows 11 | Đã xác nhận cấu hình laptop thực tế; còn xác nhận điểm Skill Matrix và lịch thi |
 | 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | Đã gửi Đợt 0 | ASUS Vivobook 15; i5-12450H, 16GB DDR4, Intel UHD, SSD 512GB, Windows 11 | Cấu hình cơ bản đã đủ; xác nhận VRAM/GPU riêng nếu có |
 | 5 | Nguyễn Thùy Dương | QA | `2451160764` | Đã gửi Đợt 0 | Lenovo IdeaPad Slim 5; i5-13420H, 16GB DDR5, Intel UHD, SSD 512GB, Windows 11 | Cấu hình cơ bản đã đủ; xác nhận model cụ thể và lịch thi |
 
-> **Các mục cần xác nhận để đóng hồ sơ năng lực:** lịch thi thực tế của cả nhóm; điểm kỹ năng DEV1; cấu hình giả định của Hoàng, Quyền, Dương; CPU và model/VRAM GPU của Kiên; phiên bản Windows và model máy của Khánh; webcam/đầu đọc được chọn và kết quả thử SDK; số lượng mẫu thu thập. Cấu hình Hoàng, Quyền, Dương đang là giả định, không phải số liệu thực tế đã xác minh. Trạng thái các mục liên quan C09, C11, C12 được theo dõi tại checklist `04`.
+> **Các mục cần xác nhận để đóng hồ sơ năng lực:** lịch thi thực tế của cả nhóm; điểm kỹ năng DEV1; cấu hình giả định của Hoàng, Dương; CPU và model/VRAM GPU của Kiên; phiên bản Windows và model máy của Khánh; webcam/đầu đọc được chọn và kết quả thử SDK; số lượng mẫu thu thập. Cấu hình laptop thực tế của Quyền (`DEV1`) đã được xác nhận ngày `30/12/2026`; cấu hình Hoàng, Dương vẫn đang là giả định, không phải số liệu thực tế đã xác minh. Trạng thái các mục liên quan C09, C11, C12 được theo dõi tại checklist `04`.
 
 ---
 

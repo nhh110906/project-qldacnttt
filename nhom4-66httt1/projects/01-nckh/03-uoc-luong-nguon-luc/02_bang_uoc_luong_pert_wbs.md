@@ -13,7 +13,7 @@
   - `01-pham-vi-du-an/02_tuyen_bo_pham_vi.md` (09 phân hệ `F1`–`F9`, Out-of-Scope, 07 nhóm deliverables, giả định `GĐ-01`–`GĐ-07`, tiêu chí nghiệm thu)
   - `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (28 gói công việc `1.1.1`–`1.5.4`, Từ điển WBS)
   - `01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md` (Ma trận RACI và quy trình CR)
-  - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` (RBS, Skill Matrix, quỹ giờ khả dụng `500.00 h`, `Focus Factor 0.75`, `RBS-4.3` – quỹ dự phòng rủi ro `10%–20%`)
+  - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` (RBS, Skill Matrix, quỹ giờ khả dụng `592.50 h`, `Focus Factor 0.75`, `RBS-4.3` – quỹ dự phòng rủi ro `10%–20%`)
   - `03-uoc-luong-nguon-luc/05_du_toan_chi_phi_va_ha_tang.md` (Hạ tầng, đơn giá giờ công quy đổi theo vai trò, chi phí trực tiếp KB1/KB2)
 - **Phiên bản tài liệu:** `v1.1 – Hoàn thiện Đợt 2 (Chờ Đợt 3 cân bằng tải & chốt Baseline)`
 - **Ngày lập:** 11/12/2026 *(Cập nhật Đợt 2: 12/12/2026)*
@@ -170,7 +170,7 @@ P90_milestone = E_milestone + 1.2816 × σ_milestone
 2. **Năng lực nhân sự:** Điểm kỹ năng `K1`–`K10` lấy từ `01_co_cau_va_nang_luc_nguon_luc.md`. Skill gap `K4` (tích hợp SDK vân tay) làm tăng bất định cho `1.2.3`, `1.3.4`, `1.3.7`.
 3. **Thiết bị và SDK:** Giả định `GĐ-02` – có đầu đọc vân tay hoặc Simulator dự phòng trong Giai đoạn 3. Nếu thiết bị giao trễ, dùng Simulator và ghi rõ trong biên bản.
 4. **Dữ liệu mẫu:** Giả định `GĐ-04` – thu thập được 20–30 tình nguyện viên có đồng thuận; dữ liệu lưu nội bộ, không đưa lên GitHub.
-5. **Quỹ giờ:** Available Hours `500.00 h` đã áp dụng `Focus Factor 0.75` theo tệp `01`. Đây là trần thận trọng; nếu tách riêng thời gian họp khỏi Focus Factor, quỹ giờ gộp tham chiếu là `500.00 / 0.75 = 666.67 h`.
+5. **Quỹ giờ:** Available Hours `592.50 h` đã áp dụng `Focus Factor 0.75` theo tệp `01`. Đây là trần thận trọng; nếu tách riêng thời gian họp khỏi Focus Factor, quỹ giờ gộp tham chiếu là `592.50 / 0.75 = 790.00 h`.
 6. **Không tăng ca:** Baseline giả định 05 thành viên làm trong quỹ giờ đã khai báo, không có tuần tăng ca đột biến.
 7. **Độc lập tương đối:** Dùng để cộng phương sai; các phụ thuộc mạnh được bù bằng dự phòng và theo dõi thực tế.
 8. **Việc ẩn:** Đã nhúng allowance `15%–25%` vào `M` của các gói; bảng 4.2 giải thích cấu phần, không phải khoản cộng thêm.
@@ -393,7 +393,7 @@ Công thức áp dụng cho từng milestone: `ΣE`, `Σσ²`, `σ = sqrt(Σσ²
 | **Cấp 2** | 05 milestone | 05 | 400.00 | 94.2944 | 9.71 | 412.45 | Tổng của 05 milestone tại Mục 3.1 |
 | **Cấp 1** | Toàn dự án | 01 | 400.00 | 94.2944 | 9.71 | 412.45 | Baseline P50 trước dự phòng |
 | **Dự phòng** | Contingency Reserve 15% | 01 | 60.00 | — | — | — | Tách riêng tại Mục 3.4 |
-| **Tổng** | **Baseline + Dự phòng** |  | **460.00** | — | — | — | Bằng **92.0%** quỹ `500.00 h` |
+| **Tổng** | **Baseline + Dự phòng** |  | **460.00** | — | — | — | Bằng **77.6%** quỹ `592.50 h` |
 
 **Phép cộng kiểm tra:**
 
@@ -407,8 +407,8 @@ Công thức áp dụng cho từng milestone: `ΣE`, `Σσ²`, `σ = sqrt(Σσ²
 Tổng 05 milestone:          400.00 h  (khớp)
 Contingency Reserve 15%:   + 60.00 h
 Tổng có dự phòng:           460.00 h
-Quỹ giờ khả dụng:           500.00 h
-Còn lại:                     40.00 h
+Quỹ giờ khả dụng:           592.50 h
+Còn lại:                     132.50 h
 ```
 
 ### 3.3. Sơ đồ cộng dồn
@@ -437,25 +437,25 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 | :--- | ---: | :--- | :--- |
 | **Baseline P50** | **400.00 h** | `ΣE` của 28 gói | Đường cơ sở tiến độ/nỗ lực |
 | **Contingency Reserve 15%** | **60.00 h** | `15% × 400.00 h` | Theo `RBS-4.3` (dải `10%–20%`); tệp `05` kế thừa giá trị này |
-| **Tổng có dự phòng** | **460.00 h** | `400.00 + 60.00` | Bằng **92.0%** quỹ `500.00 h` |
+| **Tổng có dự phòng** | **460.00 h** | `400.00 + 60.00` | Bằng **77.6%** quỹ `592.50 h` |
 | **P90 tham chiếu** | **412.45 h** | `400.00 + 1.2816 × 9.71` | Dự phòng 15% lớn hơn `P90 − P50 = 12.45 h` |
-| **Quỹ giờ khả dụng** | **500.00 h** | Tệp `01`, Mục 4.3 | Đã áp dụng `Focus Factor 0.75` |
-| **Còn lại** | **40.00 h** | `500.00 − 460.00` | Biên an toàn 8.0% quỹ giờ |
+| **Quỹ giờ khả dụng** | **592.50 h** | Tệp `01`, Mục 4.3 | Đã áp dụng `Focus Factor 0.75` |
+| **Còn lại** | **132.50 h** | `592.50 − 460.00` | Biên an toàn 22.4% quỹ giờ |
 
 **Ý nghĩa của dự phòng 15%:**
 
-- Bao phủ **bất định thống kê** (`P90 − P50 = 12.45 h`) với biên dư lớn (`47.55 h`).
+- Bao phủ **bất định thống kê** (`P90 − P50 = 12.45 h`) với biên dư lớn (`140.05 h`).
 - Phần còn lại dùng cho **rủi ro đã biết**: thiết bị vân tay giao trễ, SDK không tương thích, dữ liệu mẫu không đạt, phải sửa lỗi hồi quy, hoặc CR mức 1–2 được duyệt.
 - **Không dùng** cho tính năng Out-of-Scope/Gold Plating.
-- Nếu dùng hết 60.00 h, tổng nỗ lực chạm **92.0%** quỹ; phần biên còn lại là `40.00 h`.
+- Nếu dùng hết 60.00 h, tổng nỗ lực chạm **77.6%** quỹ; phần biên còn lại là `132.50 h`.
 
 ### 3.5. Đối chiếu P50/P90 và quỹ giờ
 
-| Chỉ số | Giá trị (h) | So với quỹ `500.00 h` | Diễn giải |
+| Chỉ số | Giá trị (h) | So với quỹ `592.50 h` | Diễn giải |
 | :--- | ---: | ---: | :--- |
-| **P50 – Baseline** | 400.00 | **80.0%** | Nếu mọi việc diễn ra theo kỳ vọng |
-| **P90 – Cận trên 90%** | 412.45 | **82.5%** | Còn dư `87.55 h` so với quỹ |
-| **P50 + Dự phòng 15%** | 460.00 | **92.0%** | Còn biên an toàn `40.00 h` |
+| **P50 – Baseline** | 400.00 | **67.5%** | Nếu mọi việc diễn ra theo kỳ vọng |
+| **P90 – Cận trên 90%** | 412.45 | **69.6%** | Còn dư `180.05 h` so với quỹ |
+| **P50 + Dự phòng 15%** | 460.00 | **77.6%** | Còn biên an toàn `132.50 h` |
 | **Dự phòng 15% − (P90 − P50)** | 47.55 | — | Phần dự phòng dành cho rủi ro đã biết |
 
 > **Kết luận kiểm tra:** Baseline và P90 đều nằm trong quỹ giờ. Tuy nhiên, khi cộng dự phòng 15%, tổng nỗ lực gần như chạm trần. Đây là **điểm cảnh báo quan trọng** để tệp `03_danh_gia_va_can_bang_nguon_luc.md` cân bằng tải hoặc đề xuất tăng giờ.
@@ -527,18 +527,18 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 
 | Giai đoạn | E (h) | Available (h) | Utilization | P90 (h) | P90/Available | Trạng thái |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| `1.1` Khởi tạo & Phạm vi | 75.38 | 100.00 | 75.4% | 80.70 | 80.7% | An toàn |
-| `1.2` Khảo sát & Thiết kế | 74.79 | 100.00 | 74.8% | 79.26 | 79.3% | An toàn |
-| `1.3` Dữ liệu & Xây dựng | 128.20 | 200.00 | 64.1% | 136.20 | 68.1% | An toàn ở tổng GĐ; theo dõi `DEV1`/`DEV2` |
-| `1.4` Kiểm thử & Pilot | 71.52 | 100.00 | 71.5% | 76.49 | 76.5% | An toàn ở tổng GĐ; theo dõi `QA` |
-| `1.5` Tài liệu & Bàn giao | 50.11 | 100.00 | 50.1% | 54.34 | 54.3% | An toàn |
-| **Tổng** | **400.00** | **500.00** | **80.0%** | **412.45** | **82.5%** | **An toàn ở baseline; còn biên 40.00 h khi dùng dự phòng** |
+| `1.1` Khởi tạo & Phạm vi | 75.38 | 120.00 | 62.8% | 80.70 | 67.2% | Trong quỹ |
+| `1.2` Khảo sát & Thiết kế | 74.79 | 120.00 | 62.3% | 79.26 | 66.1% | Trong quỹ |
+| `1.3` Dữ liệu & Xây dựng | 128.20 | 206.25 | 62.2% | 136.20 | 66.0% | Trong quỹ |
+| `1.4` Kiểm thử & Pilot | 71.52 | 60.00 | 119.2% | 76.49 | 127.5% | Vượt quỹ 2 tuần lịch do có tuần Tết; xem phân bổ theo tuần ở tệp `03` |
+| `1.5` Tài liệu & Bàn giao | 50.11 | 86.25 | 58.1% | 54.34 | 63.0% | Trong quỹ |
+| **Tổng** | **400.00** | **592.50** | **67.5%** | **412.45** | **69.6%** | **Còn biên 132.50 h khi dùng hết dự phòng** |
 
-> **Ghi chú về Focus Factor:** Quỹ `500.00 h` đã áp dụng `Focus Factor 0.75`, tức đã trừ hao họp nhanh/context switch. PERT ở đây là nỗ lực công việc bao gồm cả việc ẩn, nên đây là phép kiểm tra **thận trọng**. Nếu tách riêng thời gian họp khỏi Focus Factor, quỹ gộp tham chiếu là `500.00 / 0.75 = 666.67 h`; khi đó:
-> - Baseline `400.00 h` = **60.0%** quỹ gộp.
-> - Tổng có dự phòng `460.00 h` = **69.0%** quỹ gộp.
+> **Ghi chú về Focus Factor:** Quỹ `592.50 h` đã áp dụng `Focus Factor 0.75`, tức đã trừ hao họp nhanh/context switch. PERT ở đây là nỗ lực công việc bao gồm cả việc ẩn, nên đây là phép kiểm tra **thận trọng**. Nếu tách riêng thời gian họp khỏi Focus Factor, quỹ gộp tham chiếu là `592.50 / 0.75 = 790.00 h`; khi đó:
+> - Baseline `400.00 h` = **50.6%** quỹ gộp.
+> - Tổng có dự phòng `460.00 h` = **58.2%** quỹ gộp.
 >
-> Tài liệu dùng `500.00 h` làm trần chính thức để đồng bộ với tệp `01` và `05`.
+> Tài liệu dùng `592.50 h` làm trần chính thức để đồng bộ với tệp `01` và `05`.
 
 ### 5.2. Kiểm tra theo vai trò và Ma trận 05 Giai đoạn × 05 Vai trò
 
@@ -548,12 +548,14 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 
 | Vai trò | E (h) | Available (h) | Utilization | Còn dư / Vượt (h) | Phân loại trạng thái | Nhận xét |
 | :--- | ---: | ---: | ---: | ---: | :---: | :--- |
-| **PM** – Nguyễn Huy Hoàng | 56.02 | 100.00 | 56.0% | +43.98 | Tối ưu (`Optimal`) | Còn dư lớn, có thể hỗ trợ điều phối/review/CSDL |
-| **BA** – Nguyễn Thị Ngọc Khánh | 83.33 | 100.00 | 83.3% | +16.67 | Tối ưu (`Optimal`) | Sát ngưỡng trên Optimal, hỗ trợ test dữ liệu/UI |
-| **DEV1** – Nguyễn Đăng Quyền | 93.96 | 100.00 | 94.0% | +6.04 | **Cận biên (`High Risk`)** | Sát trần, tập trung AI khuôn mặt & SDK vân tay |
-| **DEV2** – Nguyễn Duy Kiên | 103.56 | 100.00 | **103.6%** | **−3.56** | **🔴 Quá tải (`Over-allocated`)** | **Điểm nghẽn chính**, bắt buộc cân bằng tải ở tệp `03` |
-| **QA** – Nguyễn Thùy Dương | 63.28 | 100.00 | 63.3% | +36.72 | Tối ưu (`Optimal`) | Còn dư, có thể viết Test Cases sớm & hỗ trợ kiểm tra UI |
-| **Tổng toàn nhóm** | **400.00** | **500.00** | **80.0%** | **+100.00** | **Chênh lệch Max–Min: `47.5%`** | Vượt mức khuyến nghị `≤ 20%` (`C10`), cần điều phối ở tệp `03` |
+| **PM** – Nguyễn Huy Hoàng | 56.02 | 118.50 | 47.3% | +62.48 | Trong công suất | Cân bằng theo giai đoạn ở tệp `03` |
+| **BA** – Nguyễn Thị Ngọc Khánh | 83.33 | 118.50 | 70.3% | +35.17 | Trong công suất | Cân bằng theo giai đoạn ở tệp `03` |
+| **DEV1** – Nguyễn Đăng Quyền | 93.96 | 118.50 | 79.3% | +24.54 | Trong công suất | Cân bằng theo giai đoạn ở tệp `03` |
+| **DEV2** – Nguyễn Duy Kiên | 103.56 | 118.50 | 87.4% | +14.94 | Trong công suất | Cân bằng theo giai đoạn ở tệp `03` |
+| **QA** – Nguyễn Thùy Dương | 63.28 | 118.50 | 53.4% | +55.22 | Trong công suất | Cân bằng theo giai đoạn ở tệp `03` |
+| **Tổng toàn nhóm** | **400.00** | **592.50** | **67.5%** | **+192.50** | **Chênh lệch Max–Min: `40.1` điểm %** | Tải dồn theo giai đoạn, xem tệp `03` |
+
+> Quỹ `592.50 h` dựa trên giả định `16 h` rảnh/tuần (tệp `01`). Ma trận 5 giai đoạn bên dưới là phân tích `v1.x` với quỹ `100 h/người`, giữ để truy vết; số hiện hành ở tệp `03_danh_gia_va_can_bang_nguon_luc.md`.
 
 **b) Ma trận phân bổ Demand (h) & Utilization (%) theo 05 Giai đoạn × 05 Vai trò (Trước cân bằng):**
 
@@ -602,7 +604,7 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 1. **Theo dõi hàng tuần:** `PM` so sánh giờ thực tế với `E` của từng gói. Nếu một gói vượt `> 20%` `E`, kích hoạt rà soát và cân nhắc dùng dự phòng hoặc CR.
 2. **Ưu tiên `DEV2`:** Giảm tải cho `DEV2` bằng cách để `PM`/`QA` hỗ trợ code review, test data và kiểm tra tài liệu; áp dụng cặp backup `DEV1 ↔ DEV2`.
 3. **Tái ước lượng `1.3.x` sau Giai đoạn 2:** Khi đã chốt công nghệ/SDK (`1.2.3`), cập nhật lại `O/M/P` cho `1.3.3`–`1.3.7` nếu có thông tin mới.
-4. **Giữ Code Freeze cuối Tuần 8:** Không nhận thêm tính năng sau `1.3.7` để bảo vệ `1.4` và `1.5`.
+4. **Giữ mốc đóng băng:** `Feature Freeze` `31/01/2027` (cuối Tuần 8), `Code Freeze` `10/02/2027` (sau tích hợp `1.3.7`). Không nhận thêm tính năng sau `1.3.7` để bảo vệ `1.4` và `1.5`.
 5. **Quản lý dự phòng tập trung:** Chỉ `PM` được duyệt sử dụng `Contingency Reserve`; ghi rõ lý do, số giờ và gói WBS bị ảnh hưởng.
 6. **Cắt giảm phương án nếu cần:** Nếu `P90` hoặc dự phòng bị vượt, ưu tiên cắt các tính năng *Đề xuất* (Audit Log, nhập CSV, cảnh báo nâng cao) qua CR – không cắt các luồng lõi `F1`–`F9`.
 7. **Cập nhật tệp `05`:** Dùng tổng `E` theo vai trò/giai đoạn trong tài liệu này để điền bảng chi phí nhân công và tính `BAC`.
@@ -619,7 +621,7 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 | :-: | :--- | :--- | :--- | :---: |
 | **RBS-2.1** | Laptop cá nhân của 05 thành viên *(máy trạm DEV1, DEV2, QA, PM, BA)* | Toàn bộ `1.1.1`–`1.5.4` | `05` máy *(tối thiểu 8 GB RAM; khuyến nghị 16 GB cho DEV/QA)* | `0 VNĐ` *(tận dụng máy cá nhân)* |
 | **RBS-2.2** | Tài nguyên Cloud GPU dự phòng *(Google Colab / Kaggle Free Tier)* | `1.2.3`, `1.3.3`, `1.4.3` *(nếu cần)* | `0–15` giờ GPU miễn phí *(chỉ dùng nếu máy cá nhân không đủ tải)* | `0 VNĐ` |
-| **RBS-2.3** | Thiết bị sinh trắc học: `01` Camera/Webcam `≥720p` + `01` Đầu đọc vân tay USB có SDK | `1.2.3`, `1.3.1`, `1.3.3`, `1.3.4`, `1.4.3`, `1.4.5`, `1.5.4` | `01` Camera + `01` Đầu đọc vân tay *(kèm Simulator dự phòng `GĐ-02`)* | **KB1 (mượn):** `0 VNĐ`<br>**KB2 (tự mua):** `~250.000 – 1.500.000 VNĐ` |
+| **RBS-2.3** | Thiết bị sinh trắc học: `01` Camera/Webcam `≥720p` + `01` Đầu đọc vân tay USB có SDK | `1.2.3`, `1.3.1`, `1.3.3`, `1.3.4`, `1.4.3`, `1.4.5`, `1.5.4` | `01` Camera + `01` Đầu đọc vân tay *(kèm Simulator dự phòng `GĐ-02`)* | **KB1 (mượn):** `0 VNĐ`<br>**KB2 (tự mua):** `~250.000 – 1.592.500 VNĐ` |
 | **RBS-3.1–3.3** | Phần mềm QLDA (Git/GitHub Projects), IDE, Thư viện AI mã nguồn mở, SDK vân tay, Backend/Frontend/CSDL | `1.1.1`–`1.5.4` | `05` tài khoản GitHub + stack mã nguồn mở chạy local/LAN (`< 500 MB` CSDL) | `0 VNĐ` *(100% mã nguồn mở/miễn phí)* |
 | **RBS-3.4** | Bộ dữ liệu ảnh khuôn mặt & mẫu vân tay thử nghiệm có đồng thuận + Seed Data | `1.3.1`, `1.3.2`, `1.4.1`, `1.4.3`, `1.4.5` | `20–30` tình nguyện viên, `< 1 GB` lưu nội bộ *(tuyệt đối không lên GitHub)* | `~30.000 – 50.000 VNĐ` *(in phiếu đồng thuận nếu bản giấy)* |
 | **RBS-4.1** | In ấn báo cáo (`baocao_doan.pdf`) & hậu cần chạy Pilot Test | `1.4.5`, `1.5.2`, `1.5.4` | `01` bộ báo cáo + `01` buổi Pilot lớp mẫu | `~50.000 – 200.000 VNĐ` |
@@ -657,7 +659,7 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 - **28/28 gói WBS Cấp 3** đã được ước lượng PERT đầy đủ, mỗi gói gắn với **01 Issue**, kèm phân rã tường minh sang **05 vai trò × 05 giai đoạn** (Bảng 2.6 & 5.2) và **cảnh báo rủi ro tiến độ** (`06` gói mức `🔴 Cao`, `08` gói `🟡 Trung bình`, `14` gói `🟢 Thấp`).
 - **Baseline P50** = **400.00 h**; **σ** = **9.71 h**; **P90** = **412.45 h**.
 - **Contingency Reserve 15%** = **60.00 h**, tách riêng; **tổng có dự phòng** = **460.00 h**.
-- Tổng nỗ lực bằng **92.0%** quỹ giờ khả dụng `500.00 h`; biên an toàn còn **40.00 h**.
+- Tổng nỗ lực bằng **77.6%** quỹ giờ khả dụng `592.50 h`; biên an toàn còn **132.50 h**.
 - **Việc ẩn** chiếm **83.67 h** (20.9% baseline), đã nhúng vào các gói và không cộng trùng.
 - **Dự toán quy đổi:** Chi phí nhân công Baseline `C = 23.429.350 VNĐ` (`26.943.753 VNĐ` có dự phòng 15%); tổng thực chi tiền mặt dự kiến `92k–287.5k VNĐ` (KB1) hoặc `379.5k–2.012.5k VNĐ` (KB2).
 
@@ -666,7 +668,7 @@ Theo `RBS-4.3` trong `01_co_cau_va_nang_luc_nguon_luc.md` (dải `10%–20%`, nh
 - **Khả thi về tổng quỹ giờ nhóm** (`80.0%` Baseline) nếu giữ đúng phạm vi `F1`–`F9` và không phát sinh tính năng ngoài kế hoạch.
 - **Rủi ro chính** nằm ở `1.3.3`–`1.3.7` (AI, SDK vân tay, Backend, UI, tích hợp) và `1.5.2` (báo cáo/slide) — là 06 gói có `σ ≥ 2.37 h` và gắn trực tiếp với skill gap `K4`.
 - **Quá tải cần xử lý ngay tại tệp `03`:** Trước cân bằng, **`DEV2` quá tải toàn dự án (`103.6%`)**, `DEV1` sát trần (`94.0%`) và có đỉnh tải cục bộ lớn ở GĐ `1.3` (`DEV1`/`DEV2`) và GĐ `1.4` (`QA`). Cần san tải và giãn tiến độ nội bộ trong `03_danh_gia_va_can_bang_nguon_luc.md`.
-- **Biên an toàn vừa phải:** Nếu dùng hết dự phòng, nhóm chạm `92.0%` quỹ giờ (còn `40.00 h`). Cần theo dõi hàng tuần và chuẩn bị phương án cắt giảm tính năng *Đề xuất* qua CR.
+- **Biên an toàn vừa phải:** Nếu dùng hết dự phòng, nhóm chạm `77.6%` quỹ giờ (còn `132.50 h`). Cần theo dõi hàng tuần và chuẩn bị phương án cắt giảm tính năng *Đề xuất* qua CR.
 
 ### 7.3. Khuyến nghị
 

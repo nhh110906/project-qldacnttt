@@ -11,28 +11,30 @@
 
 ---
 
+> **Về ngày tháng:** `Start date`/`Target date` là kế hoạch được lập lại (baseline `21/02/2027`), không phải ngày thực hiện thực tế; ngày thực tế xem ở lịch sử commit.
+
 ## Phần A. Bảng thống kê và đánh giá cân bằng tải công việc theo thành viên
 
 ### A.1. Thống kê số lượng Issue và tổng `Estimate` trên GitHub Projects (29 Issues WBS `#2`–`#30`)
 
-Tổng nỗ lực của **28 gói WBS Cấp 3** (`29` Issues `#2`–`#30`, không tính `#31 [CR-01]` đã đóng *not planned*) là **`400.00 giờ`**, đối chiếu trực tiếp với **quỹ giờ khả dụng thực tế (`Available Hours = 500.00 giờ`)** đã xác định trong hồ sơ ước lượng nguồn lực (`01_co_cau_va_nang_luc_nguon_luc.md`, `02_bang_uoc_luong_pert_wbs.md`, `03_danh_gia_va_can_bang_nguon_luc.md`):
+Tổng nỗ lực của **28 gói WBS Cấp 3** (`29` Issues `#2`–`#30`, không tính `#31 [CR-01]` đã đóng *not planned*) là **`400.00 giờ`**, đối chiếu trực tiếp với **quỹ giờ khả dụng thực tế (`Available Hours = 592.50 giờ`)** đã xác định trong hồ sơ ước lượng nguồn lực (`01_co_cau_va_nang_luc_nguon_luc.md`, `02_bang_uoc_luong_pert_wbs.md`, `03_danh_gia_va_can_bang_nguon_luc.md`):
 
 | STT | Thành viên | Vai trò | GitHub Username | Số Issue tham gia (`Assignees`) | `Estimate` chia đều theo Assignees (h) | `Estimate` theo tỷ trọng RACI gốc (h) | Quỹ giờ khả dụng (h) | Tải trước cân bằng (`Utilization`) | Tải sau cân bằng (`Task 03`) | Đánh giá cân bằng tải |
 | :-: | :--- | :-: | :--- | :-: | ---: | ---: | ---: | ---: | ---: | :--- |
-| 1 | Nguyễn Huy Hoàng | **PM** | `@nhh110906` | **7** (`#2,#7,#8,#26,#28,#29,#30`) | 41.21 | 55.98 | 100.00 | 56.0% *(Dư tải nhẹ)* | **81.8%** *(81.75 h)* | Nhận thêm phần việc điều phối, CSDL/API báo cáo & Pair Work SDK |
-| 2 | Nguyễn Thị Ngọc Khánh | **BA** | `@ngockyanh206` | **10** (`#3,#8,#9,#10,#14,#15,#26,#27,#28,#30`) | 86.47 | 83.33 | 100.00 | 83.3% *(Tối ưu)* | **84.5%** *(84.45 h)* | Ổn định, hỗ trợ test nghiệp vụ & chuẩn hóa dữ liệu mẫu |
-| 3 | Nguyễn Đăng Quyền | **DEV1** | `@dquyen14` | **10** (`#4,#11,#12,#17,#18,#21,#25,#26,#28,#30`) | 96.80 | 93.94 | 100.00 | **93.9%** *(Cận biên)* | **81.9%** *(81.86 h)* | Giảm áp lực nhờ QA/PM hỗ trợ đánh giá AI & SDK vân tay |
-| 4 | Nguyễn Duy Kiên | **DEV2** | `@Duy-Kien1706` | **13** (`#5,#11,#12,#13,#14,#16,#19,#20,#21,#25,#26,#28,#30`) | 112.39 | 103.52 | 100.00 | **103.5%** *(Quá tải)* | **80.0%** *(80.01 h)* | Đã xử lý triệt để quá tải (`−23.51 h` ròng sang PM/BA/QA) |
-| 5 | Nguyễn Thùy Dương | **QA** | `@ThuyDuong856` | **9** (`#6,#15,#22,#23,#24,#25,#26,#28,#30`) | 63.13 | 63.23 | 100.00 | 63.2% *(Tối ưu)* | **71.9%** *(71.93 h)* | Nhận thêm viết Test Cases sớm (Tuần 7–8) & đánh giá mô hình |
-| | **Tổng toàn nhóm** | **05 TV** | | **29 WBS Issues** *(có gói phối hợp nhiều người)* | **400.00 h** | **400.00 h** | **500.00 h** | **80.0%** *(Chênh Max–Min: 47.5%)* | **80.0%** *(Chênh Max–Min: 10.0%)* | **0/5 thành viên quá tải, đạt chuẩn `≤ 20%`** |
+| 1 | Nguyễn Huy Hoàng | **PM** | `@nhh110906` | **7** (`#2,#7,#8,#26,#28,#29,#30`) | 41.21 | 55.98 | 118.50 | 47.2% | **67.7%** *(80.25 h)* | Trong công suất toàn dự án; theo dõi theo tuần |
+| 2 | Nguyễn Thị Ngọc Khánh | **BA** | `@ngockyanh206` | **10** (`#3,#8,#9,#10,#14,#15,#26,#27,#28,#30`) | 86.47 | 83.33 | 118.50 | 70.3% | **65.8%** *(77.95 h)* | Trong công suất toàn dự án; theo dõi theo tuần |
+| 3 | Nguyễn Đăng Quyền | **DEV1** | `@dquyen14` | **10** (`#4,#11,#12,#17,#18,#21,#25,#26,#28,#30`) | 96.80 | 93.94 | 118.50 | 79.3% | **60.6%** *(71.86 h)* | Trong công suất toàn dự án; theo dõi theo tuần |
+| 4 | Nguyễn Duy Kiên | **DEV2** | `@Duy-Kien1706` | **13** (`#5,#11,#12,#13,#14,#16,#19,#20,#21,#25,#26,#28,#30`) | 112.39 | 103.52 | 118.50 | 87.4% | **68.8%** *(81.51 h)* | Trong công suất toàn dự án; theo dõi theo tuần |
+| 5 | Nguyễn Thùy Dương | **QA** | `@ThuyDuong856` | **9** (`#6,#15,#22,#23,#24,#25,#26,#28,#30`) | 63.13 | 63.23 | 118.50 | 53.4% | **74.6%** *(88.43 h)* | Trong công suất toàn dự án; theo dõi theo tuần |
+| | **Tổng toàn nhóm** | **05 TV** | | **29 WBS Issues** | **400.00 h** | **400.00 h** | **592.50 h** | **67.5%** | **67.5%** | **0/60 ô tuần × vai trò quá tải** |
 
 ### A.2. Nhận xét mức độ cân bằng tải và biện pháp điều phối
 
-1. **Phát hiện trước cân bằng:** Nhóm phát triển (`DEV2` – `13` Issues, tải `103.5%` và `DEV1` – `10` Issues, tải `93.9%`) tập trung khối lượng rất cao ở **Giai đoạn 3 (Tuần 5–8)**, trong khi `PM` (`56.0%`) và `QA` (`63.2%`) còn dư quỹ giờ; đồng thời `QA` bị dồn tải cục bộ ở **Giai đoạn 4 (Tuần 9–10)**. Chênh lệch tải lớn nhất – nhỏ nhất ban đầu là **`47.5 điểm %`**.
+1. **Phát hiện trước cân bằng:** xét cả dự án không ai vượt công suất, nhưng tải dồn theo giai đoạn: `6/25` ô giai đoạn × vai trò vượt `100%` (nặng nhất là `QA` ở `1.4`, `BA` ở `1.2`, `DEV2` ở `1.3`).
 2. **Biện pháp điều phối đã chốt (đồng bộ với `03_danh_gia_va_can_bang_nguon_luc.md`):**
    - **San tải giữa các thành viên (Resource Leveling):** `PM` (`K5=3.5`, `K6=3.5`, `K4=3.0`) hỗ trợ khởi tạo môi trường/Seed Data (`#16`), API báo cáo (`#19`), màn hình phụ (`#20`) và `Pair Work` SDK vân tay (`#18`); `QA` (`K3=4.0`) hỗ trợ tập đánh giá nhận diện khuôn mặt (`#17`) và kiểm thử sớm; `BA` hỗ trợ kiểm thử luồng nghiệp vụ theo Use Case (`#23`).
-   - **Dời tiến độ nội bộ (Resource Smoothing):** Khởi động viết Test Plan & Test Cases (`#22`) song song từ Tuần 7–8; cho `DEV1` nghiên cứu SDK vân tay (`#18`) sớm từ Tuần 4; giữ mốc `Feature Freeze` cuối Tuần 8 và `Code Freeze` cuối Tuần 9.
-3. **Kết quả sau cân bằng:** **0/5 thành viên vượt 100%** (tất cả nằm trong khoảng **`71.9%` – `81.8%`**), **0/25 ô giai đoạn × vai trò vượt 100%**, và chênh lệch Max–Min giảm mạnh từ **`47.5%` xuống còn `10.0 điểm %`** (đạt tiêu chuẩn `≤ 20%`).
+   - **Dời tiến độ nội bộ (Resource Smoothing):** Khởi động viết Test Plan & Test Cases (`#22`) song song từ Tuần 7–8; cho `DEV1` nghiên cứu SDK vân tay (`#18`) sớm từ Tuần 4; giữ mốc `Feature Freeze` `31/01/2027` (cuối Tuần 8), `Code Freeze` `10/02/2027` (sau tích hợp `1.3.7`).
+3. **Kết quả sau cân bằng:** tải toàn dự án từ `60.6%` (`DEV1`) đến `74.6%` (`QA`), chênh `14.0 điểm %`; `0/60` ô tuần × vai trò vượt công suất. Nhiều tuần cao điểm chạm trần (tệp `03_danh_gia`, Mục 8.2).
 
 ---
 
@@ -99,7 +101,7 @@ Nhóm đã thực hiện vận hành vòng đời chuẩn 04 bước (**Nhận v
   2. **Bước 3 (Phân tích tác động đa chiều):**
      - *BA (`@ngockyanh206`):* Làm thay đổi logic trạng thái buổi học (`F4`), trạng thái chuyên cần (`F7`) và biểu mẫu tổng hợp (`F8`).
      - *DEV (`@dquyen14`, `@Duy-Kien1706`):* Phải sửa lược đồ CSDL, API điểm danh và tăng thời gian chạy phiên điểm danh cuối buổi ở GĐ `1.3` (khi tải `DEV1`/`DEV2` đã đạt `84%–86%` sau cân bằng).
-     - *QA (`@ThuyDuong856`):* Theo Mục 6.3 (Tình huống B) tệp `05`, phát sinh thêm `> 20` Test Cases, phải chạy lại toàn bộ Regression cho `F4`–`F8` (~`20 h` công QA), đẩy tải QA vượt trần quỹ giờ `100.00 h` và đe dọa trực tiếp mốc Pilot Test Tuần 10.
+     - *QA (`@ThuyDuong856`):* Theo Mục 6.3 (Tình huống B) tệp `05`, phát sinh thêm `> 20` Test Cases, phải chạy lại toàn bộ Regression cho `F4`–`F8` (~`20 h` công QA), đẩy tải QA vượt trần quỹ giờ `118.50 h` và đe dọa trực tiếp mốc Pilot Test Tuần 10.
   3. **Bước 4 (Quyết định CCB & Đóng Issue):** Hội đồng CCB thống nhất **Từ chối (Rejected – Out-of-Scope)** trong phạm vi học phần 12 tuần; gắn nhãn `out-of-scope`, ghi nhận vào mục *Hướng phát triển* của báo cáo cuối kỳ và đóng Issue theo trạng thái **`Close as not planned`**.
 - **Kết quả kiểm soát:** Bảo toàn tuyệt đối **Baseline `400.00 h`**, không làm xáo trộn 28 gói WBS (`#2`–`#30`) và không gây quá tải cho `DEV`/`QA`.
 
@@ -122,7 +124,7 @@ Nhóm đã thực hiện vận hành vòng đời chuẩn 04 bước (**Nhận v
 | 2 | Cấu hình đủ Milestones (05), Labels (11 chuẩn + bổ trợ), Custom Fields & Workflows | `01_cau_hinh_github_project.md` (Mục 2–4, Mục 7) | **Đạt** |
 | 3 | Ánh xạ 100% 28 gói WBS Cấp 3 (`#2`–`#30`) đủ 05 mục mô tả, AC, Estimate, Dates & `Depends on` | `02_bang_anh_xa_wbs_issues.md` (Mục 2 & Mục 4) | **Đạt** |
 | 4 | Không đưa hạng mục Out-of-Scope vào thực thi; mô phỏng xử lý Change Request | `02_bang_anh_xa_wbs_issues.md` (Mục 3) & Phần C tài liệu này | **Đạt** |
-| 5 | Cân bằng tải giữa 05 thành viên (`Utilization ≤ 100%`, chênh lệch Max–Min `≤ 20%`) | Phần A (`71.9%` – `81.8%`, chênh lệch `10.0%`) | **Đạt** |
+| 5 | Cân bằng tải giữa 05 thành viên (`Utilization ≤ 100%`, chênh lệch Max–Min `≤ 20%`) | Phần A (`60.6%` – `74.6%`, chênh lệch `14.0`) | **Đạt** |
 | 6 | Mô phỏng đầy đủ vòng đời 04 bước cho ≥ 03 Issue hoàn tất + 04 ảnh minh chứng (`< 2 MB`) | Phần B (`#5`, `#3`, `#6`) & `images/*.png` (`134.8–208.9 KB`) | **Đạt** |
 
 ---

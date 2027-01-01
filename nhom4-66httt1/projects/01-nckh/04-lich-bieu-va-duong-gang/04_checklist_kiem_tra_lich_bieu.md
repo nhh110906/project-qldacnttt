@@ -1,208 +1,203 @@
-# 04. CHECKLIST TỰ KIỂM TRA LỊCH BIỂU DỰ ÁN (TASK 04)
+# 04. CHECKLIST TỰ KIỂM TRA ƯỚC LƯỢNG NGUỒN LỰC (15 TIÊU CHÍ C01–C15)
 
 - **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT)
 - **Lớp học phần:** `66HTTT1`
 - **Nhóm thực hiện:** `nhom4-66httt1`
 - **Dự án:** `01-nckh` – *Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay*
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường
-- **Nhiệm vụ:** Bài thực hành 04 (Task 04) – Lập lịch biểu dự án, mạng PDM và đường găng CPM
-- **Người phụ trách tệp:** Nguyễn Thùy Dương (QA / Tester) – MSV `2451160764`
+- **Nhiệm vụ:** Task 03 – Ước lượng nguồn lực và Đánh giá nguồn lực dự án NCKH
+- **Người phụ trách tệp:** Nguyễn Duy Kiên (Thành viên, DEV2) – MSV `2451160799`
 - **Tài liệu được kiểm tra (Audit Scope):**
-  - `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` – WBS 28 gói công việc.
-  - `02-github-projects/02_bang_anh_xa_wbs_issues.md` – ánh xạ WBS sang GitHub Issues.
-  - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` – Available Hours và lịch tuần thi.
-  - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` – Effort PERT và độ lệch chuẩn.
-  - `03-uoc-luong-nguon_luc/03_danh_gia_va_can_bang_nguon_luc.md` – phân công sau cân bằng tải.
-  - `04-lich-bieu-va-duong-gang/01_quan_he_phu_thuoc_va_thoi_luong.md` – quy đổi Effort → Duration và quan hệ PDM.
-  - `04-lich-bieu-va-duong-gang/02_mang_cong_viec_va_duong_gang_cpm.md` – tính CPM, đường găng và PERT–CPM.
-- **Phiên bản tài liệu:** `v1.4 – Baseline Tết 21/02/2027 + buffer 7 ngày`
-- **Ngày kiểm tra:** `30/12/2026`
+  - `nhom4-66httt1/danhsachnhom.md`
+  - `01-pham-vi-du-an/01_tong_quan_va_muc_tieu.md` – `05_kiem_soat_thay_doi_pham_vi.md` (Scope Baseline Task 01)
+  - `03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md` *(Đã có – `v1.1`)*
+  - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` *(Đã có – `v1.1`)*
+  - `03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md` *(Đã có – `v1.0`, commit `958635d`)*
+  - `03-uoc-luong-nguon-luc/05_du_toan_chi_phi_va_ha_tang.md` *(Đã có – `v1.0`)*
+- **Phiên bản tài liệu:** `v1.1 – Tự kiểm tra sau khi hoàn thiện Đợt 3 & đồng bộ GitHub Project #18`
+- **Ngày kiểm tra:** 28/12/2026
 
-> **Nguyên tắc tự kiểm tra:** Chỉ đánh dấu `[x]` khi có nội dung hoặc phép tính làm bằng chứng trong các tài liệu hiện có. Các tiêu chí liên quan đến biểu đồ Gantt, nén tiến độ, cập nhật Baseline và đồng bộ GitHub chưa có tài liệu/bằng chứng hoàn chỉnh thì giữ `[ ]`. Checklist này đánh giá tình trạng hồ sơ tại thời điểm lập, không mặc định rằng lịch biểu đã khả thi chỉ vì đã hoàn thành phép tính CPM.
+> **Nguyên tắc tự kiểm tra trung thực:** Bảng Checklist chỉ đánh dấu `[x]` đối với các tiêu chí đã có bằng chứng xác thực trên nhánh `nhom4-66httt1` và GitHub Project `#18`. Các mục còn thiếu dữ liệu xác nhận cá nhân từ thành viên được giữ nguyên `[ ]` kèm đầu việc cụ thể.
 
 ---
 
 ## MỤC LỤC
 
-1. Tổng quan kết quả tự kiểm tra
-2. Checklist 20 tiêu chí kiểm tra lịch biểu (S01–S20)
-   - Nhóm A — Đầu vào và độ bao phủ công việc
-   - Nhóm B — Lịch làm việc và quy đổi thời lượng
-   - Nhóm C — Quan hệ phụ thuộc PDM và tính toán CPM
-   - Nhóm D — Đường găng, rủi ro và tính khả thi tiến độ
-   - Nhóm E — Gantt, Baseline và đồng bộ quản lý
-3. Bảng tổng hợp minh chứng và số liệu kiểm tra chéo
-4. Các vấn đề cần khắc phục trước khi chốt lịch biểu
-5. Xác nhận rà soát và nhật ký phiên bản
+1. [Tổng quan kết quả tự kiểm tra (Self-Audit Summary)](#1-tổng-quan-kết-quả-tự-kiểm-tra-self-audit-summary)
+2. [Checklist 15 tiêu chí kiểm tra ước lượng nguồn lực (C01–C15)](#2-checklist-15-tiêu-chí-kiểm-tra-ước-lượng-nguồn-lực-c01c15)
+   - [Nhóm A — Kiểm tra phạm vi và độ bao phủ ước lượng](#nhóm-a--kiểm-tra-phạm-vi-và-độ-bao-phủ-ước-lượng)
+   - [Nhóm B — Kiểm tra phương pháp và độ tin cậy số liệu](#nhóm-b--kiểm-tra-phương-pháp-và-độ-tin-cậy-số-liệu)
+   - [Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực](#nhóm-c--kiểm-tra-đánh-giá-năng-lực-thực-tế-và-cân-bằng-nguồn-lực)
+   - [Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git](#nhóm-d--kiểm-tra-tính-đồng-bộ-với-github-projects-và-kỷ-luật-git)
+3. [Bảng tổng hợp minh chứng & kiểm tra chéo số liệu](#3-bảng-tổng-hợp-minh-chứng--kiểm-tra-chéo-số-liệu)
+4. [Bằng chứng kỷ luật Git và tỷ lệ tham gia cá nhân (`C14`, `C15`)](#4-bằng-chứng-kỷ-luật-git-và-tỷ-lệ-tham-gia-cá-nhân-c14-c15)
+5. [Kế hoạch khắc phục để đạt 15/15 tiêu chí trước khi nộp bài](#5-kế-hoạch-khắc-phục-để-đạt-1515-tiêu-chí-trước-khi-nộp-bài)
+6. [Xác nhận rà soát và nhật ký phiên bản](#6-xác-nhận-rà-soát-và-nhật-ký-phiên-bản)
 
 ---
 
 ## 1. Tổng quan kết quả tự kiểm tra (Self-Audit Summary)
 
-| Nhóm tiêu chí | Mã tiêu chí | Đã đạt `[x]` | Chưa hoàn tất `[ ]` | Trạng thái |
-| :--- | :---: | ---: | ---: | :--- |
-| A — Đầu vào và độ bao phủ công việc | `S01`–`S04` | 4/4 | 0 | Đạt |
-| B — Lịch làm việc và quy đổi thời lượng | `S05`–`S08` | 4/4 | 0 | Đạt theo dữ liệu/giả định hiện có |
-| C — PDM và tính toán CPM | `S09`–`S13` | 5/5 | 0 | Đạt về cấu trúc và phép tính đã ghi trong tệp 02 |
-| D — Đường găng và tính khả thi | `S14`–`S16` | 3/3 | 0 | Baseline kết thúc `21/02/2027`, buffer `7 ngày`; tải `0` ô vượt trần |
-| E — Gantt, Baseline và đồng bộ quản lý | `S17`–`S20` | 2/4 | 2 | `S17`–`S18` đạt; `S19`–`S20` chờ GitHub và ký xác nhận |
-| **TỔNG CỘNG** | **`S01`–`S20`** | **18/20** | **2/20** | **Baseline Tết đạt tải; chờ GitHub và ký xác nhận** |
-
-**Kết luận cập nhật:** Baseline bắt đầu `07/12/2026`, kết thúc `21/02/2027`, có buffer `7 ngày` đến `28/02/2027`. Capacity là `12 h/tuần`, W6/W12 `5.25 h`, W9 nghỉ Tết `0 h`. Ma trận phân bổ đính kèm 5 × 12 có `0` ô quá tải.
+| Nhóm tiêu chí | Mã tiêu chí | Đã đạt (`[x]`) | Chưa hoàn tất / Đạt một phần (`[ ]`) | Trạng thái nhóm |
+| :--- | :---: | :---: | :---: | :--- |
+| **Nhóm A – Phạm vi & Độ bao phủ** | `C01`–`C04` | **4 / 4** | 0 | **Đạt** *(đồng bộ thêm số liệu sang tệp `05`)* |
+| **Nhóm B – Phương pháp & Độ tin cậy** | `C05`–`C08` | **4 / 4** | 0 | **Đạt 100%** |
+| **Nhóm C – Năng lực & Cân bằng tải** | `C09`–`C12` | **2 / 4** | **2** (`C11`, `C12`) | **Chờ `DEV1` xác nhận Skill Matrix & cấu hình laptop thật ở tệp `01`** |
+| **Nhóm D – Đồng bộ GitHub & Kỷ luật Git** | `C13`–`C15` | **3 / 3** | 0 | **Đạt 100%** |
+| **TỔNG CỘNG** | **`C01`–`C15`** | **13 / 15** | **2 / 15** | **Chỉ còn 2 mục đạt một phần chờ xác nhận dữ liệu thực tế ở tệp `01`** |
 
 ---
 
-## 2. Checklist 20 tiêu chí kiểm tra lịch biểu (S01–S20)
+## 2. Checklist 15 tiêu chí kiểm tra ước lượng nguồn lực (C01–C15)
 
-### Nhóm A — Đầu vào và độ bao phủ công việc
+### Nhóm A — Kiểm tra phạm vi và độ bao phủ ước lượng
 
-- [x] **S01.** Lịch biểu được xây dựng trên WBS đã xác lập, không tự ý thêm hoặc bỏ gói công việc.
-  - **Minh chứng:** `03_wbs_phan_ra_cong_viec.md` và `01_quan_he_phu_thuoc_va_thoi_luong.md` cùng xác định 05 giai đoạn (`1.1`–`1.5`) và 28 gói WBS Cấp 3 (`1.1.1`–`1.5.4`).
-  - **Kết quả:** Bảng Duration và PDM có đủ 28 mã WBS; chưa ghi nhận gói ngoài phạm vi.
+- [x] **C01.** 100% gói công việc WBS Cấp 3 (In-Scope) và GitHub Issues tương ứng đều có dòng ước lượng nguồn lực (không bỏ sót gói nào).
+  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `1.2`, `2.2`, `2.3`, `2.5`, `2.6`) bao phủ đủ **28/28 gói WBS Cấp 3 (`1.1.1`–`1.5.4`)** khớp 1–1 với `03_wbs_phan_ra_cong_viec.md` và **28 Issue (`ISSUE-WP-1.1.1`–`ISSUE-WP-1.5.4`)**, tổng `E = 400.00 h`.
+  - **Ghi chú theo dõi:** Đã cập nhật số `#Issue` thật (`#2`–`#30`) tại Mục `2.2` của tệp `02` và đồng bộ lên GitHub Project `#18` (`400.00 h`).
 
-- [x] **S02.** Mã WBS và GitHub Issue được ánh xạ nhất quán để truy vết công việc.
-  - **Minh chứng:** `02_bang_anh_xa_wbs_issues.md` và bảng quy đổi tại Mục 3 của `01_quan_he_phu_thuoc_va_thoi_luong.md`.
-  - **Kết quả:** Các gói WBS được ánh xạ với Issues `#2`–`#30`; riêng gói `1.1.5` được thể hiện qua hai Issue `#5` và `#6` (phần RACI/CR và QA Gate).
+- [x] **C02.** Đã tính đủ các **công việc ẩn thường bị bỏ quên**: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (bug fixing), viết báo cáo NCKH và chuẩn bị slide bảo vệ.
+  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `4.1`–`4.4`) liệt kê và lượng hóa đủ **08 nhóm việc ẩn (`HW-1`–`HW-8`)** với tổng **`83.67 h`** (`20.9%` Baseline): họp & điều phối (`HW-1: 28.49 h`), làm sạch dữ liệu (`HW-2: 8.90 h`), tích hợp & glue code (`HW-3: 10.68 h`), kiểm thử & test data (`HW-4: 10.68 h`), sửa lỗi & rework (`HW-5: 8.90 h`), viết báo cáo & minh chứng (`HW-6: 7.12 h`), slide & tổng duyệt (`HW-7: 5.34 h`), quản trị Git/PR (`HW-8: 3.56 h`). Đã có cơ chế chống cộng trùng (nhúng vào `M`, không cộng chồng lên `400.00 h`) tại Mục `4.4`.
+    - **Đối chiếu truy xuất sang WBS:** `03_wbs_phan_ra_cong_viec.md` Mục `2.4` rà soát **06 nhóm công việc ẩn** theo yêu cầu bài giảng, ánh xạ về gói WBS và `HW-1`–`HW-7` = **`80.11 h`** (`≈ 20.0%` Baseline); `HW-8` (Git/PR, `3.56 h`) nằm ngoài 06 nhóm nên chỉ ghi nhận, không tính vào `80.11 h`.
 
-- [x] **S03.** Effort dùng để tính Duration được kế thừa từ bảng PERT, không tự ước lượng lại trong tài liệu lịch biểu.
-  - **Minh chứng:** `02_bang_uoc_luong_pert_wbs.md`, Mục 2.3 và `01_quan_he_phu_thuoc_va_thoi_luong.md`, Mục 3.
-  - **Kết quả:** Tổng Effort của 28 gói là `400.00 h`; bảng Duration nêu rõ lấy `E` từ PERT.
+- [x] **C03.** Tuyệt đối không đưa hạng mục thuộc danh sách **Out-of-Scope** (Task 01) vào bảng ước lượng.
+  - **Minh chứng / Vị trí đối chiếu:** Đối chiếu Mục `5` của `02_tuyen_bo_pham_vi.md` với `02_bang_uoc_luong_pert_wbs.md` (Mục `1.2`, `2.3`, `2.5`) và `05_du_toan_chi_phi_va_ha_tang.md` (Mục `2.4`): **0/28 gói PERT** và **0 khoản dự toán** có Mobile App iOS/Android, cổng sinh viên, CCTV toàn phòng, 3D Liveness, tích hợp LMS/ERP/SSO/cửa từ, SMS/Zalo OA hay thuê Cloud Server dài hạn.
 
-- [x] **S04.** Người thực hiện trực tiếp của từng gói được lấy theo phương án cân bằng nguồn lực Task 03.
-  - **Minh chứng:** `03_danh_gia_va_can_bang_nguon_luc.md`, Mục 3.4 và 7.2; đối chiếu cột “Phụ trách trực tiếp sau cân bằng” tại Mục 3 tệp `01_quan_he_phu_thuoc_va_thoi_luong.md`.
-  - **Ghi chú:** Các điểm cần xác nhận còn treo trong Task 03 (nếu có) vẫn phải được xử lý trước khi coi lịch biểu là Baseline chính thức.
-
-### Nhóm B — Lịch làm việc và quy đổi thời lượng
-
-- [x] **S05.** Có mốc bắt đầu, hạn mục tiêu và tổng khung thời gian dự án rõ ràng.
-  - **Minh chứng:** Mục đầu tệp `01_quan_he_phu_thuoc_va_thoi_luong.md`.
-  - **Kết quả:** Ngày bắt đầu `07/12/2026`; Baseline kết thúc `21/02/2027`; hạn mục tiêu `28/02/2027`; buffer `7 ngày`.
-
-- [x] **S06.** Lịch làm việc có xét tuần bình thường và tuần thi/bận, không giả định năng lực thành viên không đổi trong toàn dự án.
-  - **Minh chứng:** Mục 2.1–2.2 tệp `01_quan_he_phu_thuoc_va_thoi_luong.md`, kế thừa `Focus Factor = 0.75` và lịch tuần thi từ Task 03.
-  - **Kết quả:** Tuần 6 (`11/01–17/01/2027`) và Tuần 12 (`22/02–28/02/2027`) được đánh dấu là tuần thi/bảo vệ; công suất tuần thi thấp hơn tuần bình thường.
-  - **Lưu ý:** Vị trí tuần thi đang là giả định kế thừa từ Task 03; cần xác nhận lại khi có lịch thi chính thức.
-
-- [x] **S07.** Công thức quy đổi Effort sang Duration được nêu rõ và áp dụng thống nhất.
-  - **Minh chứng:** Mục 2.3 tệp `01_quan_he_phu_thuoc_va_thoi_luong.md`.
-  - **Công thức:** `D_tuần = E_gói / Tổng giờ khả dụng mỗi tuần của các thành viên trực tiếp`; `D_ngày = ceil(D_tuần × 7)`.
-  - **Kết quả:** Dùng ngày lịch và làm tròn lên; không lấy `E / 8 giờ/ngày`.
-
-- [x] **S08.** Duration của 28 gói WBS có bảng tổng hợp và thể hiện các gói bị ảnh hưởng bởi tuần thi.
-  - **Minh chứng:** Mục 3 tệp `01_quan_he_phu_thuoc_va_thoi_luong.md`.
-  - **Kết quả:** Có đủ 28 dòng; tổng Effort `400.00 h`. Các gói được đánh dấu giao thoa tuần thi gồm `1.3.3`–`1.3.6` (Tuần 6) và `1.5.2`–`1.5.4` (Tuần 12).
-
-### Nhóm C — Quan hệ phụ thuộc PDM và tính toán CPM
-
-- [x] **S09.** Mỗi gói công việc có quan hệ tiền nhiệm phù hợp; có giải thích cho các quan hệ đặc biệt.
-  - **Minh chứng:** Mục 4 tệp `01_quan_he_phu_thuoc_va_thoi_luong.md`.
-  - **Kết quả:** Bảng PDM thể hiện Predecessor, loại quan hệ FS/SS/FF và Lead/Lag cùng lý do kỹ thuật.
-
-- [x] **S10.** Mạng công việc không có chu trình và không có nút trung gian bị cô lập.
-  - **Minh chứng:** Mục 5.1 tệp `01_quan_he_phu_thuoc_va_thoi_luong.md`.
-  - **Kết quả được tài liệu ghi nhận:** 0 vòng lặp; `1.1.1` là gói đầu duy nhất không có tiền nhiệm; `1.5.4` là gói cuối duy nhất không có kế tiếp; các gói trung gian đều có tiền nhiệm và kế tiếp.
-
-- [x] **S11.** Phép tính CPM được áp dụng đúng quy tắc duyệt xuôi và duyệt ngược, có xét các quan hệ PDM.
-  - **Minh chứng:** Mục 1 và 2 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
-  - **Kết quả:** Tài liệu nêu công thức Forward Pass, Backward Pass, `ES`, `EF`, `LS`, `LF`, `TF` và `FF`; bảng CPM có đủ 28 gói.
-
-- [x] **S12.** Các giá trị CPM thỏa mãn điều kiện kiểm tra số học.
-  - **Minh chứng:** Mục 2.3 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
-  - **Kết quả được tài liệu ghi nhận:** `EF = ES + D`, `LS = LF − D`, `TF = LS − ES = LF − EF ≥ 0` và `0 ≤ FF ≤ TF` đều đạt trên 28/28 gói.
-  - **Lưu ý:** Khi thay đổi Duration hoặc quan hệ phụ thuộc trong bước nén tiến độ, phải tính lại toàn bộ các chỉ số; không sử dụng lại kết quả CPM cũ.
-
-- [x] **S13.** Các nút hội tụ/phân nhánh quan trọng được kiểm tra bằng phép MAX/MIN.
-  - **Minh chứng:** Mục 2.3 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
-  - **Kết quả:** Tài liệu có giải trình các nút `1.1.6`, `1.2.3`, `1.2.4`, `1.2.5`, `1.3.7`, `1.5.2` và `1.5.3`.
-
-### Nhóm D — Đường găng, rủi ro và tính khả thi tiến độ
-
-- [x] **S14.** Đường găng và các nhánh cận găng được xác định, có chỉ ra các gói có nguy cơ ảnh hưởng tiến độ.
-  - **Minh chứng:** Mục 3.2 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
-  - **Kết quả:** Đường găng được tính lại sau quan hệ FF cố định; chuỗi chính là `1.1.1 → 1.1.2 → 1.1.3 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.4 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.6 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4`.
-
-- [x] **S15.** Có phân tích bất định PERT–CPM tham khảo trên đường găng CPM thuần.
-  - **Minh chứng:** Mục 4 tệp `02_mang_cong_viec_va_duong_gang_cpm.md`.
-  - **Kết quả:** `σ_CP ≈ 5.24 ngày` trên đường găng CPM thuần; chỉ tham khảo, chưa phản ánh giới hạn nguồn lực.
-
-- [x] **S16.** Lịch biểu đạt yêu cầu Capacity trong toàn bộ ma trận 5 × 12.
-  - **Trạng thái:** Đạt – ma trận phân bổ đính kèm có **0 ô quá tải**.
-  - **Minh chứng:** Tệp `03` Mục 4.2; trần W6/W12 `5.25 h`, W9 `0 h`, các tuần còn lại `12 h`.
-
-### Nhóm E — Gantt, Baseline và đồng bộ quản lý
-
-- [x] **S17.** Có biểu đồ Gantt thể hiện lịch bắt đầu/kết thúc của 28 gói.
-  - **Trạng thái:** **Đạt.** Mermaid Gantt tại tệp `03` dùng start/target cố định; Tết W9 `0 h`.
-
-- [x] **S18.** Lịch biểu đã được đối chiếu với Capacity và tải công việc.
-  - **Trạng thái:** Đạt – ma trận phân bổ đính kèm có **0 ô vượt trần**.
-
-- [ ] **S19.** Schedule Baseline, mốc kiểm soát và các trường tiến độ trên GitHub Projects đã được chốt/đồng bộ.
-  - **Trạng thái:** Chưa đạt – chỉ có ảnh baseline/nhóm issue, chưa chứng minh lịch sau nén đã được đồng bộ.
-  - **Điều kiện đóng:** Cập nhật các Issue tương ứng trên GitHub Project `#18`; kiểm tra ngày bắt đầu/kết thúc, Milestone, Estimate và phụ thuộc; lưu ảnh/bằng chứng Board hoặc Roadmap sau cập nhật.
-
-- [ ] **S20.** Có biên bản rà soát, xác nhận của người phụ trách và nhật ký phiên bản cho lịch biểu cuối cùng.
-  - **Trạng thái:** Chưa đạt – chưa có xác nhận cuối của PM/BA/DEV/QA sau nén.
-  - **Điều kiện đóng:** PM và các thành viên liên quan rà soát lịch sau nén; ghi rõ người kiểm tra, ngày kiểm tra, phiên bản, các vấn đề còn tồn tại và trạng thái phê duyệt. Các giả định về tuần thi và năng lực phải được xác nhận hoặc tiếp tục gắn nhãn giả định.
+- [x] **C04.** Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (Human) lẫn phi nhân sự (Hạ tầng/GPU, Phần mềm/API, Dữ liệu, Ngân sách); sử dụng đơn vị đo thống nhất toàn bảng.
+  - **Minh chứng / Vị trí đối chiếu:**
+    - `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `2.1`–`2.2`): Đủ 04 nhóm `RBS-1` (Nhân lực – `person-hours`), `RBS-2` (Hạ tầng & thiết bị – `GB RAM / Giờ GPU / Số thiết bị`), `RBS-3` (Phần mềm, công cụ & dữ liệu – `Tài khoản / GB / Bộ mẫu`), `RBS-4` (Ngân sách & dự phòng – `VNĐ`).
+    - `02_bang_uoc_luong_pert_wbs.md` (Mục `1.3`, `2.3`, `2.6`, `6.1`–`6.3`): Dùng thống nhất `person-hours` cho nhân lực và tổng hợp riêng tài nguyên phi nhân sự + quy đổi dự toán (`C = 23.429.350 VNĐ`, `BAC` KB1/KB2).
+    - `05_du_toan_chi_phi_va_ha_tang.md` (Mục `2`, `3`, `4`): Tách bạch chi phí thực chi tiền mặt (`Out-of-Pocket`) và chi phí nhân công quy đổi giả định (`Imputed Labor Cost`).
+  - **Ghi chú theo dõi:** Đã cập nhật số liệu `C = 23.429.350 VNĐ` và `BAC` từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05`.
 
 ---
 
-## 3. Bảng tổng hợp minh chứng và kiểm tra chéo số liệu
+### Nhóm B — Kiểm tra phương pháp và độ tin cậy số liệu
 
-| Hạng mục đối chiếu | Tài liệu nguồn | Giá trị ghi nhận | Kết quả kiểm tra |
-| :--- | :--- | :---: | :--- |
-| Số giai đoạn WBS | `03_wbs_phan_ra_cong_viec.md` | 05 giai đoạn | Khớp |
-| Số gói WBS Cấp 3 | WBS và Task 04 tệp `01`, `02` | 28 gói | Khớp |
-| Tổng Effort PERT | `02_bang_uoc_luong_pert_wbs.md` | `400.00 h` | Được kế thừa |
-| Focus Factor | Task 03 tệp `01` | `0.75` | Được kế thừa |
-| Khung thời gian Baseline | Task 04 tệp `01` | `07/12/2026–21/02/2027`, buffer đến `28/02/2027` | Có mốc rõ ràng |
-| Tuần thi/bận | Task 03 và Task 04 tệp `01` | Tuần 6 và Tuần 12 | Đang là giả định cần xác nhận |
-| Số gói có Duration | Task 04 tệp `01`, Mục 3 | 28/28 | Đạt |
-| Số gói có quan hệ PDM | Task 04 tệp `01`, Mục 4 | 28/28 | Đạt |
-| Kiểm tra DAG | Task 04 tệp `01`, Mục 5.1 | 0 vòng lặp theo tài liệu | Đạt theo kết quả đã ghi |
-| Kiểm tra CPM | Task 04 tệp `02`, Mục 2.2 | 28/28 dòng đạt các điều kiện số học | Đạt theo kết quả đã ghi |
-| Số đường găng | Task 04 tệp `02`, Mục 3.2 | Chuỗi `1.1.1 → 1.1.2 → 1.1.3 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.4 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.6 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4` | Đã xác định |
-| Đường găng mới | Task 04 tệp `02` | `1.1.1 → 1.1.2 → 1.1.3 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.4 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.6 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4` | Đã tính lại |
-| Schedule Baseline hiện hành | Tệp `03` | `2026-12-07 → 2027-02-21`, buffer `7 ngày` | Ma trận `0` ô quá tải |
-| Gantt sau tối ưu | Tệp Task 04 `03` | Đã có Mermaid Gantt 28 gói + 2 ảnh Roadmap (`roadmap_baseline.png`, `roadmap_critical_path.png`) | Đạt biểu đồ; ảnh Roadmap chờ chụp lại |
-| Schedule Baseline cuối cùng | Tệp Task 04 `03` và GitHub Project `#18` | Chờ cập nhật ngày và nhãn `critical-path` | Chưa đồng bộ |
+- [x] **C05.** Mọi gói công việc WBS Cấp 3 đều áp dụng ước lượng 3 điểm PERT thỏa mãn `O <= M <= P` và tính chính xác `E = (O + 4M + P) / 6`, `sigma = (P - O) / 6`.
+  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `1.4`, `2.3`, `2.5`, `3.1`, `8.2`). Đã kiểm chứng tự động toàn bộ **28/28 dòng**: `100%` thỏa `0 < O ≤ M ≤ P`; tổng cộng dồn 05 Milestone (`75.38 + 74.79 + 128.20 + 71.52 + 50.11`) = **`400.00 h`**, `Σσ² = 94.2944`, `σ = 9.71 h`, `P90 = 412.45 h` — sai số công thức bằng `0`.
+
+- [x] **C06.** Các gói công việc có độ bất định cao (`sigma` lớn hoặc chênh lệch `P - O` lớn) đã được đánh dấu cảnh báo rủi ro tiến độ.
+  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `2.3` cột `P−O (h)` & `Cảnh báo rủi ro`; Mục `5.3`): Đã gắn cờ trực tiếp cho cả 28 gói, đánh dấu rõ **06 gói mức `🔴 Cao`** (`σ ≥ 2.37 h` / `P−O ≥ 14.24 h`: `1.3.3`, `1.3.4`, `1.3.5`, `1.3.6`, `1.3.7`, `1.5.2`), **08 gói mức `🟡 Trung bình`** và phân tích nguyên nhân rủi ro chính (Skill gap `K4`, phụ thuộc phần cứng `GĐ-02`, chất lượng dữ liệu `GĐ-04`).
+
+- [x] **C07.** Có cột hoặc mục giải trình **Cơ sở ước lượng (Basis of Estimates)** rõ ràng (không điền số tròn cảm tính thiếu căn cứ).
+  - **Minh chứng / Vị trí đối chiếu:** `02_bang_uoc_luong_pert_wbs.md` (Mục `2.4`): Có đủ **28/28 dòng Basis of Estimates** ghi rõ phương pháp ước lượng (tham số / tương tự / chuyên gia / ba điểm), khối lượng định lượng (số phân hệ, số màn hình ~12, số test cases ~40, số tình nguyện viên 20–30, số vòng review), nhóm việc ẩn nhúng kèm và mức độ tin cậy.
+
+- [x] **C08.** Quỹ giờ làm việc áp dụng hệ số hiệu suất thực tế (`Focus Factor` 0.70–0.80), không giả định năng suất 100%; khoản **dự phòng rủi ro (10%–20%)** được tách thành dòng riêng, không giấu đệm tùy tiện.
+  - **Minh chứng / Vị trí đối chiếu:**
+    - `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `4.1`–`4.3`): Áp dụng thống nhất **`Focus Factor = 0.75`** cho 05 thành viên (tổng quỹ khả dụng `592.50 h`).
+    - `02_bang_uoc_luong_pert_wbs.md` (Mục `1.6`, `3.2`, `3.4`, `6.3`) & `05_du_toan_chi_phi_va_ha_tang.md` (Mục `4.2`–`4.3`): Tách riêng dòng **`Contingency Reserve = 15%`** = **`60.00 h`** (tương ứng `3.514.403 VNĐ` nhân công quy đổi và `15% × A` chi phí trực tiếp), nâng tổng nỗ lực có dự phòng lên `460.00 h` (`77.6%` quỹ giờ).
 
 ---
 
-## 4. Các vấn đề cần khắc phục trước khi chốt lịch biểu
+### Nhóm C — Kiểm tra đánh giá năng lực thực tế và cân bằng nguồn lực
 
-| STT | Vấn đề | Mức độ | Công việc cần thực hiện | Người/nhóm phối hợp |
-| :-: | :--- | :---: | :--- | :--- |
-| 1 | Ma trận tải đính kèm đạt `0` ô vượt trần | **Đã đạt** | Giữ nguyên phân bổ snapshot và kiểm tra lại khi đổi lịch | PM, DEV, QA |
-| 2 | Nghỉ Tết W9 làm trống `0 h` | Cao | Xác nhận không dồn công việc vào W9 và điều chỉnh trước/sau Tết | Cả nhóm |
-| 3 | Ảnh Roadmap còn theo lịch cũ | Cao | Cập nhật ngày trên GitHub rồi chụp lại | PM |
-| 4 | Nguy cơ lịch sau nén vượt năng lực thành viên | Cao | Đối chiếu tải theo tuần/giai đoạn với Task 03; không để `Utilization > 100%` | PM, BA, QA |
-| 5 | Tuần thi đang dựa trên giả định | Trung bình | Xác nhận lịch thi thực tế; nếu khác Tuần 6/Tuần 12 thì cập nhật Duration và CPM | Cả nhóm |
-| 6 | GitHub Projects chưa có minh chứng đồng bộ lịch sau tối ưu | Trung bình | Cập nhật Start Date, Target Date, Estimate, Milestone và kiểm tra lại Issue | PM, người phụ trách Issue |
+- [x] **C09.** Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân.
+  - **Minh chứng / Vị trí đối chiếu:** tệp `01_co_cau` Mục `4.2`–`4.3`: giả định `16 h` rảnh/tuần (tuần thi `7 h`), `118.50 h/người`, tổng `592.50 h`. Số khai báo ban đầu `3.0–3.5 h/tuần` không đủ thực hiện `400.00 h`.
+  - **Ghi chú theo dõi:** Khi có lịch thi chính thức của trường, nhóm xác nhận lại số thứ tự 02 tuần thi đang tạm giả định (Tuần 6 & Tuần 12).
 
-**Thứ tự ưu tiên:** (1) giữ ma trận phân bổ snapshot; (2) xác nhận CPM và buffer; (3) đồng bộ GitHub Projects; (4) ký xác nhận Baseline.
+- [x] **C10.** Sau khi cân bằng tải, **không có thành viên nào bị quá tải (`Utilization > 100%`)** và chênh lệch `Utilization %` giữa thành viên cao nhất và thấp nhất ở mức hợp lý (khuyến nghị `<= 20%`).
+  - **Minh chứng đối chiếu:** `03_danh_gia_va_can_bang_nguon_luc.md` (Mục `2.2`, `3.2`–`3.4`, `4.1`–`4.3`):
+    - **Trước cân bằng:** `6/25` ô giai đoạn × vai trò vượt `100%`.
+    - **Sau cân bằng:** `PM 67.7%`, `BA 65.8%`, `DEV1 60.6%`, `DEV2 68.8%`, `QA 74.6%`; `0/60` ô tuần × vai trò vượt công suất; chênh Max–Min `14.0 điểm %`; tổng `400.00 h`.
 
----
+- [ ] **C11.** Đã hoàn thành **Skill Matrix**, chỉ rõ các **Skill Gap** và **Single Point of Failure**, kèm phương án đào tạo/dự phòng cụ thể.
+  - **Trạng thái hiện tại:** **Đạt phần lớn – Chờ `DEV1` xác nhận lại điểm Skill Matrix tại tệp `01`.**
+  - **Phần đã có minh chứng:** `01_co_cau_va_nang_luc_nguon_luc.md` (Mục `3.2`–`3.3`) hoàn thành `Skill Matrix` 10 kỹ năng (`K1`–`K10`) × 05 thành viên; `03_danh_gia_va_can_bang_nguon_luc.md` (Mục `5.1`–`5.4`) chỉ rõ Skill Gap `K4` (`G1`–`G4`), SPOF (`S1`–`S5`), kế hoạch `Pair Work`, `Backup`, tự học SDK sớm và `Fingerprint Simulator` dự phòng.
+  - **Phần còn thiếu để đóng `[x]`:** Nguyễn Đăng Quyền (`DEV1`) xác nhận lại cột điểm trong `01_co_cau_va_nang_luc_nguon_luc.md` Mục `3.2` (đang gắn cờ `[Chờ xác nhận lại]`).
 
-## 5. Xác nhận rà soát và nhật ký phiên bản
-
-### 5.1. Xác nhận rà soát
-
-| Vai trò | Người rà soát | Nội dung xác nhận | Trạng thái |
-| :--- | :--- | :--- | :--- |
-| PM | Nguyễn Huy Hoàng | Xác nhận mạng PDM, phương án nén, Gantt và Schedule Baseline | `[ ] hoàn thành` |
-| BA | Nguyễn Thị Ngọc Khánh | Rà soát tính đầy đủ của công việc, mốc bàn giao và phụ thuộc nghiệp vụ | `[ ] hoàn thành` |
-| DEV1 | Nguyễn Đăng Quyền | Rà soát phụ thuộc kỹ thuật, Duration và phương án Fast Tracking/Crashing | `[ ] hoàn thành` |
-| DEV2 | Nguyễn Duy Kiên | Rà soát khả năng triển khai song song và giới hạn nguồn lực kỹ thuật | `[ ] hoàn thành` |
-| QA | Nguyễn Thùy Dương | Kiểm tra tính nhất quán, minh chứng CPM và điều kiện nghiệm thu lịch biểu | `[ ] hoàn thành` |
-
-### 5.2. Nhật ký phiên bản
-
-| Phiên bản | Ngày | Người thực hiện | Nội dung cập nhật | Trạng thái |
-| :---: | :---: | :--- | :--- | :--- |
-| `v1.0` | `22/12/2026` | Nguyễn Thùy Dương (QA) | Lập checklist 20 tiêu chí kiểm tra lịch biểu; đối chiếu WBS, Duration, PDM, CPM, đường găng và các nội dung còn thiếu để chốt Schedule Baseline. | Dự thảo – chờ nhóm rà soát |
-| `v1.4` | `31/12/2026` | Nhóm `nhom4-66httt1` | **Baseline Tết:** kết thúc `21/02/2027`, buffer `7 ngày`, 12 h/tuần, W6/W12 `5.25 h`, W9 `0 h`; ma trận đính kèm có `0` ô quá tải. | **18/20 đạt** |
+- [ ] **C12.** Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức.
+  - **Trạng thái hiện tại:** **Đạt phần lớn – Chờ xác nhận cấu hình laptop thật của nhóm tại tệp `01`.**
+  - **Phần đã có minh chứng:** `05_du_toan_chi_phi_va_ha_tang.md` (Mục `2.1`–`2.4`, `4.1`–`4.3`), `02_bang_uoc_luong_pert_wbs.md` (Mục `6.1`, `6.3`) và `03_danh_gia_va_can_bang_nguon_luc.md` (Mục `6`) đã tổng hợp đầy đủ đánh giá khả thi phần cứng, Cloud GPU miễn phí (`Colab`/`Kaggle`), dữ liệu tự thu thập có đồng thuận (`< 1 GB`, lưu nội bộ), `Fingerprint Simulator` (`GĐ-02`) và phương án ngân sách `KB1`/`KB2`.
+  - **Phần còn thiếu để đóng `[x]`:** Các thành viên xác nhận thông số laptop thực tế (CPU/RAM/GPU/HĐH) tại Mục `5.1` & `6` của `01_co_cau_va_nang_luc_nguon_luc.md` (hiện còn cấu hình giả định/thiếu model máy) và chốt báo giá thiết bị tại gói `1.2.3`.
 
 ---
 
-**Kết luận:** Baseline hiện hành kết thúc `21/02/2027`, có buffer `7 ngày` đến `28/02/2027`. Capacity là `12 h/tuần`, W6/W12 `5.25 h`, W9 `0 h`. Ma trận phân bổ đính kèm `5 × 12` có `0` ô quá tải; S16/S18 đạt. `σ_CP ≈ 5.24 ngày` (CPM thuần) chỉ để tham khảo, chưa phản ánh giới hạn nguồn lực.
+### Nhóm D — Kiểm tra tính đồng bộ với GitHub Projects và kỷ luật Git
+
+- [x] **C13.** Trường `Estimate` và `Start Date`/`Target Date` trên **GitHub Projects** (Task 02) đã được cập nhật khớp với kết quả PERT sau cân bằng tải.
+  - **Minh chứng hiện trạng:** Đã cập nhật đủ 29 Issues WBS (`#2`–`#30`) trên GitHub Project `#18` (`Estimate` tổng **`400.00 h`**, `Size` `XS–XL`, mô tả PERT khớp tệp `02`, `#9` trạng thái `Done`).
+
+- [x] **C14.** 100% thành viên có tên trong `danhsachnhom.md` tự tham gia ước lượng phần việc của mình và có ít nhất **01 commit** mang mã `[task03]` từ tài khoản GitHub cá nhân.
+  - **Trạng thái hiện tại:** **5 / 5 thành viên đã đạt (`100%`).**
+  - **Minh chứng đối chiếu:** Xem chi tiết lịch sử commit tại **Mục 4.1** bên dưới (Hoàng `958635d`, Khánh `9a4c509`/`941002c`, Dương `5a9950e`, Quyền `f618d6c`, Kiên `1f19b7a`/`c885539`).
+
+- [x] **C15.** Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đẩy tệp rác (`~$*`, `*.zip`, `node_modules/`...).
+  - **Minh chứng / Vị trí đối chiếu:** Kiểm tra trực tiếp bằng Git ngày `12/12/2026` (chi tiết Mục `4.2`):
+    - Nhánh làm việc hiện tại: `nhom4-66httt1` (đúng quy chuẩn viết thường, nhánh `main` sạch).
+    - `git diff --name-only main...HEAD`: **100% tệp thay đổi** nằm trong thư mục `nhom4-66httt1/`, **0 tệp gốc** bị chỉnh sửa.
+    - Quét đệ quy thư mục `nhom4-66httt1/`: **0 tệp rác** (`~$*`, `*.zip`, `node_modules/`, `.env`, `venv/`).
+
+---
+
+## 3. Bảng tổng hợp minh chứng & kiểm tra chéo số liệu
+
+Bảng dưới đây đối chiếu tính nhất quán số liệu xuyên suốt giữa các tệp của Task 01 và Task 03 đã phát hành:
+
+| Hạng mục đối chiếu | Tệp `01` *(RBS & Capacity)* | Tệp `02` *(PERT 28 gói)* | Tệp `05` *(Chi phí & Hạ tầng)* | Kết quả đối chiếu |
+| :--- | :---: | :---: | :---: | :---: |
+| Số gói WBS Cấp 3 / Giai đoạn | 28 gói / 5 GĐ | 28 gói / 5 GĐ | 28 gói / 5 GĐ | **Khớp 100%** |
+| Đơn vị đo nhân lực | `person-hours` | `person-hours` | `person-hours` | **Khớp 100%** |
+| Hệ số hiệu suất (`Focus Factor`) | `0.75` | `0.75` | Kế thừa `01` | **Khớp 100%** |
+| Tổng quỹ giờ khả dụng (`Available Hours`) | `592.50 h` | `592.50 h` | Kế thừa `01` | **Khớp 100%** |
+| Tổng nỗ lực Baseline (`P50` / `ΣE`) | — | `400.00 h` (`80.0%`) | `[Chờ điền từ tệp 02]` | **Cần đồng bộ sang tệp `05`** |
+| Tỷ lệ dự phòng rủi ro (`Contingency Reserve`) | `10%–20%` (`RBS-4.3`) | `15%` (`60.00 h`) | `15%` (`15% × A`, `15% × C`) | **Khớp 100%** |
+| Tổng nỗ lực có dự phòng (`Baseline + 15%`) | Trần `592.50 h` | `460.00 h` (`77.6%`) | `1.15 × C` | **Khớp (dư `132.50 h`)** |
+| Đơn giá giờ công quy đổi (`PM/BA/DEV1/DEV2/QA`) | Tham chiếu `05` | `60k/55k/65k/60k/50k` | `60k/55k/65k/60k/50k` | **Khớp 100%** (`C = 23.429.350 đ`) |
+| Loại trừ Out-of-Scope (Mục 5 tệp `02` Task 01) | Có | Có (0 gói ngoài) | Có (Mục `2.4`) | **Khớp 100%** |
+
+---
+
+## 4. Bằng chứng kỷ luật Git và tỷ lệ tham gia cá nhân (`C14`, `C15`)
+
+### 4.1. Thống kê commit mang mã `[task03]` theo thành viên (`git log --grep="task03"`)
+
+| STT | Thành viên (`danhsachnhom.md`) | Vai trò | MSV | Commit `[task03]` đã ghi nhận | Tệp phụ trách | Trạng thái `C14` |
+| :-: | :--- | :---: | :-: | :--- | :--- | :-: |
+| 1 | Nguyễn Huy Hoàng | **PM** | `2451160780` | `958635d` | `03_danh_gia_va_can_bang_nguon_luc.md` *(Đợt 3)* | ✅ Đạt |
+| 2 | Nguyễn Thị Ngọc Khánh | **BA** | `2451160797` | `9a4c509`, `941002c` *(09/12/2026)* | `01_co_cau_va_nang_luc_nguon_luc.md` | ✅ Đạt |
+| 3 | Nguyễn Đăng Quyền | **DEV1** | `2451160818` | `f618d6c` *(11/12/2026)* | `02_bang_uoc_luong_pert_wbs.md` *(Đợt 1)* | ✅ Đạt |
+| 4 | Nguyễn Duy Kiên | **DEV2** | `2451160799` | `1f19b7a` *(12/12/2026)* + commit tệp `04` | `02_bang_uoc_luong_pert_wbs.md` *(Đợt 2)* & `04_checklist...` | ✅ Đạt |
+| 5 | Nguyễn Thùy Dương | **QA** | `2451160764` | `5a9950e` *(09/12/2026)* | `05_du_toan_chi_phi_va_ha_tang.md` | ✅ Đạt |
+
+### 4.2. Kiểm tra tính toàn vẹn kho GitHub (`C15`)
+
+- **Nhánh hiện tại:** `nhom4-66httt1` *(chữ thường, đúng định dạng `<ten-nhom>-<ten-lop>`, không commit vào `main`)*.
+- **Phạm vi tệp thay đổi (`git diff --name-only main...HEAD`):** 100% nằm trong `nhom4-66httt1/` (`danhsachnhom.md`, `01-pham-vi-du-an/01..05`, `02-github-projects/`, `03-uoc-luong-nguon-luc/01..05`, `04-lich-bieu-va-duong-gang/`).
+- **Tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`):** Nguyên vẹn, `0` thay đổi.
+- **Tệp rác bị cấm (`~$*`, `*.zip`, `node_modules/`, `.env`, `venv/`):** `0` tệp phát hiện.
+
+---
+
+## 5. Kế hoạch khắc phục để đạt 15/15 tiêu chí trước khi nộp bài
+
+Để nâng kết quả từ **`13/15`** lên **`15/15`** và đạt trọn vẹn thang điểm `10.0` của Nhiệm vụ 03, trạng thái các đầu việc như sau:
+
+| Ưu tiên | Tiêu chí liên quan | Công việc cần hoàn thiện | Người phụ trách | Trạng thái |
+| :-: | :-: | :--- | :---: | :-: |
+| **P1** | `C10`, `C11`, `C12`, `C14` | Hoàn thiện và push tệp `03_danh_gia_va_can_bang_nguon_luc.md` (cân bằng tải đưa `DEV2` từ `103.5%` về `≤ 100%`, giảm chênh lệch Max–Min từ `47.5%` về `≤ 20%`, lập phương án xử lý Skill Gap `K4` / SPOF và đánh giá khả thi hạ tầng/dữ liệu) bằng commit `[task03]`. | **PM** *(Hoàng)* | `[x]` |
+| **P2** | `C13`, `C01` | Cập nhật `Estimate` (`E` PERT) và `Start Date`/`Target Date` sau cân bằng lên 28 Issues trên GitHub Projects (`66httt1-nhom4`); điền số `#Issue` thật thay cho `#TBD` tại Mục `2.2` tệp `02`. | **PM** *(Hoàng)* | `[x]` |
+| **P3** | `C11`, `C12`, `C09` | Cả 05 thành viên bổ sung cấu hình laptop thật (CPU/RAM/GPU/HĐH) và xác nhận tuần thi vào Mục `4.2`, `5.1` & `6` tệp `01`; `DEV1` (Quyền) xác nhận lại cột điểm Skill Matrix ở Mục `3.2` tệp `01`. | **Cả nhóm** *(BA Khánh tổng hợp)* | `[ ]` |
+| **P4** | `C04` | Điền bảng giờ công PERT theo 5 giai đoạn × 5 vai trò (`C = 23.429.350 VNĐ`, dự phòng `3.514.403 VNĐ`, `BAC` KB1/KB2) từ Mục `6.2`–`6.3` tệp `02` sang Mục `3.2` & `4.3` tệp `05`. | **QA** *(Dương)* | `[x]` |
+| **P5** | `C10`–`C14` | Cập nhật tệp `04_checklist_kiem_tra_uoc_luong.md` lên bản `v1.1` (`13/15` đạt); sau khi xong `P3`, `P4` chốt đủ `15/15`. | **DEV2** *(Kiên)* | `[ ]` *(Đang ở `13/15`)* |
+
+---
+
+## 6. Xác nhận rà soát và nhật ký phiên bản
+
+### 6.1. Nhật ký phiên bản tài liệu
+
+| Phiên bản | Ngày | Người thực hiện | Nội dung thay đổi | Trạng thái |
+| :-: | :-: | :--- | :--- | :--- |
+| `v1.0` | 12/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Khởi tạo bản tự kiểm tra 15 tiêu chí Checklist (`C01`–`C15`) dựa trên hiện trạng thực tế các tệp `01`, `02`, `05` và lịch sử Git (`10/15` đạt). | Đã cập nhật lên `v1.1` |
+| `v1.1` | 28/12/2026 | Nguyễn Duy Kiên (DEV2 – MSV `2451160799`) | Cập nhật theo kết quả thực tế tệp `03` (`958635d`), đồng bộ GitHub Project `#18` (`400.00 h`) và lịch sử commit `5/5` thành viên (`C10`, `C13`, `C14` đạt → **`13/15`**). | **Đạt `13/15`** – *Còn `P3` (`C11`, `C12`) và `P4` (`05`)* |
+
+### 6.2. Xác nhận rà soát nội bộ nhóm
+
+| STT | Họ và tên | Vai trò | MSV | Trạng thái rà soát | Ngày xác nhận | Ghi chú |
+| :-: | :--- | :---: | :-: | :-: | :-: | :--- |
+| 1 | Nguyễn Huy Hoàng | PM | `2451160780` | **Đã hoàn thiện `P1` (`958635d`)** | 12/12/2026 | Đã hoàn tất tệp `03` cân bằng tải (`0/5` quá tải) |
+| 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | **Đã hoàn thiện tệp `01` (`da9add5`, `da89cfd`)** *(chờ tổng hợp `P3`)* | 21/12/2026 | Cần cập nhật cấu hình laptop thật & xác nhận `DEV1` tại tệp `01` |
+| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | **Đã lập PERT Đợt 1 (`f618d6c`)** *(chờ xác nhận `P3`)* | 11/12/2026 | Cần xác nhận cột Skill Matrix & cấu hình máy tại tệp `01` |
+| 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | **Đã cập nhật Checklist `v1.1` (`13/15` đạt)** | 28/12/2026 | Người phụ trách chính tệp `04` |
+| 5 | Nguyễn Thùy Dương | QA | `2451160764` | *[Chờ hoàn thiện P4]* | — | Đồng bộ số liệu nhân công `23.429.350 đ` từ tệp `02` sang tệp `05` |
