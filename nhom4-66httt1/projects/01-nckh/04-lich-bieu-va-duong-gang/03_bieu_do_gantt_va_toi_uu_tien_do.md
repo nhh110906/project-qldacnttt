@@ -25,104 +25,99 @@
 7. [Phiếu phê duyệt và kiểm tra hoàn thiện](#7-phiếu-phê-duyệt-và-kiểm-tra-hoàn-thiện)
 
 ---
-
 ## 1. Schedule Baseline
 
-**Schedule Baseline** là phiên bản tiến độ đã được chốt để theo dõi: chỉ thay đổi qua Change Request hoặc quyết định phê duyệt tiến độ. Ngày `Start date`/`Target date` dưới đây lấy từ bảng ánh xạ WBS - Issue; tên Issue phải khớp GitHub Project `#18`.
+**Schedule Baseline (`v1.3` – lịch Tết cố định)** bắt đầu `2026-12-07`, kết thúc `2027-02-21` và có buffer `7 ngày` đến hạn `2027-02-28`. Nghỉ Tết `01–07/02/2027` có Capacity `0 h`. W6/W12 giữ `5.25 h/tuần`; các tuần còn lại `12 h/tuần`.
 
-### 1.1. Baseline theo 5 giai đoạn
+### 1.1. Tổng hợp các phương án tiến độ đã phân tích
 
-| Giai đoạn | Milestone | Khoảng thời gian | Issue/WBS | Kết quả bàn giao |
-| :--- | :--- | :--- | :--- | :--- |
-| Giai đoạn 1 | `1.1 Khởi tạo & Xác định phạm vi` | `2026-12-07` - `2026-12-20` | `#7, #2, #3, #4, #5, #6, #8` | Scope Baseline, WBS, RACI và kế hoạch tiến độ |
-| Giai đoạn 2 | `1.2 Khảo sát, Phân tích & Thiết kế` | `2026-12-21` - `2027-01-03` | `#9, #10, #11, #12, #13, #14` | SRS, công nghệ, kiến trúc, ERD và wireframe |
-| Giai đoạn 3 | `1.3 Dữ liệu mẫu, Xây dựng & Tích hợp` | `2027-01-04` - `2027-01-31` | `#15, #16, #17, #18, #19, #20, #21` | Dữ liệu mẫu, AI/CV, vân tay, backend, UI và tích hợp |
-| Giai đoạn 4 | `1.4 Kiểm thử & Chạy thử nghiệm` | `2027-02-01` - `2027-02-14` | `#22, #23, #24, #25, #26` | Test Plan, test report, bug fix, regression và pilot |
-| Giai đoạn 5 | `1.5 Hoàn thiện tài liệu & Bàn giao` | `2027-02-15` - `2027-02-28` | `#27, #28, #29, #30` | HDSD, báo cáo, PR nộp bài, demo và nghiệm thu |
+| Phương án | Thời lượng | Ngày kết thúc | Quá tải tuần | `BAC` EVM (`VNĐ`) | Vai trò |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Baseline Tết cố định** | `77 ngày` | **`2027-02-21`** | **0 cặp** | `91.280.200` | **Baseline đã chốt phân bổ đính kèm** |
 
 ### 1.2. Baseline chi tiết 28 gói WBS
 
-| Mã WBS | Issue | Start date | Target date | Phụ thuộc chính |
-| :--- | :---: | :---: | :---: | :--- |
-| `1.1.1` | `#7` | `2026-12-07` | `2026-12-08` | — |
-| `1.1.2` | `#2` | `2026-12-07` | `2026-12-10` | `#7` |
-| `1.1.3` | `#3` | `2026-12-07` | `2026-12-12` | `#2` |
-| `1.1.4` | `#4` | `2026-12-07` | `2026-12-13` | `#3` |
-| `1.1.5` | `#5, #6` | `2026-12-07` | `2026-12-13` | `#3, #4` |
-| `1.1.6` | `#8` | `2026-12-12` | `2026-12-20` | `#2, #3, #4, #5, #6` |
-| `1.2.1` | `#9` | `2026-12-21` | `2026-12-25` | `#3, #8` |
-| `1.2.2` | `#10` | `2026-12-22` | `2027-01-01` | `#9` |
-| `1.2.3` | `#11` | `2026-12-21` | `2026-12-26` | `#9` |
-| `1.2.4` | `#12` | `2026-12-27` | `2027-01-02` | `#10, #11` |
-| `1.2.5` | `#13` | `2026-12-27` | `2027-01-03` | `#10, #12` |
-| `1.2.6` | `#14` | `2026-12-28` | `2027-01-03` | `#10` |
-| `1.3.1` | `#15` | `2027-01-04` | `2027-01-10` | `#9, #11` |
-| `1.3.2` | `#16` | `2027-01-04` | `2027-01-08` | `#11, #13` |
-| `1.3.3` | `#17` | `2027-01-05` | `2027-01-24` | `#12, #15, #16` |
-| `1.3.4` | `#18` | `2027-01-11` | `2027-01-24` | `#11, #12, #16` |
-| `1.3.5` | `#19` | `2027-01-06` | `2027-01-24` | `#10, #12, #13, #16` |
-| `1.3.6` | `#20` | `2027-01-12` | `2027-01-28` | `#14, #19` |
-| `1.3.7` | `#21` | `2027-01-25` | `2027-01-31` | `#17, #18, #19, #20` |
-| `1.4.1` | `#22` | `2027-01-26` | `2027-02-03` | `#10, #15` |
-| `1.4.2` | `#23` | `2027-02-01` | `2027-02-07` | `#21, #22` |
-| `1.4.3` | `#24` | `2027-02-02` | `2027-02-08` | `#15, #21, #22` |
-| `1.4.4` | `#25` | `2027-02-06` | `2027-02-12` | `#23, #24` |
-| `1.4.5` | `#26` | `2027-02-10` | `2027-02-14` | `#25` |
-| `1.5.1` | `#27` | `2027-02-15` | `2027-02-21` | `#21, #26` |
-| `1.5.2` | `#28` | `2027-02-15` | `2027-02-25` | `#25, #26, #27` |
-| `1.5.3` | `#29` | `2027-02-24` | `2027-02-26` | `#27, #28` |
-| `1.5.4` | `#30` | `2027-02-26` | `2027-02-28` | `#28, #29` |
+| Mã WBS | Issue | Start date | Target date | Số ngày (`Dur_LVL`) | Ghi chú |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| `1.1.1` | `#7` | `2026-12-07` | `2026-12-20` | 14 | |
+| `1.1.2` | `#2` | `2026-12-08` | `2026-12-16` | 9 | |
+| `1.1.3` | `#3` | `2026-12-10` | `2026-12-17` | 8 | |
+| `1.1.4` | `#4` | `2026-12-12` | `2026-12-19` | 8 | |
+| `1.1.5` | `#5, #6` | `2026-12-14` | `2026-12-17` | 4 | |
+| `1.1.6` | `#8` | `2026-12-18` | `2026-12-20` | 3 | |
+| `1.2.1` | `#9` | `2026-12-20` | `2026-12-30` | 11 | |
+| `1.2.2` | `#10` | `2026-12-22` | `2026-12-28` | 7 | |
+| `1.2.3` | `#11` | `2026-12-21` | `2026-12-23` | 3 | |
+| `1.2.4` | `#12` | `2026-12-26` | `2026-12-30` | 5 | |
+| `1.2.5` | `#13` | `2026-12-28` | `2027-01-01` | 5 | |
+| `1.2.6` | `#14` | `2026-12-29` | `2027-01-08` | 11 | |
+| `1.3.1` | `#15` | `2026-12-31` | `2027-01-02` | 3 | |
+| `1.3.2` | `#16` | `2027-01-01` | `2027-01-05` | 5 | |
+| `1.3.3` | `#17` | `2027-01-06` | `2027-02-09` | 35 | |
+| `1.3.4` | `#18` | `2027-01-06` | `2027-01-23` | 18 | |
+| `1.3.5` | `#19` | `2027-01-06` | `2027-02-10` | 36 | |
+| `1.3.6` | `#20` | `2027-01-10` | `2027-01-24` | 15 | |
+| `1.3.7` | `#21` | `2027-01-16` | `2027-02-10` | 26 | |
+| `1.4.1` | `#22` | `2027-01-03` | `2027-01-09` | 7 | |
+| `1.4.2` | `#23` | `2027-01-20` | `2027-02-10` | 22 | |
+| `1.4.3` | `#24` | `2027-01-19` | `2027-02-10` | 23 | |
+| `1.4.4` | `#25` | `2027-01-23` | `2027-02-10` | 19 | |
+| `1.4.5` | `#26` | `2027-02-10` | `2027-02-12` | 3 | |
+| `1.5.1` | `#27` | `2027-02-11` | `2027-02-17` | 7 | |
+| `1.5.2` | `#28` | `2027-02-13` | `2027-02-20` | 8 | |
+| `1.5.3` | `#29` | `2027-02-17` | `2027-02-20` | 4 | |
+| `1.5.4` | `#30` | `2027-02-21` | `2027-02-21` | 1 | |
 
-**Kiểm tra Baseline:** 28 gói WBS, 29 Issue thực thi do gói `1.1.5` tách thành `#5` và `#6`, tổng Effort `400.00 h`, khung lịch `2026-12-07` - `2027-02-28`.
+**Kiểm tra Baseline:** 28 gói WBS, tổng Effort **`400.00 h`**, kết thúc `2027-02-21`, buffer `7 ngày` đến `2027-02-28`; ma trận tải có **0 ô quá tải**.
 
 ## 2. Biểu đồ Gantt Mermaid
 
-Biểu đồ dưới đây hiển thị riêng từng gói WBS/Issue theo đúng ngày `Start date` và `Target date` của Schedule Baseline. Gói `1.1.5` được tách thành hai Issue `#5` và `#6`, đồng thời gói `#19` được đánh dấu là gói găng cần theo dõi.
+Biểu đồ dưới đây dùng đúng start/target của baseline; Tết `01–07/02/2027` không có Capacity.
 
 ```mermaid
 gantt
-    title Lịch biểu dự án 01-nckh - nhom4-66httt1
+    title Baseline 21/02/2027 - buffer 7 ngày - nhom4-66httt1
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
 
     section Giai đoạn 1
-    [1.1.1] #7 Thành lập nhóm & kho Fork :done, w711, 2026-12-07, 2026-12-08
-    [1.1.2] #2 Tổng quan & mục tiêu SMART :done, w712, 2026-12-07, 2026-12-10
-    [1.1.3] #3 Tuyên bố phạm vi :done, w713, 2026-12-07, 2026-12-12
-    [1.1.4] #4 Cấu trúc WBS :done, w714, 2026-12-07, 2026-12-13
-    [1.1.5] #5 RACI & kiểm soát thay đổi :done, w715, 2026-12-07, 2026-12-13
-    [1.1.5] #6 QA Gate kiểm soát thay đổi :done, w716, 2026-12-07, 2026-12-13
-    [1.1.6] #8 Lập kế hoạch & chốt baseline :active, w118, 2026-12-12, 2026-12-20
+    [1.1.1] #7 Thành lập nhóm & kho Fork :w111, 2026-12-07, 2026-12-20
+    [1.1.2] #2 Tổng quan & mục tiêu SMART :w112, 2026-12-08, 2026-12-16
+    [1.1.3] #3 Tuyên bố phạm vi :w113, 2026-12-10, 2026-12-17
+    [1.1.4] #4 Cấu trúc WBS :w114, 2026-12-12, 2026-12-19
+    [1.1.5] #5 RACI & kiểm soát thay đổi :w115a, 2026-12-14, 2026-12-17
+    [1.1.5] #6 QA Gate kiểm soát thay đổi :w115b, 2026-12-14, 2026-12-17
+    [1.1.6] #8 Lập kế hoạch & chốt baseline :w116, 2026-12-18, 2026-12-20
 
     section Giai đoạn 2
-    [1.2.1] #9 Khảo sát & xác nhận giả định :active, w121, 2026-12-21, 2026-12-25
-    [1.2.2] #10 SRS & Use Case :w122, 2026-12-22, 2027-01-01
-    [1.2.3] #11 Công nghệ & thiết bị :w123, 2026-12-21, 2026-12-26
-    [1.2.4] #12 Kiến trúc & bảo mật :w124, 2026-12-27, 2027-01-02
-    [1.2.5] #13 ERD & CSDL :w125, 2026-12-27, 2027-01-03
-    [1.2.6] #14 Wireframe/UI :w126, 2026-12-28, 2027-01-03
+    [1.2.1] #9 Khảo sát & xác nhận giả định :w121, 2026-12-20, 2026-12-30
+    [1.2.2] #10 SRS & Use Case :w122, 2026-12-22, 2026-12-28
+    [1.2.3] #11 Công nghệ & thiết bị :w123, 2026-12-21, 2026-12-23
+    [1.2.4] #12 Kiến trúc & bảo mật :w124, 2026-12-26, 2026-12-30
+    [1.2.5] #13 ERD & CSDL :w125, 2026-12-28, 2027-01-01
+    [1.2.6] #14 Wireframe/UI :w126, 2026-12-29, 2027-01-08
 
     section Giai đoạn 3
-    [1.3.1] #15 Thu thập dữ liệu sinh trắc học :w131, 2027-01-04, 2027-01-10
-    [1.3.2] #16 Thiết lập môi trường/CSDL :w132, 2027-01-04, 2027-01-08
-    [1.3.3] #17 Nhận diện khuôn mặt :w133, 2027-01-05, 2027-01-24
-    [1.3.4] #18 Xác thực vân tay :w134, 2027-01-11, 2027-01-24
-    [1.3.5] #19 Backend/API :crit, w135, 2027-01-06, 2027-01-24
-    [1.3.6] #20 Giao diện người dùng :w136, 2027-01-12, 2027-01-28
-    [1.3.7] #21 Tích hợp hệ thống :crit, w137, 2027-01-25, 2027-01-31
+    [1.3.1] #15 Thu thập dữ liệu sinh trắc học :w131, 2026-12-31, 2027-01-02
+    [1.3.2] #16 Thiết lập môi trường/CSDL :w132, 2027-01-01, 2027-01-05
+    [1.3.3] #17 Nhận diện khuôn mặt :w133, 2027-01-06, 2027-02-09
+    [1.3.4] #18 Xác thực vân tay :w134, 2027-01-06, 2027-01-23
+    [1.3.5] #19 Backend/API :w135, 2027-01-06, 2027-02-10
+    [1.3.6] #20 Giao diện người dùng :w136, 2027-01-10, 2027-01-24
+    [1.3.7] #21 Tích hợp hệ thống :w137, 2027-01-16, 2027-02-10
 
     section Giai đoạn 4
-    [1.4.1] #22 Kế hoạch kiểm thử :w141, 2027-01-26, 2027-02-03
-    [1.4.2] #23 Kiểm thử chức năng & RBAC :crit, w142, 2027-02-01, 2027-02-07
-    [1.4.3] #24 Kiểm thử độ chính xác :crit, w143, 2027-02-02, 2027-02-08
-    [1.4.4] #25 Sửa lỗi & regression :crit, w144, 2027-02-06, 2027-02-12
-    [1.4.5] #26 Pilot Test :crit, w145, 2027-02-10, 2027-02-14
+    [1.4.1] #22 Kế hoạch kiểm thử :w141, 2027-01-03, 2027-01-09
+    [1.4.2] #23 Kiểm thử chức năng & RBAC :w142, 2027-01-20, 2027-02-10
+    [1.4.3] #24 Kiểm thử độ chính xác :w143, 2027-01-19, 2027-02-10
+    [1.4.4] #25 Sửa lỗi & regression :w144, 2027-01-23, 2027-02-10
+    [1.4.5] #26 Pilot Test :w145, 2027-02-10, 2027-02-12
 
     section Giai đoạn 5
-    [1.5.1] #27 HDSD :w151, 2027-02-15, 2027-02-21
-    [1.5.2] #28 Báo cáo & slide :w152, 2027-02-15, 2027-02-25
-    [1.5.3] #29 Kiểm tra kho & PR :crit, w153, 2027-02-24, 2027-02-26
-    [1.5.4] #30 Demo & nghiệm thu :crit, w154, 2027-02-26, 2027-02-28
+    [1.5.1] #27 HDSD :w151, 2027-02-11, 2027-02-17
+    [1.5.2] #28 Báo cáo & slide :w152, 2027-02-13, 2027-02-20
+    [1.5.3] #29 Kiểm tra kho & PR :w153, 2027-02-17, 2027-02-20
+    [1.5.4] #30 Demo & nghiệm thu :w154, 2027-02-21, 2027-02-21
 ```
 
 ---
@@ -134,7 +129,7 @@ gantt
 - Ngày chuẩn bị trễ do thay đổi SDK vân tay hoặc dữ liệu mẫu không đạt.
 - Gói `1.3.5` - `#19 Backend/API` nằm trên Đường găng.
 - Gói trễ 7 ngày; không tăng phạm vi, không đổi yêu cầu nghiệm thu.
-- Ngày kết thúc baseline dịch từ `2027-02-28` sang `2027-03-07` nếu không nén.
+- Trễ `7 ngày` từ baseline `21/02/2027` đến hạn `28/02/2027`; hết buffer, vẫn đúng hạn.
 - Ràng buộc nhận diện khuôn mặt, kiểm thử và pilot vẫn bắt buộc hoàn thành trước demo.
 
 ### 3.2. Tác động
@@ -145,7 +140,7 @@ gantt
 | Tích hợp `1.3.7` | Trễ `7 ngày` | Bắt đầu sớm bằng module skeleton/API stub |
 | Kiểm thử `1.4.2, 1.4.3` | Dịch `7 ngày` | Fast-tracking test case và test data |
 | Pilot `1.4.5` | Dịch `7 ngày` | Giảm 3-4 ngày chờ bằng kiểm thử song song |
-| Ngày kết thúc | `2027-03-07` | Trở lại `2027-02-28` hoặc sớm hơn |
+| Ngày kết thúc | `2027-02-28` | Không vượt hạn; buffer đã hết |
 
 ### 3.3. Quy trình xử lý
 
@@ -182,37 +177,17 @@ gantt
 
 **Không dùng Gold Plating:** Không bổ sung tính năng ngoài phạm vi để đáp ứng trễ.
 
-### 4.3. Phối hợp nén để đạt mục tiêu
+### 4.3. Phối hợp khi có trễ
 
-Mục tiêu: chuyển lịch baseline `256 ngày` về khung mục tiêu `84 ngày`; trường hợp trễ 7 ngày tại `#19` cần được bù riêng trên lịch sau khi tính lại CPM. Các mức rút sau đây chỉ là phương án đề xuất, chưa phải kết quả CPM đã kiểm chứng:
-
-1. Fast-track Backend/API - UI: rút `4 ngày`.
-2. Fast-track Test Plan - kiểm thử: rút `3–5 ngày`.
-3. Crashing Backend/API + Tích hợp: rút `2–3 ngày`.
-4. Xử lý song song PR và tài liệu cuối: rút `1–2 ngày`.
-
-Tổng mức rút ước tính: `10–14 ngày` chỉ đủ để xây dựng phương án thử. Nó chưa thể chứng minh việc bảo toàn deadline `2027-02-28` hay rút lịch `256 ngày` xuống `84 ngày`.
-
-> **Trạng thái:** `[ ] Chưa chốt` — trước khi công bố Schedule Baseline sau nén, phải có bảng CPM mới ghi lại Duration, ES/EF/LS/LF/TF/FF, Đường găng mới, ngày kết thúc mới và xác suất đúng hạn.
+Baseline kết thúc `21/02/2027`, buffer `7 ngày`. Trễ không quá buffer: theo dõi và cập nhật lịch, chưa cần nén. Trễ quá buffer: áp dụng thêm Fast-tracking rồi Crashing ở Mục 4.1, 4.2 và lập Change Request. Các số ngày rút ngắn ở hai bảng trên là ước tính, phải tính lại CPM trước khi công bố.
 
 ---
 
-## 5. Đường tiến độ sau nén (phương án dự thảo - chưa tính lại CPM)
+## 5. Kiểm soát đường tiến độ
 
-| Dòng | Hành động | Gói liên quan | Kết quả |
-| :--- | :--- | :--- | :--- |
-| 1 | Giữ WBS/Scope Baseline | `1.1.1` - `1.5.4` | Không thay đổi nỗ lực `400.00 h` |
-| 2 | Fast-track Backend/UI | `#19, #20, #21` | Tích hợp sớm, giảm chờ |
-| 3 | Chạy kiểm thử sớm | `#22, #23, #24` | Giảm chỗ trống sau #21 |
-| 4 | Crashing lỗi nghiêm trọng | `#25` | Ưu tiên Critical/Major |
-| 5 | Chốt Pilot & tài liệu song song | `#26, #27, #28` | Tránh trễ cuối kỳ |
-| 6 | PR & demo theo checklist | `#29, #30` | Bàn giao đúng `2027-02-28` |
-
-**Mốc kiểm soát:** sau khi chọn phương án nén, PM phải tính lại PDM/CPM, kiểm tra TF các nhánh cận găng và ghi nhận EF của gói kết thúc `#30`. Không coi phương án trên là đã đạt deadline khi chưa có phép tính và xác suất mới.
+Đường găng theo CPM thuần: `1.1.1 → 1.1.2 → 1.1.3 → 1.1.6 → 1.2.1 → 1.2.2 → 1.2.4 → 1.2.5 → 1.3.2 → 1.3.5 → 1.3.6 → 1.3.7 → 1.4.2 → 1.4.4 → 1.4.5 → 1.5.1 → 1.5.3 → 1.5.4`. Ngày trên Gantt lấy từ lịch san nguồn lực (tệp `02` Mục 2.2). PM rà soát mỗi tuần mức sử dụng buffer.
 
 ---
-
-
 
 ## 6. Ảnh minh chứng GitHub Roadmap
 
@@ -220,9 +195,11 @@ Tổng mức rút ước tính: `10–14 ngày` chỉ đủ để xây dựng ph
 
 ### 6.1. Toàn bộ 29 Issues In-Scope (`-label:out-of-scope`)
 
+> **Lưu ý:** Hai ảnh dưới đây đã cập nhật theo ngày `01/01/2027`.
+
 ![GitHub Roadmap - Schedule Baseline](images/roadmap_baseline.png)
 
-### 6.2. Nhóm 18 Issues thuộc Đường găng (`label:critical-path`)
+### 6.2. Nhóm Issues thuộc Đường găng (`label:critical-path`: `11` Issues GĐ3–5 đang mở trên GitHub trong tổng `22` Issues `TF = 0`)
 
 ![GitHub Roadmap - Critical Path](images/roadmap_critical_path.png)
 
@@ -234,12 +211,12 @@ Tổng mức rút ước tính: `10–14 ngày` chỉ đủ để xây dựng ph
 | Schedule Baseline | 28 gói WBS có ngày bắt đầu/kết thúc | `[x]` |
 | Truy vết Issue | Issue `#2`-`#30` khớp tệp 02 | `[x]` |
 | Gantt baseline | Mermaid Gantt hiển thị đủ 28 gói và 5 giai đoạn | `[x]` |
-| Đường găng | Gói găng `#19, #21, #23, #24, #25, #26, #29, #30` được nêu | `[x]` |
+| Đường găng | Đường găng CPM thuần được nêu tại Mục 5 | `[x]` |
 | Kịch bản trễ | Trễ `7 ngày` tại `#19` và tác động được mô tả | `[x]` |
-| Nén tiến độ | Phương án Fast-tracking/Crashing đã được đề xuất | `[ ] Chưa tính lại CPM` |
-| Minh chứng | Ảnh Roadmap lưu đúng thư mục và nhúng vào tài liệu | `[x]` |
+| Nén tiến độ | Fast-tracking 16 cạnh và buffer 7 ngày đã ghi | `[x]` |
+| Minh chứng | Ảnh Roadmap theo lịch hiện hành | `[ ] Chờ chụp lại` |
 
-**Phiên bản tài liệu:** `v1.1 - Gantt baseline và phương án nén dự thảo`
+**Phiên bản tài liệu:** `v1.3 - Schedule Baseline Tết (21/02/2027, buffer 7 ngày)`
 
 
-**Ngày rà soát:** `2026-12-28`
+**Ngày rà soát:** `2026-12-30`

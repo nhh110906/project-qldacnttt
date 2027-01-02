@@ -185,12 +185,12 @@ Tệp `02_tuyen_bo_pham_vi.md` (Mục 8) xác định **07 giả định chưa c
 
 ### 5.3. Kiểm soát thay đổi phạm vi khi hệ thống đã xây xong (Code Freeze & Hậu bàn giao)
 
-Khi sản phẩm đã hoàn thành phần xây dựng và tích hợp (**cuối Tuần 8 – bước vào kiểm thử tổng thể**), mọi thay đổi đều tiềm ẩn rủi ro vỡ cấu trúc CSDL, phát sinh lỗi dây chuyền và trễ hạn bảo vệ. Dưới góc nhìn Tester, kỷ luật kiểm soát thay đổi sau thời điểm này được siết chặt theo 03 trạng thái:
+Khi sản phẩm đã hoàn thành phần xây dựng và tích hợp (**Feature Freeze `31/01/2027`; Code Freeze `10/02/2027`**), mọi thay đổi đều tiềm ẩn rủi ro vỡ cấu trúc CSDL, phát sinh lỗi dây chuyền và trễ hạn bảo vệ. Dưới góc nhìn Tester, kỷ luật kiểm soát thay đổi sau thời điểm này được siết chặt theo 03 trạng thái:
 
 | Giai đoạn / Trạng thái hệ thống | Mức độ cho phép thay đổi | Quy tắc kiểm soát bắt buộc của Tester (QA) | Cách xử lý các đề xuất mới phát sinh |
 | :--- | :---: | :--- | :--- |
-| **1. Đóng băng tính năng (Code Freeze – Tuần 9–10)** | **Chỉ sửa lỗi (Bug Fix) & tinh chỉnh nhỏ** | Không tiếp nhận thêm tính năng mới vào bản test đang chạy Pilot (`1.4.5`). Mọi chỉnh sửa code bắt buộc gắn với mã Bug hoặc `CR` khẩn cấp đã duyệt và phải chạy lại Regression theo Mục 4.2. | Nếu đề xuất tính năng mới không mang tính *Blocker*, QA kiến nghị **Hoãn (Deferred)** để bảo vệ kết quả đo `MT1`, `MT2` và Pilot Test. |
-| **2. Đóng băng phát hành (Release Freeze – Tuần 11–12)** | **Khóa phạm vi (Frozen)** | Chỉ xử lý lỗi nghiêm trọng ảnh hưởng trực tiếp tới buổi Demo/nghiệm thu (`1.5.4`) hoặc vi phạm bảo mật/quy chuẩn `.gitignore` (`1.5.3`). Sau mỗi lần sửa khẩn, QA kiểm tra nhanh (Smoke + Sanity Test) toàn bộ luồng chính. | Ghi nhận toàn bộ ý tưởng nâng cấp vào mục *Hướng phát triển* trong `baocao_doan.pdf` (`1.5.2`) thay vì sửa mã nguồn sát giờ nộp. |
+| **1. Đóng băng tính năng (Code Freeze – từ `10/02/2027`)** | **Chỉ sửa lỗi (Bug Fix) & tinh chỉnh nhỏ** | Không tiếp nhận thêm tính năng mới vào bản test đang chạy Pilot (`1.4.5`). Mọi chỉnh sửa code bắt buộc gắn với mã Bug hoặc `CR` khẩn cấp đã duyệt và phải chạy lại Regression theo Mục 4.2. | Nếu đề xuất tính năng mới không mang tính *Blocker*, QA kiến nghị **Hoãn (Deferred)** để bảo vệ kết quả đo `MT1`, `MT2` và Pilot Test. |
+| **2. Đóng băng phát hành (Release Freeze – `11/02`–`21/02/2027`; sau đó là buffer đến hạn `28/02`)** | **Khóa phạm vi (Frozen)** | Chỉ xử lý lỗi nghiêm trọng ảnh hưởng trực tiếp tới buổi Demo/nghiệm thu (`1.5.4`) hoặc vi phạm bảo mật/quy chuẩn `.gitignore` (`1.5.3`). Sau mỗi lần sửa khẩn, QA kiểm tra nhanh (Smoke + Sanity Test) toàn bộ luồng chính. | Ghi nhận toàn bộ ý tưởng nâng cấp vào mục *Hướng phát triển* trong `baocao_doan.pdf` (`1.5.2`) thay vì sửa mã nguồn sát giờ nộp. |
 | **3. Sau khi hoàn thành & bàn giao (Post-Delivery)** | **Ngoài phạm vi học phần** | Theo Mục 5.2 của tệp `02`, dự án không bao gồm vận hành Production và bảo trì thương mại sau khi kết thúc học phần QLDACNTT. | Mọi yêu cầu mở rộng (Mobile App, cổng sinh viên, chống giả mạo 3D, tích hợp LMS/SSO) được chuyển thành backlog cho giai đoạn/đề tài tiếp theo nếu nhóm tiếp tục phát triển. |
 
 ---

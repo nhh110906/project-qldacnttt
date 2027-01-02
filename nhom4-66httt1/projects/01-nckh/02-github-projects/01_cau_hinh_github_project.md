@@ -31,10 +31,10 @@ Toàn bộ lộ trình 12 tuần (`07/12/2026` – `28/02/2027`) được tổ c
 | STT | Tên Milestone | Giai đoạn tương ứng | Thời gian dự kiến | Due Date | Số lượng Issues |
 | :-: | :--- | :-: | :-: | :-: | :-: |
 | 1 | `1.1 Khởi tạo & Xác định phạm vi` | GĐ 1 (Tuần 1–2) | 07/12/2026 – 20/12/2026 | `2026-12-20` | 7 *(6 Done, 1 In Review)* |
-| 2 | `1.2 Khảo sát, Phân tích & Thiết kế` | GĐ 2 (Tuần 3–4) | 21/12/2026 – 03/01/2027 | `2027-01-03` | 6 *(1 Done, 5 Todo)* |
-| 3 | `1.3 Dữ liệu mẫu, Xây dựng & Tích hợp` | GĐ 3 (Tuần 5–8) | 04/01/2027 – 31/01/2027 | `2027-01-31` | 8 *(7 WBS + 1 `[CR-01]`)* |
-| 4 | `1.4 Kiểm thử & Chạy thử nghiệm` | GĐ 4 (Tuần 9–10) | 01/02/2027 – 14/02/2027 | `2027-02-14` | 5 *(Todo)* |
-| 5 | `1.5 Hoàn thiện tài liệu & Bàn giao` | GĐ 5 (Tuần 11–12) | 15/02/2027 – 28/02/2027 | `2027-02-28` | 4 *(Todo)* |
+| 2 | `1.2 Khảo sát, Phân tích & Thiết kế` | GĐ 2 (Tuần 3–4) | 20/12/2026 – 08/01/2027 | `2027-01-08` | 6 *(1 Done, 5 Todo)* |
+| 3 | `1.3 Dữ liệu mẫu, Xây dựng & Tích hợp` | GĐ 3 (Tuần 5–8) | 31/12/2026 – 10/02/2027 | `2027-02-10` | 8 *(7 WBS + 1 `[CR-01]`)* |
+| 4 | `1.4 Kiểm thử & Chạy thử nghiệm` | GĐ 4 (Tuần 9–10) | 03/01/2027 – 12/02/2027 | `2027-02-12` | 5 *(Todo)* |
+| 5 | `1.5 Hoàn thiện tài liệu & Bàn giao` | GĐ 5 (Tuần 11–12) | 11/02/2027 – 21/02/2027 | `2027-02-21` | 4 *(Todo)* |
 
 ---
 
@@ -75,20 +75,22 @@ Nhóm đã thiết lập đầy đủ **11 Labels chuẩn bắt buộc** theo đ
 | **Priority** | Single select | `P0` *(High)*, `P1` *(Medium)*, `P2` *(Low)* | Sắp xếp thứ tự ưu tiên xử lý |
 | **Size** | Single select | `XS` (`<9.0h`), `S` (`9.0–12.0h`), `M` (`12.1–18.0h`), `L` (`18.1–22.0h`), `XL` (`>22.0h`) | Phân nhóm kích thước gói công việc theo Baseline `400.00 h` |
 | **Estimate** | Number | Giờ công kỳ vọng `E` theo PERT (`02_bang_uoc_luong_pert_wbs.md`) | Tổng hợp nỗ lực (`ΣE = 400.00 h` cho 28 gói WBS) |
-| **Start date** | Date | Định dạng `YYYY-MM-DD` (`2026-12-07` → `2027-02-26`) | Ngày bắt đầu hiển thị trên Roadmap |
-| **Target date** | Date | Định dạng `YYYY-MM-DD` (`2026-12-08` → `2027-02-28`) | Hạn hoàn thành dự kiến trên Roadmap |
+| **Start date** | Date | Định dạng `YYYY-MM-DD` (`2026-12-07` → `2027-02-21`) | Ngày bắt đầu hiển thị trên Roadmap |
+| **Target date** | Date | Định dạng `YYYY-MM-DD` (`2026-12-16` → `2027-02-21`) | Hạn hoàn thành dự kiến trên Roadmap |
 | **Milestone / Assignees / Labels** | Built-in | Đồng bộ trực tiếp từ Issues của kho `nhh110906/project-qldacnttt` | Truy xuất RACI, phân loại và tiến độ giai đoạn |
 
 ---
 
 ## 4A. Trạng thái đồng bộ GitHub với Baseline 400 giờ
 
+> **Lưu ý (`01/01/2027`):** GitHub Project `#18` đã đồng bộ ngày cập nhật `01/01/2027`, kết thúc baseline `21/02/2027`, Milestone due date, nhãn `critical-path` và ảnh minh chứng.
+
 - GitHub Project `#18` (`66httt1-nhom4`) và 29 Issues thực thi (`#2`–`#30`, tương ứng 28 gói WBS Cấp 3) đã đồng bộ đầy đủ với Baseline **`400.00 h`**:
   - `Estimate`: tổng đúng **`400.00 h`** (gói `1.1.5` = `11.28 h` tách thành `#5 = 8.46 h` [75%] và `#6 = 2.82 h` [25%]).
   - `Size`: theo thang `XS (<9.0h)`, `S (9.0–12.0h)`, `M (12.1–18.0h)`, `L (18.1–22.0h)`, `XL (>22.0h)`.
   - Mô tả thân Issue (`Ước lượng PERT:`): khớp `O / M / P / E / σ` tại Mục `2.3` tệp `02_bang_uoc_luong_pert_wbs.md`.
-  - `Status`: 7 thẻ `Done` (`#2–#7, #9`), 1 thẻ `In Review` (`#8`), 21 thẻ `Todo` (`#10–#30`).
-  - `Start date` / `Target date`, `Milestone`, `Phase`, `Priority` và `Assignees` khớp kế hoạch 12 tuần (`2026-12-07` → `2027-02-28`).
+  - `Status` (theo Board ngày 01/01/2027, tính toàn Project): 8 Done, 2 In Progress, 4 In Review, 25 Todo.
+  - `Start date` / `Target date`, `Milestone`, `Phase`, `Priority` và `Assignees` đã đồng bộ với baseline `2026-12-07` → `2027-02-21`.
 
 ---
 
@@ -145,7 +147,7 @@ Trên Project `66httt1-nhom4` (`#18`), nhóm cấu hình đủ **03 khung nhìn 
 ![Table View – Danh mục WBS chi tiết trên GitHub Projects](images/table_view.png)
 
 ### 6.2. View 2 — Board (Bảng Kanban theo Status)
-- Hiển thị trực quan luồng trạng thái gồm 04 cột: `Todo` → `In Progress` → `In Review` → `Done`, kèm bộ đếm tổng `Estimate` trên đầu mỗi cột (tại thời điểm chụp ảnh: `Done` gồm `7` thẻ = `21.25 h`; `Todo` gồm `23` thẻ = `93.1 h`).
+- Hiển thị trực quan luồng trạng thái gồm 04 cột: `Todo` → `In Progress` → `In Review` → `Done`, kèm bộ đếm tổng `Estimate` trên đầu mỗi cột (ảnh cập nhật ngày `01/01/2027`: `Done` gồm `8` thẻ = `77.68 h`; `In Progress` gồm `2` thẻ = `0 h`; `In Review` gồm `4` thẻ = `10.98 h`; `Todo` gồm `25` thẻ = `313.34 h`).
 
 ![Board View – Bảng Kanban quản trị trạng thái công việc](images/board_view.png)
 

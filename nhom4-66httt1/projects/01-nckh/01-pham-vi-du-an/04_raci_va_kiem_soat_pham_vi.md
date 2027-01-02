@@ -77,6 +77,8 @@ Cấu trúc phân rã công việc (WBS) được tổ chức thành **3 cấp**
 
 ### 3.1. Giai đoạn 1 (`1.1`): Khởi tạo & Xác định phạm vi dự án *(Tuần 1–2)*
 
+> **Người hỗ trợ sau cân bằng giờ:** `QA` hỗ trợ `1.1.4`, `1.2.2`, `1.3.3`, `1.5.1`, `1.5.3`; `PM` hỗ trợ `1.2.2`; `BA` hỗ trợ `1.3.3`; `DEV2` hỗ trợ `1.5.3`. Vai trò `A` không đổi; giờ chi tiết ở tệp `03_danh_gia_va_can_bang_nguon_luc.md`.
+
 | Mã WBS | Gói công việc (Work Package) | Đầu ra chính (Deliverable) | PM *(Hoàng)* | BA *(Khánh)* | DEV1 *(Quyền)* | DEV2 *(Kiên)* | QA *(Dương)* | GVHD *(Cường)* |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: |
 | **1.1.1** | Thành lập nhóm, phân vai, thiết lập kho Fork và nhánh `nhom4-66httt1` | `danhsachnhom.md`, nhánh Git chuẩn | **A/R** | C | C | C | C | I |

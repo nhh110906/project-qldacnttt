@@ -213,3 +213,20 @@ Liên kết trực tiếp với quy trình kiểm soát thay đổi phạm vi (`
 | 3 | Chốt Tech Stack, phương án mượn/mua đầu đọc vân tay USB và báo giá thực tế | Gói công việc `1.2.3` (Tuần 3) | `DEV1`, `DEV2`, `PM` | `[ ]` |
 | 4 | Cập nhật số giờ `TE` vào Bảng 3.2 và tính giá trị chính xác cho `C`, `D`, `E1`, `E2` | Liên kết tệp `02` → tệp `05` | `PM` & người phụ trách tệp `05` | `[x]` |
 | 5 | Đối chiếu cân bằng nguồn lực (`Utilization ≤ 100%`) và rà soát Checklist Task 03 | `03_danh_gia_va_can_bang_nguon_luc.md`, `04_checklist_kiem_tra_uoc_luong.md` | Cả nhóm | `[x]` |
+
+---
+
+## Phụ lục: Quy đổi theo giờ sau cân bằng (cập nhật `01/01/2027`)
+
+Các bảng phía trên là dự toán Task 03 theo phân vai PERT trước cân bằng (`C = 23.429.350 VNĐ`), giữ lại để truy vết. Theo giờ sau cân bằng, cùng đơn giá:
+
+| Vai trò | Giờ (h) | Đơn giá (VNĐ/h) | Thành tiền (VNĐ) |
+| :-: | --: | --: | --: |
+| PM | 80.25 | 60.000 | 4.815.000 |
+| BA | 77.95 | 55.000 | 4.287.250 |
+| DEV1 | 71.86 | 65.000 | 4.670.900 |
+| DEV2 | 81.51 | 60.000 | 4.890.600 |
+| QA | 88.43 | 50.000 | 4.421.500 |
+| **Tổng** | 400.00 | — | **23.085.250** |
+
+Dự phòng `15%` trên nhân công: `3.462.788 VNĐ`. Ngân sách chính thức của đồ án cuối kỳ là `BAC = 91.280.200 VNĐ` (tệp `02_chi_phi_evm_va_rui_ro.md`).
