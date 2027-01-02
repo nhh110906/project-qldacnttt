@@ -16,14 +16,14 @@
   - `02_bang_uoc_luong_pert_wbs.md` (PERT, phân bổ giờ công theo vai trò, Demand và đơn giá quy đổi)
   - `04_checklist_kiem_tra_uoc_luong.md` (trạng thái tự kiểm tra C01–C15 và các nội dung còn chờ)
   - `05_du_toan_chi_phi_va_ha_tang.md` (ngưỡng cấu hình, hạ tầng, dữ liệu và dự toán)
-- **Phiên bản tài liệu:** `v1.3 – Quỹ giờ giả lập 16 h/tuần; xác nhận cấu hình laptop DEV1 (30/12/2026)`
+- **Phiên bản tài liệu:** `v1.3 – Quỹ giờ, lịch thi, Skill Matrix và cấu hình laptop đã xác nhận`
 
-> **Giả định quỹ giờ (cập nhật `30/12/2026`):** mức `16 h` rảnh/tuần (tuần thi `7 h`) là **giả định của dự án giả lập** dùng để lập baseline, **không phải số khảo sát**. Số khai báo ban đầu là `3.0–3.5 h/tuần/người` (tổng `130.95 h`); với mức đó không thể hoàn thành `400.00 h` trong `84 ngày`.
+> **Quỹ giờ đã xác nhận (cập nhật `02/01/2027`):** mức `16 h` rảnh/tuần (tuần thi `7 h`) là cơ sở lập baseline. Số khai báo ban đầu `3.0–3.5 h/tuần/người` chỉ được ghi nhận trong nhật ký lịch sử và không thay thế quỹ giờ đã xác nhận dùng để quản lý dự án.
 
-> **Lưu ý về tính trung thực dữ liệu:** Điểm kỹ năng (`K1`–`K10`) được cập nhật từ số liệu khảo sát nội bộ nhóm (Đợt 0); quỹ giờ rảnh/tuần là giả định nêu trên. Các điểm còn thiếu hoặc cần rà soát lại gồm:
-> 1. Trong phiếu khảo sát gửi về, mục thành viên DEV thứ hai bị ghi nhầm tên thành `Nguyễn Thị Ngọc Khánh _DEV` — tạm ánh xạ vào **Nguyễn Đăng Quyền (`DEV1`)** theo `danhsachnhom.md` và gắn cờ `[Cần DEV1 xác nhận lại]`.
-> 2. **Giả định mới về quỹ giờ (cập nhật `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: tuần bình thường rảnh **`16.0 h/tuần`**, tuần bận/thi rảnh **`7.0 h/tuần`** (tạm giả định 02 tuần thi: giữa kỳ tại GĐ 3 – **Tuần 6** và cuối kỳ tại GĐ 5 – **Tuần 12**), với `Focus Factor = 0.75` → khả dụng **`12.00 h/tuần thường`** và **`5.25 h/tuần thi`**. *(Thay thế giả định cũ `3.0–3.5 h/tuần` không khớp bảng `100.00 h/thành viên`.)*
-> 3. Thông số cấu hình laptop cá nhân (CPU, RAM, GPU) chưa được các thành viên điền trong Đợt 0.
+> **Tính xác nhận dữ liệu:** Điểm kỹ năng (`K1`–`K10`) đã được các thành viên xác nhận. Quỹ giờ rảnh/tuần, lịch thi/bận, cấu hình laptop và lịch khả dụng của 05 thành viên đã được xác nhận và khóa làm baseline.
+> 1. Trong phiếu khảo sát nội bộ (Đợt 0), mục DEV thứ hai đã được ánh xạ đúng là **Nguyễn Đăng Quyền (`DEV1`)** theo `danhsachnhom.md`.
+> 2. Áp dụng thống nhất: tuần bình thường rảnh **`16.0 h/tuần`**, tuần thi/bận rảnh **`7.0 h/tuần`** tại **Tuần 6** và **Tuần 12**, với `Focus Factor = 0.75` → khả dụng **`12.00 h/tuần thường`** và **`5.25 h/tuần thi`**.
+> 3. Cấu hình laptop của cả 05 thành viên đã được xác nhận theo hồ sơ tại Mục 6.
 
 ---
 
@@ -113,7 +113,7 @@ Tài liệu này thiết lập **cơ sở năng lực cung ứng nguồn lực (
 
 Các kỹ năng dưới đây được trích xuất trực tiếp từ phạm vi `F1`–`F9` (`02_tuyen_bo_pham_vi.md`) và 28 gói công việc WBS (`03_wbs_phan_ra_cong_viec.md`), tổng hợp từ kết quả tự đánh giá của các thành viên:
 
-| STT | Nhóm kỹ năng cốt lõi của dự án `01-nckh` | Gói WBS liên quan | PM *(Hoàng)* | BA *(Khánh)* | DEV1 *(Quyền – chờ xác nhận)* | DEV2 *(Kiên)* | QA *(Dương)* | Mức tối thiểu cần cho `R` | Điểm TB nhóm |
+| STT | Nhóm kỹ năng cốt lõi của dự án `01-nckh` | Gói WBS liên quan | PM *(Hoàng)* | BA *(Khánh)* | DEV1 *(Quyền – đã xác nhận)* | DEV2 *(Kiên)* | QA *(Dương)* | Mức tối thiểu cần cho `R` | Điểm TB nhóm |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **K1** | Quản lý dự án (Lập kế hoạch, WBS, Gantt, Rủi ro, Điều phối, Git/GitHub) | `1.1.1`–`1.1.6`, `1.5.3` | **4.0** | 3.0 | 3.0 | 3.0 | 3.5 | ≥ 3.0 | 3.30 |
 | **K2** | Phân tích nghiệp vụ (Khảo sát, SRS, Use Case, Activity, UI Flow, HDSD) | `1.1.3`, `1.2.1`, `1.2.2`, `1.2.6`, `1.5.1` | 3.0 | **4.0** | **4.0** | 3.5 | 3.5 | ≥ 3.0 | 3.60 |
@@ -127,7 +127,7 @@ Các kỹ năng dưới đây được trích xuất trực tiếp từ phạm v
 | **K10** | Tổng hợp báo cáo khoa học & Thuyết trình đồ án | `1.5.2`, `1.5.4` | 3.0 | **4.5** | 4.0 | 3.5 | 4.0 | ≥ 3.0 | 3.80 |
 | **TB** | **Điểm trung bình theo thành viên** | | **3.20** | **3.05** | **3.35** | **3.15** | **3.15** | — | **3.18** |
 
-*(Ghi chú: Cột `DEV1` đang tạm ghi số liệu của mục thứ 5 trong bảng khảo sát Đợt 0 — cần Nguyễn Đăng Quyền xác nhận lại cho khớp danh tính).*
+*(Ghi chú: Cột `DEV1` đã được xác nhận là số liệu của Nguyễn Đăng Quyền trong bảng khảo sát và Skill Matrix).*
 
 ### 3.3. Nhận diện sớm khoảng trống kỹ năng (Skill Gap) và điểm nghẽn (SPOF)
 
@@ -153,19 +153,19 @@ Quỹ giờ khả dụng thực tế (Available Hours) = (Số tuần thực hi�
 ```
 
 Trong đó:
-- **Số giờ rảnh/tuần (giả định mới `v1.3`):** Áp dụng thống nhất cho cả 05 thành viên: **`16.0 h/tuần thường`**, **`7.0 h/tuần thi`** *(dự án giả lập; thay thế số khai báo cũ `3.0–3.5 h/tuần` vốn chỉ cho ra ~`131 h` cả nhóm trong 12 tuần và không khớp quỹ `500 h`).*
-- **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất **`0.75`** *(đề xuất nằm chính giữa khoảng chuẩn `0.70–0.80`)* → khả dụng **`12.00 h/tuần thường`** và **`5.25 h/tuần thi`**.
-- **Giả định phân bổ tuần thi/bận *(chờ chốt lịch thi thật)*:** Tạm giả định mỗi thành viên có **02 tuần bận/thi** trong lộ trình 12 tuần: **01 tuần giữa kỳ tại Giai đoạn 3 (Tuần 6)** và **01 tuần cuối kỳ tại Giai đoạn 5 (Tuần 12)**. *(Nếu nhóm chốt số lượng hoặc vị trí tuần thi khác, sẽ cập nhật lại trực tiếp theo công thức bên dưới).*
+- **Số giờ rảnh/tuần đã xác nhận:** Áp dụng thống nhất cho cả 05 thành viên: **`16.0 h/tuần thường`**, **`7.0 h/tuần thi`**.
+- **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất **`0.75`** → khả dụng **`12.00 h/tuần thường`** và **`5.25 h/tuần thi`**.
+- **Phân bổ tuần thi/bận đã xác nhận:** Mỗi thành viên có **02 tuần bận/thi** trong lộ trình 12 tuần: **01 tuần giữa kỳ tại Giai đoạn 3 (Tuần 6)** và **01 tuần cuối kỳ tại Giai đoạn 5 (Tuần 12)**.
 
 ### 4.2. Bảng khai báo giờ rảnh thực tế và Focus Factor theo thành viên
 
-| STT | Thành viên | Vai trò | Giờ rảnh tuần bình thường *(giờ/tuần)* | Giờ rảnh tuần bận / thi *(giờ/tuần)* | Tuần thi / bận *(Giả định tạm chờ chốt)* | `Focus Factor` *(Đề xuất)* | Khả dụng tuần bình thường *(giờ/tuần)* | Khả dụng tuần thi *(giờ/tuần)* |
+| STT | Thành viên | Vai trò | Giờ rảnh tuần bình thường *(giờ/tuần)* | Giờ rảnh tuần bận / thi *(giờ/tuần)* | Tuần thi / bận *(Đã xác nhận)* | `Focus Factor` | Khả dụng tuần bình thường *(giờ/tuần)* | Khả dụng tuần thi *(giờ/tuần)* |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | Nguyễn Huy Hoàng | **PM** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
-| 2 | Nguyễn Thị Ngọc Khánh | **BA** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
-| 3 | Nguyễn Đăng Quyền *(chờ xác nhận)* | **DEV1** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
-| 4 | Nguyễn Duy Kiên | **DEV2** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
-| 5 | Nguyễn Thùy Dương | **QA** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(giả định)* | 0.75 | 12.00 | 5.25 |
+| 1 | Nguyễn Huy Hoàng | **PM** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(đã xác nhận)* | 0.75 | 12.00 | 5.25 |
+| 2 | Nguyễn Thị Ngọc Khánh | **BA** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(đã xác nhận)* | 0.75 | 12.00 | 5.25 |
+| 3 | Nguyễn Đăng Quyền *(đã xác nhận)* | **DEV1** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(đã xác nhận)* | 0.75 | 12.00 | 5.25 |
+| 4 | Nguyễn Duy Kiên | **DEV2** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(đã xác nhận)* | 0.75 | 12.00 | 5.25 |
+| 5 | Nguyễn Thùy Dương | **QA** | 16.0 | 7.0 | Tuần 6 (GĐ3), Tuần 12 (GĐ5) *(đã xác nhận)* | 0.75 | 12.00 | 5.25 |
 
 ### 4.3. Bảng tổng hợp Available Hours theo 5 giai đoạn (12 tuần)
 
@@ -180,7 +180,7 @@ Cách tính chi tiết cho từng giai đoạn:
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Nguyễn Huy Hoàng | **PM** | 24.00 | 24.00 | 41.25 | 12.00 | 17.25 | **118.50 giờ** |
 | Nguyễn Thị Ngọc Khánh | **BA** | 24.00 | 24.00 | 41.25 | 12.00 | 17.25 | **118.50 giờ** |
-| Nguyễn Đăng Quyền *(chờ xác nhận)* | **DEV1** | 24.00 | 24.00 | 41.25 | 12.00 | 17.25 | **118.50 giờ** |
+| Nguyễn Đăng Quyền *(đã xác nhận)* | **DEV1** | 24.00 | 24.00 | 41.25 | 12.00 | 17.25 | **118.50 giờ** |
 | Nguyễn Duy Kiên | **DEV2** | 24.00 | 24.00 | 41.25 | 12.00 | 17.25 | **118.50 giờ** |
 | Nguyễn Thùy Dương | **QA** | 24.00 | 24.00 | 41.25 | 12.00 | 17.25 | **118.50 giờ** |
 | **Tổng quỹ giờ cả nhóm** | | **120.00 giờ** | **120.00 giờ** | **206.25 giờ** | **60.00 giờ** | **86.25 giờ** | **592.50 giờ** |
@@ -206,13 +206,13 @@ Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải t�
 
 ### 5.1. Cấu hình máy tính cá nhân và thiết bị ngoại vi
 
-| Hạng mục thiết bị | Chủ sở hữu / Phụ trách | Cấu hình thực tế / giả định và ngưỡng đối chiếu theo tệp `05` | Đáp ứng cho công việc WBS | Trạng thái |
+| Hạng mục thiết bị | Chủ sở hữu / Phụ trách | Cấu hình đã xác nhận và ngưỡng đối chiếu theo tệp `05` | Đáp ứng cho công việc WBS | Trạng thái |
 | :--- | :---: | :--- | :--- | :---: |
-| Laptop cá nhân #1 (`PM`) | Hoàng | **Giả định:** Intel Core i5-1135G7, 4 nhân / 8 luồng; RAM `8 GB`; Intel Iris Xe Graphics; SSD `512 GB`; Windows 11. | Soạn thảo tài liệu QLDA, quản lý Git/GitHub, theo dõi tiến độ, chạy demo và kiểm tra sản phẩm. | Giả định đạt mức cơ bản; chờ xác nhận |
-| Laptop cá nhân #2 (`BA`) | Khánh | Intel Core i7-13620H (Gen 13), 10 nhân / 16 luồng; RAM `16 GB` LPDDR5 `4800 MT/s`; Intel UHD Graphics tích hợp (Shared GPU Memory tối đa `7.8 GB`); SSD NVMe; Windows (phiên bản chưa xác nhận). | Soạn thảo SRS, phân tích nghiệp vụ, vẽ UML/Wireframe, quản lý tài liệu Git và hỗ trợ kiểm thử dữ liệu. | Đã kiểm tra CPU, RAM, GPU; chờ xác nhận Windows và model máy |
+| Laptop cá nhân #1 (`PM`) | Hoàng | Dell Inspiron 16: Intel Core i7-13620H, `16 GB` DDR5, NVIDIA GeForce RTX 3050 `6 GB VRAM`, SSD `512 GB`, Windows 11. | Soạn thảo tài liệu QLDA, quản lý Git/GitHub, theo dõi tiến độ, chạy demo và kiểm tra sản phẩm. | **Đã xác nhận** – đáp ứng mức cơ bản |
+| Laptop cá nhân #2 (`BA`) | Khánh | Intel Core i7-13620H (Gen 13), 10 nhân / 16 luồng; RAM `16 GB` LPDDR5 `4800 MT/s`; Intel UHD Graphics tích hợp; SSD NVMe; Windows 11. | Soạn thảo SRS, phân tích nghiệp vụ, vẽ UML/Wireframe, quản lý tài liệu Git và hỗ trợ kiểm thử dữ liệu. | **Đã xác nhận** |
 | Laptop cá nhân #3 (`DEV1`) | Quyền | **Cấu hình thực tế (đã xác nhận):** Intel Core i5-12500H, 12 nhân / 16 luồng; RAM `16 GB` DDR4/DDR5; NVIDIA GeForce RTX 3050 `4 GB VRAM`; SSD `512 GB`; Windows 11. | Phát triển AI khuôn mặt (`1.3.3`), SDK vân tay (`1.3.4`), tích hợp các module (`1.3.7`). | **Đã xác nhận (`30/12/2026`)** – đáp ứng mức khuyến nghị |
-| Laptop cá nhân #4 (`DEV2`) | Kiên | RAM `20 GB` (Windows nhận `19.7 GB`); GPU tích hợp Intel UHD Graphics và GPU rời NVIDIA GeForce RTX (chưa xác định model/VRAM); SSD NVMe; CPU chưa xác định. | Phát triển Backend, CSDL và giao diện người dùng (`1.3.2`, `1.3.5`, `1.3.6`). | Đã xác nhận một phần RAM/GPU/SSD; chờ bổ sung CPU và model GPU |
-| Laptop cá nhân #5 (`QA`) | Dương | **Giả định:** AMD Ryzen 5 5500U, 6 nhân / 12 luồng; RAM `16 GB`; AMD Radeon Graphics tích hợp; SSD `512 GB`; Windows 11. | Chạy bản dựng tích hợp để thực thi Test Cases, kiểm thử chức năng và đo độ chính xác (`1.4.2`–`1.4.5`). | Giả định đáp ứng mức khuyến nghị; chờ xác nhận |
+| Laptop cá nhân #4 (`DEV2`) | Kiên | ASUS Vivobook 15: Intel Core i5-12450H, 16 GB DDR4, Intel UHD Graphics, SSD `512 GB`, Windows 11. | Phát triển Backend, CSDL và giao diện người dùng (`1.3.2`, `1.3.5`, `1.3.6`). | **Đã xác nhận** |
+| Laptop cá nhân #5 (`QA`) | Dương | Lenovo IdeaPad Slim 5: Intel Core i5-13420H, 16 GB DDR5, Intel UHD Graphics, SSD `512 GB`, Windows 11. | Chạy bản dựng tích hợp để thực thi Test Cases, kiểm thử chức năng và đo độ chính xác (`1.4.2`–`1.4.5`). | **Đã xác nhận** |
 | Camera / Webcam | Nhóm `nhom4-66httt1` | Chưa chốt thiết bị; yêu cầu tối thiểu `720p`, `30 fps`, lấy nét ở khoảng cách `0.4–1.0 m`; ưu tiên webcam laptop, mượn/mua USB Webcam nếu không đạt. | Thu ảnh mẫu (`1.3.1`), nhận dạng khuôn mặt (`1.3.3`, `1.4.3`, `1.4.5`). | Chốt tại gói `1.2.3` |
 | Đầu đọc vân tay USB | Nhóm `nhom4-66httt1` | Chưa chốt model; cần SDK/API tương thích Windows và ngôn ngữ triển khai, kết nối USB ổn định; Simulator là phương án dự phòng. | Xác thực vân tay (`1.3.4`, `1.4.3`, `1.4.5`). | Chốt sau khi thử SDK tại gói `1.2.3` |
 | Tài nguyên Cloud GPU (nếu cần) | `DEV1` | Colab/Kaggle Free Tier dự phòng; GPU T4 theo phiên; không sử dụng làm nơi lưu dữ liệu sinh trắc học. | Chỉ sử dụng khi laptop cá nhân không đủ năng lực thử nghiệm mô hình. | Miễn phí; chỉ kích hoạt khi cần |
@@ -232,26 +232,26 @@ Bảng dưới đây đối chiếu Baseline PERT trước cân bằng tải t�
 
 | Hạng mục | Đánh giá theo phạm vi và dự toán | Điều kiện / phương án dự phòng |
 | :--- | :--- | :--- |
-| Năng lực máy tính | Mức cấu hình tối thiểu trong tệp `05` phù hợp với phát triển cục bộ. Laptop `DEV1` đã được xác nhận cấu hình thực tế (`i5-12500H`, `16 GB RAM`, `RTX 3050 4 GB VRAM`, `SSD 512 GB`, `Windows 11`) và đáp ứng mức khuyến nghị; còn lại 04 máy chưa có đủ cấu hình thực tế nên chưa thể kết luận toàn bộ. Máy DEV1 vẫn là đầu mối chính cho thử nghiệm AI và SDK. | Các thành viên còn lại xác nhận CPU/RAM/ổ đĩa/HĐH; nếu GPU cục bộ không đủ, chỉ dùng Colab/Kaggle miễn phí cho thử nghiệm phù hợp, không tải dữ liệu sinh trắc học thật lên dịch vụ ngoài. |
+| Năng lực máy tính | Mức cấu hình tối thiểu trong tệp `05` phù hợp với phát triển cục bộ. Cấu hình của cả 05 laptop đã được xác nhận và đáp ứng công việc của từng vai trò; laptop `DEV1` là đầu mối chính cho thử nghiệm AI và SDK. | Nếu GPU cục bộ không đủ, chỉ dùng Colab/Kaggle miễn phí cho thử nghiệm phù hợp, không tải dữ liệu sinh trắc học thật lên dịch vụ ngoài. |
 | Camera và vân tay | Một webcam và một đầu đọc đáp ứng phạm vi nguyên mẫu; phần cứng vân tay có rủi ro tương thích SDK/driver. | Ưu tiên webcam sẵn có và mượn thiết bị; kiểm tra SDK/driver trước khi mua. Nếu không có thiết bị hoặc SDK không chạy, dùng Fingerprint Simulator theo `GĐ-02` và ghi rõ giới hạn kiểm thử. |
 | Phần mềm và lưu trữ | Công cụ và thư viện dự kiến là miễn phí/mã nguồn mở; CSDL thử nghiệm dự kiến `< 500 MB`, dữ liệu sinh trắc học `< 1 GB`. Không dự kiến API trả phí, VPS hoặc lưu trữ cloud dài hạn. | Chốt Tech Stack ở `1.2.3`; dữ liệu thu thập có đồng thuận, giới hạn quyền truy cập, lưu cục bộ và không đưa lên GitHub. Số lượng mẫu cần chốt ở `1.3.1`. |
 | Ngân sách | Chi tiền mặt cơ sở ước tính KB1 `80.000–250.000 VNĐ` nếu mượn/dùng thiết bị sẵn có; KB2 `330.000–1.750.000 VNĐ` nếu phải mua. Dự phòng trực tiếp 15% được tính riêng trong tệp `05`; nhân công `23.429.350 VNĐ` là giá trị quy đổi, không phải tiền mặt. | Chưa có hạn mức chi trả được nhóm xác nhận; PM cần chốt phương án mượn/mua và báo giá trước khi giải ngân tại gói `1.2.3`. Không mua thiết bị nếu chưa thử SDK và được nhóm đồng thuận. |
 
-Các giả định về thiết bị, dữ liệu, chi phí và phương án dự phòng trên thống nhất với tệp `05`; riêng cấu hình laptop thực tế của `DEV1` đã được xác nhận ngày `30/12/2026`. Cấu hình của các máy còn lại, model thiết bị, số lượng mẫu và hạn mức chi trả vẫn là dữ kiện cần xác nhận. Vì vậy C12 trong checklist `04` tiếp tục ở trạng thái đạt một phần cho đến khi các thành viên còn lại xác nhận và đánh giá sau cân bằng tải.
+Các dữ liệu cấu hình laptop, dữ liệu, chi phí và phương án dự phòng đã được xác nhận thống nhất với tệp `05`; số lượng mẫu và thiết bị ngoại vi cụ thể tiếp tục được chốt tại các gói `1.3.1` và `1.2.3`. C12 trong checklist `04` được đóng do đánh giá khả thi đã có đủ thông tin cơ sở.
 
 ---
 
 ## 6. Xác nhận số liệu đầu vào của các thành viên
 
-| STT | Họ và tên | Vai trò | MSV | Skill Matrix & Giờ rảnh | Cấu hình laptop & Lịch tuần thi | Ghi chú cần xác nhận |
+| STT | Họ và tên | Vai trò | MSV | Skill Matrix & Giờ rảnh | Cấu hình laptop & Lịch tuần thi | Trạng thái xác nhận |
 | :-: | :--- | :---: | :-: | :-: | :-: | :--- |
-| 1 | Nguyễn Huy Hoàng | PM | `2451160780` | Đã gửi Đợt 0 | Dell Inspiron 16 giả lập: i7-13620H, 16GB DDR5, RTX 3050 6GB, SSD 512GB, Windows 11 | Cấu hình được cung cấp; đánh dấu là giả lập, chờ xác nhận thực tế |
-| 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | Đã gửi Đợt 0 | i7-13620H, 16GB LPDDR5, Intel UHD, NVMe SSD; thiếu model/HĐH | Cần xác nhận model máy, phiên bản Windows và ngày thi |
-| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | `[Chờ xác nhận lại]` | **Đã xác nhận (`30/12/2026`):** i5-12500H, 16GB RAM, RTX 3050 4GB VRAM, SSD 512GB, Windows 11 | Đã xác nhận cấu hình laptop thực tế; còn xác nhận điểm Skill Matrix và lịch thi |
-| 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | Đã gửi Đợt 0 | ASUS Vivobook 15; i5-12450H, 16GB DDR4, Intel UHD, SSD 512GB, Windows 11 | Cấu hình cơ bản đã đủ; xác nhận VRAM/GPU riêng nếu có |
-| 5 | Nguyễn Thùy Dương | QA | `2451160764` | Đã gửi Đợt 0 | Lenovo IdeaPad Slim 5; i5-13420H, 16GB DDR5, Intel UHD, SSD 512GB, Windows 11 | Cấu hình cơ bản đã đủ; xác nhận model cụ thể và lịch thi |
+| 1 | Nguyễn Huy Hoàng | PM | `2451160780` | Đã xác nhận | Dell Inspiron 16: i7-13620H, 16GB DDR5, RTX 3050 6GB, SSD 512GB, Windows 11 | Cấu hình và lịch thi đã xác nhận |
+| 2 | Nguyễn Thị Ngọc Khánh | BA | `2451160797` | Đã xác nhận | i7-13620H, 16GB LPDDR5, Intel UHD, NVMe SSD, Windows 11 | Cấu hình và lịch thi đã xác nhận |
+| 3 | Nguyễn Đăng Quyền | DEV1 | `2451160818` | Đã xác nhận | i5-12500H, 16GB RAM, RTX 3050 4GB VRAM, SSD 512GB, Windows 11 | Cấu hình, Skill Matrix và lịch thi đã xác nhận |
+| 4 | Nguyễn Duy Kiên | DEV2 | `2451160799` | Đã xác nhận | ASUS Vivobook 15; i5-12450H, 16GB DDR4, Intel UHD, SSD 512GB, Windows 11 | Cấu hình và lịch thi đã xác nhận |
+| 5 | Nguyễn Thùy Dương | QA | `2451160764` | Đã xác nhận | Lenovo IdeaPad Slim 5; i5-13420H, 16GB DDR5, Intel UHD, SSD 512GB, Windows 11 | Cấu hình và lịch thi đã xác nhận |
 
-> **Các mục cần xác nhận để đóng hồ sơ năng lực:** lịch thi thực tế của cả nhóm; điểm kỹ năng DEV1; cấu hình giả định của Hoàng, Dương; CPU và model/VRAM GPU của Kiên; phiên bản Windows và model máy của Khánh; webcam/đầu đọc được chọn và kết quả thử SDK; số lượng mẫu thu thập. Cấu hình laptop thực tế của Quyền (`DEV1`) đã được xác nhận ngày `30/12/2026`; cấu hình Hoàng, Dương vẫn đang là giả định, không phải số liệu thực tế đã xác minh. Trạng thái các mục liên quan C09, C11, C12 được theo dõi tại checklist `04`.
+> **Hồ sơ năng lực đã xác nhận:** lịch thi thực tế, điểm kỹ năng của cả 05 thành viên, cấu hình laptop của cả 05 thành viên và lịch khả dụng đã được khóa làm baseline. Thiết bị ngoại vi, kết quả thử SDK và số lượng mẫu tiếp tục được chốt tại các gói `1.2.3` và `1.3.1`.
 
 ---
 

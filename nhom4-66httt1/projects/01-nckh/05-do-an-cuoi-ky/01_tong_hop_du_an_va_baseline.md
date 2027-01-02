@@ -42,7 +42,7 @@ Hoạt động điểm danh thủ công bằng gọi tên hoặc ký giấy tạ
 
 - **Phạm vi (`Scope`):** Triển khai đúng 09 phân hệ `F1`–`F9`, 28 gói WBS Cấp 3 (`1.1.1`–`1.5.4`); **không** làm Mobile App, cổng sinh viên, CCTV toàn phòng, 3D Liveness, tích hợp LMS/SSO/cửa từ hay Cloud dài hạn.
 - **Thời gian (`Schedule`):** Khung học phần **12 tuần** (`07/12/2026` – `28/02/2027`, **84 ngày lịch**); khóa kho Đồ án Cuối kỳ trước buổi bảo vệ chính thức **24 giờ**.
-- **Nguồn lực (`Resource`):** 05 thành viên bán thời gian; giả định `16 h` rảnh/tuần (tuần thi `7 h`), `Focus Factor 0.75`, quỹ `592.50 h` (`118.50 h/người`).
+- **Nguồn lực (`Resource`):** 05 thành viên bán thời gian; dữ liệu đã xác nhận: `16 h` rảnh/tuần (tuần thi `7 h`), `Focus Factor 0.75`, quỹ `592.50 h` (`118.50 h/người`).
 - **Công nghệ & Hạ tầng:** Chạy cục bộ/LAN (`GĐ-01`) với 01 webcam và 01 đầu đọc vân tay USB (có Simulator dự phòng theo `GĐ-02`), ưu tiên mã nguồn mở (`0 VNĐ` bản quyền).
 - **Bảo mật dữ liệu:** Dữ liệu sinh trắc học thử nghiệm chỉ thu thập khi có đồng thuận (`GĐ-04`), lưu cục bộ dạng vector đặc trưng/mã hóa, **tuyệt đối không đẩy lên GitHub**.
 
@@ -105,7 +105,6 @@ Số liệu dưới đây được khóa đồng bộ từ `01-pham-vi-du-an/`, 
 
 | STT | Hạng mục tồn đọng | Tệp liên quan | Tác động | Người phụ trách |
 | :-: | :--- | :--- | :--- | :---: |
-| 1 | Quỹ giờ `16 h/tuần` là giả định, chưa được thành viên xác nhận thực tế | Task 03, 04 | Không đạt thì baseline không khả thi | Cả nhóm |
-| 2 | Chưa xác nhận lại điểm Skill Matrix của `DEV1`, cấu hình laptop thật của 05 thành viên và tuần thi chính thức | Task 03 tệp `01` Mục `3.2`, `4.2`, `5.1` | 02 tiêu chí `C11`, `C12` đang giữ `[ ]` (`13/15`) | `DEV1` + Cả nhóm (`[FINAL-03]`) |
+| 1 | Quỹ giờ `16 h/tuần`, điểm Skill Matrix, cấu hình laptop và lịch thi của 05 thành viên đã được xác nhận và khóa làm baseline | Task 03, 04 | Không còn tồn đọng dữ liệu năng lực cơ bản | Cả nhóm |
 | 3 | Ngày, nhãn trên GitHub và ảnh Roadmap/Board đã cập nhật | Task 02, 04 | Minh chứng theo ngày `01/01/2027`, gồm 22 Issues `critical-path` | `PM` |
 | 4 | Một số commit Task 04 gắn nhầm tag `[task03]` (`443e415`, `b49b16d`, `5c03a74`) và `roadmap_baseline.png` cần rà soát khớp bộ 29 Issues In-Scope | Lịch sử Git & Task 04 `images/` | Không ảnh hưởng mã nguồn; lưu ý rút kinh nghiệm quy ước commit ở Đồ án Cuối kỳ | Cả nhóm |

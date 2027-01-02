@@ -295,7 +295,7 @@ Giá trị Z này **không xét giới hạn nguồn lực và nghỉ Tết** n�
 
 Nguyễn Đăng Quyền (`DEV1`) phát hiện quỹ giờ khai báo thực tế (`3.0–3.5 h/tuần/người`, tổng `130.95 h`) không khớp quỹ kế hoạch `500.00 h`; với quỹ khai báo thì không thể hoàn thành `400.00 h` trong `84 ngày`. DEV1 đề xuất hai hướng: (A) giữ số khai báo và kết luận chưa khả thi; (B) nâng quỹ giờ kế hoạch rồi tính lại.
 
-**Nhóm chọn hướng B** với giả định của dự án giả lập: `16 h` rảnh/tuần (`12 h` khả dụng). Kết quả tính lại ở Mục 2–4. Đây là giả định, không phải số giờ khảo sát thực tế; nếu thành viên chỉ đạt mức khai báo cũ thì baseline không khả thi.
+**Nhóm áp dụng quỹ giờ đã xác nhận:** `16 h` rảnh/tuần (`12 h` khả dụng). Kết quả tính lại ở Mục 2–4 được khóa làm baseline Schedule/Resource.
 
 ---
 

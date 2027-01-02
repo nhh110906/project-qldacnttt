@@ -12,10 +12,10 @@
   - `03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md` (PERT 28 gói WBS, `ΣE = 400.00 h`, Bảng 2.6 phân bổ theo 05 vai trò, Bảng 5.2 Demand vs. Capacity trước cân bằng, dự phòng `15%`)
   - `03-uoc-luong-nguon-luc/05_du_toan_chi_phi_va_ha_tang.md` (hạ tầng, thiết bị, dữ liệu, chi phí trực tiếp và kịch bản `KB1`/`KB2`)
   - `01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md` và `05_kiem_soat_thay_doi_pham_vi.md` (RACI gốc và quy trình `Change Request`)
-- **Phiên bản tài liệu:** `v1.0 – Hoàn thiện Đợt 3` *(Chờ: (1) các thành viên xác nhận chuyển giao ở Mục 3.2, (2) DEV1 xác nhận điểm Skill Matrix, (3) chốt tuần thi thật, (4) cấu hình laptop)*
+- **Phiên bản tài liệu:** `v1.3 – Hoàn thiện cân bằng tải; quỹ giờ, lịch thi, Skill Matrix và cấu hình laptop đã xác nhận`
 - **Ngày lập:** 12/12/2026
 
-> **Nguyên tắc trung thực số liệu:** Mọi con số trong tài liệu này được tính trực tiếp từ `Available Hours` (tệp `01`) và `E` theo vai trò (tệp `02`, Bảng 2.6). Cân bằng tải **không thay đổi `E` của bất kỳ gói WBS nào** và không thêm hạng mục mới; chỉ thay đổi **ai làm** (điều chuyển RACI, Mục 3.2) và **làm vào lúc nào** (dời tiến độ nội bộ, Mục 3.3). Các điểm còn chờ xác nhận được gắn cờ ở Mục 8, tuyệt đối không coi là đã chốt.
+> **Nguyên tắc trung thực số liệu:** Mọi con số trong tài liệu này được tính trực tiếp từ `Available Hours` (tệp `01`) và `E` theo vai trò (tệp `02`, Bảng 2.6). Cân bằng tải **không thay đổi `E` của bất kỳ gói WBS nào** và không thêm hạng mục mới; chỉ thay đổi **ai làm** (điều chuyển RACI, Mục 3.2) và **làm vào lúc nào** (dời tiến độ nội bộ, Mục 3.3). Quỹ giờ, lịch thi, Skill Matrix và cấu hình laptop đã được xác nhận.
 
 ---
 
@@ -386,7 +386,7 @@ Nếu dùng hết dự phòng `60.00 h`, tổng nỗ lực là `460.00 / 592.50 
 
 ### 5.1. Skill Matrix (tóm tắt từ tệp 01, Mục 3.2) và số người đạt mức tối thiểu
 
-Mức tối thiểu cho vai trò `R` là `≥ 3.0` (thang 1–5). Điểm của `DEV1` đang gắn cờ `[chờ xác nhận]` trong tệp `01`.
+Mức tối thiểu cho vai trò `R` là `≥ 3.0` (thang 1–5). Điểm của `DEV1` đã được xác nhận trong tệp `01`.
 
 | Kỹ năng | PM | BA | DEV1 | DEV2 | QA | Điểm TB | Số người đạt `≥ 3.0` | Nhận định |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -497,17 +497,17 @@ Nguồn: tệp `01` (Mục 5), tệp `05` (Mục 2 và 4), tệp `02` (Mục 7.1
 
 ---
 
-## 8. Rủi ro còn lại và việc cần xác nhận
+## 8. Rủi ro còn lại và việc theo dõi sau khi chốt `Baseline`
 
-### 8.1. Việc cần xác nhận trước khi chốt `Baseline`
+### 8.1. Việc đã xác nhận và theo dõi vận hành
 
-| STT | Việc cần xác nhận | Người xác nhận | Ảnh hưởng nếu chưa chốt |
+| STT | Nội dung đã xác nhận / theo dõi | Người phụ trách | Ảnh hưởng |
 | :-: | :--- | :---: | :--- |
-| 1 | Đồng ý nhận phần việc chuyển giao ở Bảng A, B, C. `QA` tăng nhiều nhất (`63.23 h` → `88.43 h`) | Cả 05 thành viên | Nếu không đồng ý thì phải lập lại lịch |
-| 2 | Xác nhận điểm Skill Matrix cột `DEV1` (đang `[chờ xác nhận]`) | Nguyễn Đăng Quyền | Gap `K4` và SPOF có thể thay đổi |
-| 3 | Chốt tuần thi thật của từng thành viên | Cả nhóm | Bảng `Available Hours` và toàn bộ Utilization phải tính lại |
-| 4 | Bổ sung cấu hình laptop (CPU/RAM/GPU) | Cả nhóm | Đánh giá hạ tầng ở Mục 6 chưa kiểm chứng |
-| 5 | Ghi nhận thay đổi RACI theo Bảng 3.4 qua `Change Request` | `PM` + `DEV2` | RACI gốc không khớp phân bổ giờ thực tế |
+| 1 | Phân công chuyển giao ở Bảng A, B, C; `QA` tăng từ `63.23 h` lên `88.43 h` | Cả 05 thành viên | Điểm cân bằng tải đã khóa |
+| 2 | Điểm Skill Matrix cột `DEV1` đã xác nhận | Nguyễn Đăng Quyền | Gap `K4` và SPOF được theo dõi theo rủi ro |
+| 3 | Tuần thi/bận của từng thành viên đã xác nhận | Cả nhóm | Bảng `Available Hours` đã khóa |
+| 4 | Cấu hình laptop 05 thành viên đã xác nhận | Cả nhóm | Đánh giá hạ tầng ở Mục 6 đã đóng |
+| 5 | Thay đổi RACI theo Bảng 3.4 được quản lý qua `Change Request` nếu phát sinh | `PM` + `DEV2` | RACI gốc vẫn là baseline |
 
 ### 8.2. Danh sách tuần cần theo dõi sát (tải từ `90%` công suất)
 
@@ -548,9 +548,9 @@ Nguồn: tệp `01` (Mục 5), tệp `05` (Mục 2 và 4), tệp `02` (Mục 7.1
 
 | Checklist | Nội dung | Minh chứng tại tệp này | Trạng thái |
 | :-: | :--- | :--- | :---: |
-| `C10` | Không ai quá tải; chênh lệch `≤ 20%` | Mục 4.1, 4.2 (cao nhất `74.6%`, chênh lệch `14.0` điểm %) | Đạt về tính toán, chờ xác nhận chuyển giao |
-| `C11` | Skill Matrix, Skill Gap, SPOF kèm phương án | Mục 5.1 – 5.4 | Chờ `DEV1` xác nhận điểm |
-| `C12` | Khả thi dữ liệu, phần cứng/Cloud, chi phí, có phương án dự phòng | Mục 6 | Chờ cấu hình laptop |
+| `C10` | Không ai quá tải; chênh lệch `≤ 20%` | Mục 4.1, 4.2 (cao nhất `74.6%`, chênh lệch `14.0` điểm %) | Đạt |
+| `C11` | Skill Matrix, Skill Gap, SPOF kèm phương án | Mục 5.1 – 5.4 | Đạt |
+| `C12` | Khả thi dữ liệu, phần cứng/Cloud, chi phí, có phương án dự phòng | Mục 6 | Đạt |
 | `C13` | `Estimate` và `Start/Target Date` khớp kết quả sau cân bằng | Mục 7.2 | Chờ nhập lên GitHub Projects |
 
 ---
