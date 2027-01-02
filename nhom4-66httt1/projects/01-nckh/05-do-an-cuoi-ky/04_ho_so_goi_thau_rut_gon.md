@@ -5,7 +5,9 @@
 - **Dự án:** `01-nckh` – Quản lý điểm danh sinh viên dựa trên khuôn mặt và vân tay
 - **Người phụ trách:** Nguyễn Thị Ngọc Khánh (`BA`) – `[FINAL-05]`
 
-> **Dữ liệu mô phỏng:** chủ đầu tư, các nhà thầu `NT-A`, `NT-B`, `NT-C`, giá và điểm đều giả lập để thực hành đấu thầu, không phải hồ sơ thật.
+> **Dữ liệu mô phỏng:** chủ đầu tư, các nhà thầu `NT-A`, `NT-B`, `NT-C`, giá và điểm đều giả lập để thực hành đấu thầu.
+
+> **Tình huống giả định:** hồ sơ này xét phương án thuê ngoài toàn bộ phần thực hiện thay cho nhóm tự làm, nhằm thực hành quản lý mua sắm. Baseline chi phí và tiến độ của nhóm không thay đổi.
 
 ## 1. Thông tin gói thầu
 
@@ -15,6 +17,9 @@
 | Giá gói thầu | **`91.280.200 VNĐ`** (bằng `BAC`, gồm dự phòng `10%`) |
 | Hình thức | Mời thầu rút gọn (mô phỏng), một giai đoạn |
 | Loại hợp đồng | Trọn gói |
+| Phát hành hồ sơ mời thầu | `16/11/2026` (mô phỏng) |
+| Hạn nộp hồ sơ dự thầu | `30/11/2026` (mô phỏng) |
+| Công bố kết quả | `04/12/2026` (mô phỏng) |
 | Thời gian thực hiện | Không quá `84 ngày` kể từ ngày bắt đầu |
 | Phương pháp đánh giá | Kết hợp kỹ thuật `70%` và giá `30%` |
 
