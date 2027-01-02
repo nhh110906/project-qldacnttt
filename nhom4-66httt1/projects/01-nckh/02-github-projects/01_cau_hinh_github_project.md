@@ -89,7 +89,7 @@ Nhóm đã thiết lập đầy đủ **11 Labels chuẩn bắt buộc** theo đ
   - `Estimate`: tổng đúng **`400.00 h`** (gói `1.1.5` = `11.28 h` tách thành `#5 = 8.46 h` [75%] và `#6 = 2.82 h` [25%]).
   - `Size`: theo thang `XS (<9.0h)`, `S (9.0–12.0h)`, `M (12.1–18.0h)`, `L (18.1–22.0h)`, `XL (>22.0h)`.
   - Mô tả thân Issue (`Ước lượng PERT:`): khớp `O / M / P / E / σ` tại Mục `2.3` tệp `02_bang_uoc_luong_pert_wbs.md`.
-  - `Status`: 7 thẻ `Done` (`#2–#7, #9`), 1 thẻ `In Review` (`#8`), 21 thẻ `Todo` (`#10–#30`).
+  - `Status` (theo Board ngày 01/01/2027, tính toàn Project): 8 Done, 2 In Progress, 4 In Review, 25 Todo.
   - `Start date` / `Target date`, `Milestone`, `Phase`, `Priority` và `Assignees` đã đồng bộ với baseline `2026-12-07` → `2027-02-21`.
 
 ---
